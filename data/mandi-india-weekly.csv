@@ -1,5 +1,5 @@
 # Mandi prices (Agmarknet via data.gov.in, Government Open Data Licence - India): for each crop and finished week (Monday to Sunday), the median of every modal price reported, rupees per quintal, and the number of markets on the busiest day.
-# Built 2026-11-23 by Today Market Rates (todaymarketrates.com). Please credit the source and link to the page you used.
+# Built 2026-11-30 by Today Market Rates (todaymarketrates.com). Please credit the source and link to the page you used.
 crop,crop_id,week_ending,median_price_per_quintal_inr,markets_busiest_day
 Ajwain,ajwan,2026-08-23,12775,9
 Ajwain,ajwan,2026-08-30,13000,10
@@ -9,411 +9,451 @@ Ajwain,ajwan,2026-09-20,14752,7
 Ajwain,ajwan,2026-09-27,14500,8
 Ajwain,ajwan,2026-10-04,14288,9
 Ajwain,ajwan,2026-10-11,14500,8
-Ajwain,ajwan,2026-10-18,14500,10
+Ajwain,ajwan,2026-10-18,15000,9
 Ajwain,ajwan,2026-10-25,15625,4
-Ajwain,ajwan,2026-11-01,16750,5
+Ajwain,ajwan,2026-11-01,16750,6
 Ajwain,ajwan,2026-11-08,17750,6
 Ajwain,ajwan,2026-11-15,21912,3
 Ajwain,ajwan,2026-11-22,20000,5
-Alasande gram (cowpea),alasande-gram,2026-08-23,8081,5
+Ajwain,ajwan,2026-11-29,18750,6
+Alasande gram (cowpea),alasande-gram,2026-08-23,8162,5
 Alasande gram (cowpea),alasande-gram,2026-08-30,8260,5
-Alasande gram (cowpea),alasande-gram,2026-09-06,8163,6
-Alasande gram (cowpea),alasande-gram,2026-09-13,8142,5
+Alasande gram (cowpea),alasande-gram,2026-09-06,8187,6
+Alasande gram (cowpea),alasande-gram,2026-09-13,8142,4
 Alasande gram (cowpea),alasande-gram,2026-09-20,8545,5
-Alasande gram (cowpea),alasande-gram,2026-09-27,8962,4
-Alasande gram (cowpea),alasande-gram,2026-10-04,8672,6
-Alasande gram (cowpea),alasande-gram,2026-10-11,8512,8
-Alasande gram (cowpea),alasande-gram,2026-10-18,8152,6
+Alasande gram (cowpea),alasande-gram,2026-09-27,9125,4
+Alasande gram (cowpea),alasande-gram,2026-10-04,8900,5
+Alasande gram (cowpea),alasande-gram,2026-10-11,8524,7
+Alasande gram (cowpea),alasande-gram,2026-10-18,7712,5
 Alasande gram (cowpea),alasande-gram,2026-10-25,7860,3
 Alasande gram (cowpea),alasande-gram,2026-11-01,9500,4
 Alasande gram (cowpea),alasande-gram,2026-11-08,9034,5
 Alasande gram (cowpea),alasande-gram,2026-11-15,8660,3
 Alasande gram (cowpea),alasande-gram,2026-11-22,9806,6
-Amaranthus,amaranthus,2026-10-18,2750,213
+Alasande gram (cowpea),alasande-gram,2026-11-29,9867,5
+Amaranthus,amaranthus,2026-10-18,2750,212
 Amaranthus,amaranthus,2026-10-25,2750,219
 Amaranthus,amaranthus,2026-11-01,2750,213
 Amaranthus,amaranthus,2026-11-08,2750,220
 Amaranthus,amaranthus,2026-11-15,2750,218
-Amaranthus,amaranthus,2026-11-22,2750,217
-Amla,amla,2026-08-23,7650,82
-Amla,amla,2026-08-30,7750,77
-Amla,amla,2026-09-06,8000,86
-Amla,amla,2026-09-13,8500,86
-Amla,amla,2026-09-20,8500,85
-Amla,amla,2026-09-27,8500,90
-Amla,amla,2026-10-04,8500,90
-Amla,amla,2026-10-11,8500,90
+Amaranthus,amaranthus,2026-11-22,2750,212
+Amaranthus,amaranthus,2026-11-29,2750,209
+Amla,amla,2026-08-23,7500,75
+Amla,amla,2026-08-30,7750,70
+Amla,amla,2026-09-06,8000,80
+Amla,amla,2026-09-13,8500,80
+Amla,amla,2026-09-20,8500,79
+Amla,amla,2026-09-27,8500,84
+Amla,amla,2026-10-04,8500,84
+Amla,amla,2026-10-11,8500,84
 Amla,amla,2026-10-18,8500,95
 Amla,amla,2026-10-25,8500,88
 Amla,amla,2026-11-01,8000,91
-Amla,amla,2026-11-08,7750,92
-Amla,amla,2026-11-15,7500,88
-Amla,amla,2026-11-22,7500,101
-Apple,apple,2026-08-23,10500,175
+Amla,amla,2026-11-08,7750,93
+Amla,amla,2026-11-15,7500,90
+Amla,amla,2026-11-22,7500,98
+Amla,amla,2026-11-29,7000,98
+Apple,apple,2026-08-23,10500,171
 Apple,apple,2026-08-30,10000,166
-Apple,apple,2026-09-06,10000,172
-Apple,apple,2026-09-13,9000,179
+Apple,apple,2026-09-06,10000,167
+Apple,apple,2026-09-13,9150,175
 Apple,apple,2026-09-20,9000,189
-Apple,apple,2026-09-27,8500,190
-Apple,apple,2026-10-04,8500,179
-Apple,apple,2026-10-11,8410,186
-Apple,apple,2026-10-18,8500,184
-Apple,apple,2026-10-25,8500,156
-Apple,apple,2026-11-01,8500,169
-Apple,apple,2026-11-08,8950,152
-Apple,apple,2026-11-15,8350,130
-Apple,apple,2026-11-22,8590,174
+Apple,apple,2026-09-27,8500,189
+Apple,apple,2026-10-04,8500,182
+Apple,apple,2026-10-11,8000,189
+Apple,apple,2026-10-18,8500,189
+Apple,apple,2026-10-25,8200,162
+Apple,apple,2026-11-01,8500,177
+Apple,apple,2026-11-08,8500,160
+Apple,apple,2026-11-15,8000,142
+Apple,apple,2026-11-22,8590,178
+Apple,apple,2026-11-29,9000,147
 "Arecanut (Adike, Supari)",arecanut,2026-08-23,37500,35
-"Arecanut (Adike, Supari)",arecanut,2026-08-30,36450,36
-"Arecanut (Adike, Supari)",arecanut,2026-09-06,36050,40
-"Arecanut (Adike, Supari)",arecanut,2026-09-13,36200,36
-"Arecanut (Adike, Supari)",arecanut,2026-09-20,35266,35
-"Arecanut (Adike, Supari)",arecanut,2026-09-27,33637,43
-"Arecanut (Adike, Supari)",arecanut,2026-10-04,31000,38
-"Arecanut (Adike, Supari)",arecanut,2026-10-11,30000,43
-"Arecanut (Adike, Supari)",arecanut,2026-10-18,34500,36
-"Arecanut (Adike, Supari)",arecanut,2026-10-25,30344,21
-"Arecanut (Adike, Supari)",arecanut,2026-11-01,30000,33
-"Arecanut (Adike, Supari)",arecanut,2026-11-08,32750,27
-"Arecanut (Adike, Supari)",arecanut,2026-11-15,29250,21
-"Arecanut (Adike, Supari)",arecanut,2026-11-22,30000,34
-Ash gourd,ashgourd,2026-08-23,2250,227
-Ash gourd,ashgourd,2026-08-30,2250,205
-Ash gourd,ashgourd,2026-09-06,2200,221
-Ash gourd,ashgourd,2026-09-13,2100,229
-Ash gourd,ashgourd,2026-09-20,2100,234
-Ash gourd,ashgourd,2026-09-27,2000,237
-Ash gourd,ashgourd,2026-10-04,2000,229
-Ash gourd,ashgourd,2026-10-11,2000,240
-Ash gourd,ashgourd,2026-10-18,2200,232
+"Arecanut (Adike, Supari)",arecanut,2026-08-30,36700,36
+"Arecanut (Adike, Supari)",arecanut,2026-09-06,36200,41
+"Arecanut (Adike, Supari)",arecanut,2026-09-13,37500,39
+"Arecanut (Adike, Supari)",arecanut,2026-09-20,36114,36
+"Arecanut (Adike, Supari)",arecanut,2026-09-27,33700,45
+"Arecanut (Adike, Supari)",arecanut,2026-10-04,30874,39
+"Arecanut (Adike, Supari)",arecanut,2026-10-11,30150,43
+"Arecanut (Adike, Supari)",arecanut,2026-10-18,34150,36
+"Arecanut (Adike, Supari)",arecanut,2026-10-25,30000,23
+"Arecanut (Adike, Supari)",arecanut,2026-11-01,30000,35
+"Arecanut (Adike, Supari)",arecanut,2026-11-08,30500,29
+"Arecanut (Adike, Supari)",arecanut,2026-11-15,29798,22
+"Arecanut (Adike, Supari)",arecanut,2026-11-22,30000,35
+"Arecanut (Adike, Supari)",arecanut,2026-11-29,30000,36
+Ash gourd,ashgourd,2026-08-23,2250,218
+Ash gourd,ashgourd,2026-08-30,2250,197
+Ash gourd,ashgourd,2026-09-06,2200,212
+Ash gourd,ashgourd,2026-09-13,2100,220
+Ash gourd,ashgourd,2026-09-20,2100,224
+Ash gourd,ashgourd,2026-09-27,2000,229
+Ash gourd,ashgourd,2026-10-04,2000,220
+Ash gourd,ashgourd,2026-10-11,2100,230
+Ash gourd,ashgourd,2026-10-18,2200,221
 Ash gourd,ashgourd,2026-10-25,2250,210
 Ash gourd,ashgourd,2026-11-01,2000,227
 Ash gourd,ashgourd,2026-11-08,2000,206
 Ash gourd,ashgourd,2026-11-15,2100,204
-Ash gourd,ashgourd,2026-11-22,2200,229
-Baby corn,baby-corn,2026-10-18,2750,16
+Ash gourd,ashgourd,2026-11-22,2200,224
+Ash gourd,ashgourd,2026-11-29,2000,230
+Baby corn,baby-corn,2026-10-18,2750,15
 Baby corn,baby-corn,2026-10-25,2750,16
 Baby corn,baby-corn,2026-11-01,2750,14
 Baby corn,baby-corn,2026-11-08,2750,17
 Baby corn,baby-corn,2026-11-15,2750,13
 Baby corn,baby-corn,2026-11-22,2750,14
-Bajra,bajra,2026-08-23,2260,130
-Bajra,bajra,2026-08-30,2258,105
-Bajra,bajra,2026-09-06,2300,113
-Bajra,bajra,2026-09-13,2300,126
-Bajra,bajra,2026-09-20,2236,143
-Bajra,bajra,2026-09-27,2250,168
-Bajra,bajra,2026-10-04,2247,180
-Bajra,bajra,2026-10-11,2315,195
+Baby corn,baby-corn,2026-11-29,2750,13
+Bajra,bajra,2026-08-23,2252,128
+Bajra,bajra,2026-08-30,2252,101
+Bajra,bajra,2026-09-06,2275,110
+Bajra,bajra,2026-09-13,2286,123
+Bajra,bajra,2026-09-20,2235,139
+Bajra,bajra,2026-09-27,2250,163
+Bajra,bajra,2026-10-04,2250,174
+Bajra,bajra,2026-10-11,2311,187
 Bajra,bajra,2026-10-18,2350,197
-Bajra,bajra,2026-10-25,2400,133
-Bajra,bajra,2026-11-01,2500,167
-Bajra,bajra,2026-11-08,2550,140
-Bajra,bajra,2026-11-15,2570,82
-Bajra,bajra,2026-11-22,2646,192
-Banana,banana,2026-08-23,5000,436
-Banana,banana,2026-08-30,5000,412
-Banana,banana,2026-09-06,4800,421
-Banana,banana,2026-09-13,4700,423
-Banana,banana,2026-09-20,4550,424
-Banana,banana,2026-09-27,4500,433
-Banana,banana,2026-10-04,4575,426
-Banana,banana,2026-10-11,4800,436
-Banana,banana,2026-10-18,5000,450
-Banana,banana,2026-10-25,5500,377
-Banana,banana,2026-11-01,5250,403
-Banana,banana,2026-11-08,5250,334
-Banana,banana,2026-11-15,5500,335
-Banana,banana,2026-11-22,5250,409
-Barley (Jau),barley,2026-08-23,2515,27
-Barley (Jau),barley,2026-08-30,2439,20
-Barley (Jau),barley,2026-09-06,2500,28
-Barley (Jau),barley,2026-09-13,2505,26
+Bajra,bajra,2026-10-25,2400,135
+Bajra,bajra,2026-11-01,2500,176
+Bajra,bajra,2026-11-08,2550,148
+Bajra,bajra,2026-11-15,2571,83
+Bajra,bajra,2026-11-22,2650,201
+Bajra,bajra,2026-11-29,2640,162
+Banana,banana,2026-08-23,5000,425
+Banana,banana,2026-08-30,5000,410
+Banana,banana,2026-09-06,4800,419
+Banana,banana,2026-09-13,4700,426
+Banana,banana,2026-09-20,4500,426
+Banana,banana,2026-09-27,4500,430
+Banana,banana,2026-10-04,4525,423
+Banana,banana,2026-10-11,4800,435
+Banana,banana,2026-10-18,5000,453
+Banana,banana,2026-10-25,5500,387
+Banana,banana,2026-11-01,5250,413
+Banana,banana,2026-11-08,5000,343
+Banana,banana,2026-11-15,5500,344
+Banana,banana,2026-11-22,5200,415
+Banana,banana,2026-11-29,5000,342
+Barley (Jau),barley,2026-08-23,2519,28
+Barley (Jau),barley,2026-08-30,2450,20
+Barley (Jau),barley,2026-09-06,2500,29
+Barley (Jau),barley,2026-09-13,2512,27
 Barley (Jau),barley,2026-09-20,2530,24
-Barley (Jau),barley,2026-09-27,2600,22
-Barley (Jau),barley,2026-10-04,2650,26
-Barley (Jau),barley,2026-10-11,2697,27
-Barley (Jau),barley,2026-10-18,2800,28
+Barley (Jau),barley,2026-09-27,2600,23
+Barley (Jau),barley,2026-10-04,2626,27
+Barley (Jau),barley,2026-10-11,2700,26
+Barley (Jau),barley,2026-10-18,2800,25
 Barley (Jau),barley,2026-10-25,2800,13
-Barley (Jau),barley,2026-11-01,2803,20
-Barley (Jau),barley,2026-11-08,2832,10
+Barley (Jau),barley,2026-11-01,2805,21
+Barley (Jau),barley,2026-11-08,2840,10
 Barley (Jau),barley,2026-11-15,2805,12
-Barley (Jau),barley,2026-11-22,2851,25
-Beans,beans,2026-08-23,8500,174
-Beans,beans,2026-08-30,8000,179
-Beans,beans,2026-09-06,7500,184
-Beans,beans,2026-09-13,7500,182
-Beans,beans,2026-09-20,7750,185
-Beans,beans,2026-09-27,8750,192
-Beans,beans,2026-10-04,10000,186
-Beans,beans,2026-10-11,9000,186
-Beans,beans,2026-10-18,8000,182
+Barley (Jau),barley,2026-11-22,2855,26
+Barley (Jau),barley,2026-11-29,2844,17
+Beans,beans,2026-08-23,8500,167
+Beans,beans,2026-08-30,8000,171
+Beans,beans,2026-09-06,7500,176
+Beans,beans,2026-09-13,7500,175
+Beans,beans,2026-09-20,7700,177
+Beans,beans,2026-09-27,8750,184
+Beans,beans,2026-10-04,10000,178
+Beans,beans,2026-10-11,9000,178
+Beans,beans,2026-10-18,8000,173
 Beans,beans,2026-10-25,7900,171
 Beans,beans,2026-11-01,8500,176
 Beans,beans,2026-11-08,8500,165
 Beans,beans,2026-11-15,8000,167
-Beans,beans,2026-11-22,7750,177
-Beetroot,beetroot,2026-08-23,5000,251
-Beetroot,beetroot,2026-08-30,4750,247
-Beetroot,beetroot,2026-09-06,4500,251
-Beetroot,beetroot,2026-09-13,4400,263
-Beetroot,beetroot,2026-09-20,4600,262
-Beetroot,beetroot,2026-09-27,4500,260
-Beetroot,beetroot,2026-10-04,4500,257
-Beetroot,beetroot,2026-10-11,4500,263
-Beetroot,beetroot,2026-10-18,4500,249
-Beetroot,beetroot,2026-10-25,4500,231
-Beetroot,beetroot,2026-11-01,4500,243
-Beetroot,beetroot,2026-11-08,4250,227
-Beetroot,beetroot,2026-11-15,4500,219
-Beetroot,beetroot,2026-11-22,4500,250
-Bengal Gram (Chana),bengal-gram,2026-08-23,5826,241
-Bengal Gram (Chana),bengal-gram,2026-08-30,5810,230
-Bengal Gram (Chana),bengal-gram,2026-09-06,5800,224
-Bengal Gram (Chana),bengal-gram,2026-09-13,5992,213
-Bengal Gram (Chana),bengal-gram,2026-09-20,5980,218
-Bengal Gram (Chana),bengal-gram,2026-09-27,6250,210
-Bengal Gram (Chana),bengal-gram,2026-10-04,6425,201
-Bengal Gram (Chana),bengal-gram,2026-10-11,6850,211
-Bengal Gram (Chana),bengal-gram,2026-10-18,6900,215
-Bengal Gram (Chana),bengal-gram,2026-10-25,6700,168
-Bengal Gram (Chana),bengal-gram,2026-11-01,6800,231
-Bengal Gram (Chana),bengal-gram,2026-11-08,6774,184
-Bengal Gram (Chana),bengal-gram,2026-11-15,7000,173
-Bengal Gram (Chana),bengal-gram,2026-11-22,6990,214
-Betel leaves,betal-leaves,2026-08-23,15000,18
-Betel leaves,betal-leaves,2026-08-30,15000,20
-Betel leaves,betal-leaves,2026-09-06,12500,22
-Betel leaves,betal-leaves,2026-09-13,13500,20
-Betel leaves,betal-leaves,2026-09-20,15000,21
-Betel leaves,betal-leaves,2026-09-27,15000,22
-Betel leaves,betal-leaves,2026-10-04,15000,21
-Betel leaves,betal-leaves,2026-10-11,15000,20
+Beans,beans,2026-11-22,7750,174
+Beans,beans,2026-11-29,7000,177
+Beetroot,beetroot,2026-08-23,5000,241
+Beetroot,beetroot,2026-08-30,4750,238
+Beetroot,beetroot,2026-09-06,4500,244
+Beetroot,beetroot,2026-09-13,4300,254
+Beetroot,beetroot,2026-09-20,4500,255
+Beetroot,beetroot,2026-09-27,4500,254
+Beetroot,beetroot,2026-10-04,4500,251
+Beetroot,beetroot,2026-10-11,4500,257
+Beetroot,beetroot,2026-10-18,4500,242
+Beetroot,beetroot,2026-10-25,4500,232
+Beetroot,beetroot,2026-11-01,4500,244
+Beetroot,beetroot,2026-11-08,4250,228
+Beetroot,beetroot,2026-11-15,4450,221
+Beetroot,beetroot,2026-11-22,4500,242
+Beetroot,beetroot,2026-11-29,4400,246
+Bengal Gram (Chana),bengal-gram,2026-08-23,5900,239
+Bengal Gram (Chana),bengal-gram,2026-08-30,5900,228
+Bengal Gram (Chana),bengal-gram,2026-09-06,5900,216
+Bengal Gram (Chana),bengal-gram,2026-09-13,6000,215
+Bengal Gram (Chana),bengal-gram,2026-09-20,6000,219
+Bengal Gram (Chana),bengal-gram,2026-09-27,6265,232
+Bengal Gram (Chana),bengal-gram,2026-10-04,6451,220
+Bengal Gram (Chana),bengal-gram,2026-10-11,6874,240
+Bengal Gram (Chana),bengal-gram,2026-10-18,6944,237
+Bengal Gram (Chana),bengal-gram,2026-10-25,6750,194
+Bengal Gram (Chana),bengal-gram,2026-11-01,6800,262
+Bengal Gram (Chana),bengal-gram,2026-11-08,6800,210
+Bengal Gram (Chana),bengal-gram,2026-11-15,7000,200
+Bengal Gram (Chana),bengal-gram,2026-11-22,7000,249
+Bengal Gram (Chana),bengal-gram,2026-11-29,7070,211
+Ber (jujube),ber,2026-09-20,1600,1
+Ber (jujube),ber,2026-10-11,6500,1
+Ber (jujube),ber,2026-10-18,6000,1
+Ber (jujube),ber,2026-10-25,5500,1
+Ber (jujube),ber,2026-11-01,5500,3
+Ber (jujube),ber,2026-11-08,4750,3
+Ber (jujube),ber,2026-11-15,5275,3
+Ber (jujube),ber,2026-11-22,5250,5
+Ber (jujube),ber,2026-11-29,5000,6
+Betel leaves,betal-leaves,2026-08-23,15500,17
+Betel leaves,betal-leaves,2026-08-30,15000,17
+Betel leaves,betal-leaves,2026-09-06,12500,20
+Betel leaves,betal-leaves,2026-09-13,14500,19
+Betel leaves,betal-leaves,2026-09-20,15000,20
+Betel leaves,betal-leaves,2026-09-27,15000,20
+Betel leaves,betal-leaves,2026-10-04,15000,19
+Betel leaves,betal-leaves,2026-10-11,15500,19
 Betel leaves,betal-leaves,2026-10-18,16000,19
 Betel leaves,betal-leaves,2026-10-25,17000,16
 Betel leaves,betal-leaves,2026-11-01,16000,20
 Betel leaves,betal-leaves,2026-11-08,15000,18
 Betel leaves,betal-leaves,2026-11-15,15000,18
 Betel leaves,betal-leaves,2026-11-22,16000,18
-Bitter gourd,bitter-gourd,2026-08-23,4500,447
-Bitter gourd,bitter-gourd,2026-08-30,4400,427
-Bitter gourd,bitter-gourd,2026-09-06,4250,433
-Bitter gourd,bitter-gourd,2026-09-13,4400,455
-Bitter gourd,bitter-gourd,2026-09-20,4400,438
-Bitter gourd,bitter-gourd,2026-09-27,4250,457
-Bitter gourd,bitter-gourd,2026-10-04,4500,437
-Bitter gourd,bitter-gourd,2026-10-11,4750,428
+Betel leaves,betal-leaves,2026-11-29,16000,18
+Bitter gourd,bitter-gourd,2026-08-23,4500,433
+Bitter gourd,bitter-gourd,2026-08-30,4400,411
+Bitter gourd,bitter-gourd,2026-09-06,4250,417
+Bitter gourd,bitter-gourd,2026-09-13,4400,438
+Bitter gourd,bitter-gourd,2026-09-20,4400,423
+Bitter gourd,bitter-gourd,2026-09-27,4250,442
+Bitter gourd,bitter-gourd,2026-10-04,4500,432
+Bitter gourd,bitter-gourd,2026-10-11,4750,419
 Bitter gourd,bitter-gourd,2026-10-18,5000,424
-Bitter gourd,bitter-gourd,2026-10-25,4750,355
-Bitter gourd,bitter-gourd,2026-11-01,4600,408
-Bitter gourd,bitter-gourd,2026-11-08,4750,385
-Bitter gourd,bitter-gourd,2026-11-15,4700,332
-Bitter gourd,bitter-gourd,2026-11-22,5000,388
+Bitter gourd,bitter-gourd,2026-10-25,4750,362
+Bitter gourd,bitter-gourd,2026-11-01,4600,417
+Bitter gourd,bitter-gourd,2026-11-08,4750,394
+Bitter gourd,bitter-gourd,2026-11-15,4750,342
+Bitter gourd,bitter-gourd,2026-11-22,5000,380
+Bitter gourd,bitter-gourd,2026-11-29,5000,376
 Black Gram (Urad),black-gram,2026-08-23,8000,70
-Black Gram (Urad),black-gram,2026-08-30,8124,70
-Black Gram (Urad),black-gram,2026-09-06,8050,79
-Black Gram (Urad),black-gram,2026-09-13,8150,98
-Black Gram (Urad),black-gram,2026-09-20,8000,121
-Black Gram (Urad),black-gram,2026-09-27,7900,151
-Black Gram (Urad),black-gram,2026-10-04,7725,185
-Black Gram (Urad),black-gram,2026-10-11,8081,196
-Black Gram (Urad),black-gram,2026-10-18,8113,201
-Black Gram (Urad),black-gram,2026-10-25,8201,158
-Black Gram (Urad),black-gram,2026-11-01,7878,197
-Black Gram (Urad),black-gram,2026-11-08,7800,152
-Black Gram (Urad),black-gram,2026-11-15,8000,127
-Black Gram (Urad),black-gram,2026-11-22,7900,177
-Black pepper,black-pepper,2026-08-23,67000,20
-Black pepper,black-pepper,2026-08-30,66000,16
-Black pepper,black-pepper,2026-09-06,67000,18
-Black pepper,black-pepper,2026-09-13,67000,18
-Black pepper,black-pepper,2026-09-20,67500,19
-Black pepper,black-pepper,2026-09-27,68000,20
-Black pepper,black-pepper,2026-10-04,68000,18
-Black pepper,black-pepper,2026-10-11,68000,22
-Black pepper,black-pepper,2026-10-18,69000,22
-Black pepper,black-pepper,2026-10-25,68000,13
-Black pepper,black-pepper,2026-11-01,69250,17
-Black pepper,black-pepper,2026-11-08,70599,13
-Black pepper,black-pepper,2026-11-15,71000,12
-Black pepper,black-pepper,2026-11-22,72000,19
-Bottle gourd,bottle-gourd,2026-08-23,2000,441
-Bottle gourd,bottle-gourd,2026-08-30,1900,401
-Bottle gourd,bottle-gourd,2026-09-06,1900,422
-Bottle gourd,bottle-gourd,2026-09-13,1800,429
-Bottle gourd,bottle-gourd,2026-09-20,1750,429
-Bottle gourd,bottle-gourd,2026-09-27,1850,423
-Bottle gourd,bottle-gourd,2026-10-04,1900,415
-Bottle gourd,bottle-gourd,2026-10-11,1800,431
-Bottle gourd,bottle-gourd,2026-10-18,1900,414
-Bottle gourd,bottle-gourd,2026-10-25,1850,366
-Bottle gourd,bottle-gourd,2026-11-01,1800,408
-Bottle gourd,bottle-gourd,2026-11-08,1900,340
-Bottle gourd,bottle-gourd,2026-11-15,1900,327
-Bottle gourd,bottle-gourd,2026-11-22,1980,402
-Brinjal,brinjal,2026-08-23,3400,608
-Brinjal,brinjal,2026-08-30,3250,606
-Brinjal,brinjal,2026-09-06,3150,601
-Brinjal,brinjal,2026-09-13,3000,625
-Brinjal,brinjal,2026-09-20,3100,612
-Brinjal,brinjal,2026-09-27,3000,636
-Brinjal,brinjal,2026-10-04,3100,616
-Brinjal,brinjal,2026-10-11,3200,603
-Brinjal,brinjal,2026-10-18,3000,633
-Brinjal,brinjal,2026-10-25,3000,488
-Brinjal,brinjal,2026-11-01,3250,579
-Brinjal,brinjal,2026-11-08,3650,498
-Brinjal,brinjal,2026-11-15,3500,538
-Brinjal,brinjal,2026-11-22,3600,607
+Black Gram (Urad),black-gram,2026-08-30,8138,71
+Black Gram (Urad),black-gram,2026-09-06,8100,77
+Black Gram (Urad),black-gram,2026-09-13,8177,93
+Black Gram (Urad),black-gram,2026-09-20,8098,116
+Black Gram (Urad),black-gram,2026-09-27,7996,144
+Black Gram (Urad),black-gram,2026-10-04,7800,176
+Black Gram (Urad),black-gram,2026-10-11,8150,200
+Black Gram (Urad),black-gram,2026-10-18,8200,202
+Black Gram (Urad),black-gram,2026-10-25,8256,162
+Black Gram (Urad),black-gram,2026-11-01,7978,207
+Black Gram (Urad),black-gram,2026-11-08,7900,158
+Black Gram (Urad),black-gram,2026-11-15,8000,131
+Black Gram (Urad),black-gram,2026-11-22,7995,182
+Black Gram (Urad),black-gram,2026-11-29,8000,156
+Black pepper,black-pepper,2026-08-23,66500,24
+Black pepper,black-pepper,2026-08-30,66000,19
+Black pepper,black-pepper,2026-09-06,66500,22
+Black pepper,black-pepper,2026-09-13,67000,24
+Black pepper,black-pepper,2026-09-20,67000,26
+Black pepper,black-pepper,2026-09-27,67000,25
+Black pepper,black-pepper,2026-10-04,68000,21
+Black pepper,black-pepper,2026-10-11,67000,27
+Black pepper,black-pepper,2026-10-18,68000,27
+Black pepper,black-pepper,2026-10-25,68000,17
+Black pepper,black-pepper,2026-11-01,69000,22
+Black pepper,black-pepper,2026-11-08,70319,16
+Black pepper,black-pepper,2026-11-15,71000,15
+Black pepper,black-pepper,2026-11-22,71000,22
+Black pepper,black-pepper,2026-11-29,72000,21
+Bottle gourd,bottle-gourd,2026-08-23,2000,430
+Bottle gourd,bottle-gourd,2026-08-30,1900,393
+Bottle gourd,bottle-gourd,2026-09-06,1900,412
+Bottle gourd,bottle-gourd,2026-09-13,1800,428
+Bottle gourd,bottle-gourd,2026-09-20,1750,424
+Bottle gourd,bottle-gourd,2026-09-27,1800,419
+Bottle gourd,bottle-gourd,2026-10-04,1850,413
+Bottle gourd,bottle-gourd,2026-10-11,1800,429
+Bottle gourd,bottle-gourd,2026-10-18,1900,420
+Bottle gourd,bottle-gourd,2026-10-25,1850,376
+Bottle gourd,bottle-gourd,2026-11-01,1800,422
+Bottle gourd,bottle-gourd,2026-11-08,1900,346
+Bottle gourd,bottle-gourd,2026-11-15,1900,339
+Bottle gourd,bottle-gourd,2026-11-22,1980,388
+Bottle gourd,bottle-gourd,2026-11-29,2000,393
+Brinjal,brinjal,2026-08-23,3400,602
+Brinjal,brinjal,2026-08-30,3250,603
+Brinjal,brinjal,2026-09-06,3175,596
+Brinjal,brinjal,2026-09-13,3000,626
+Brinjal,brinjal,2026-09-20,3000,615
+Brinjal,brinjal,2026-09-27,3000,633
+Brinjal,brinjal,2026-10-04,3100,618
+Brinjal,brinjal,2026-10-11,3200,606
+Brinjal,brinjal,2026-10-18,3000,637
+Brinjal,brinjal,2026-10-25,3000,499
+Brinjal,brinjal,2026-11-01,3250,598
+Brinjal,brinjal,2026-11-08,3600,512
+Brinjal,brinjal,2026-11-15,3500,555
+Brinjal,brinjal,2026-11-22,3700,598
+Brinjal,brinjal,2026-11-29,3750,584
 Broken rice,broken-rice,2026-08-23,2050,9
-Broken rice,broken-rice,2026-08-30,2100,6
+Broken rice,broken-rice,2026-08-30,2079,6
 Broken rice,broken-rice,2026-09-06,2050,6
-Broken rice,broken-rice,2026-09-13,2000,7
+Broken rice,broken-rice,2026-09-13,2025,6
 Broken rice,broken-rice,2026-09-20,2050,8
-Broken rice,broken-rice,2026-09-27,2000,11
+Broken rice,broken-rice,2026-09-27,2000,10
 Broken rice,broken-rice,2026-10-04,2050,5
-Broken rice,broken-rice,2026-10-11,2000,5
+Broken rice,broken-rice,2026-10-11,2000,4
 Broken rice,broken-rice,2026-10-18,2000,7
 Broken rice,broken-rice,2026-10-25,2300,8
 Broken rice,broken-rice,2026-11-08,2000,4
 Broken rice,broken-rice,2026-11-15,2125,2
-Broken rice,broken-rice,2026-11-22,2156,16
-Cabbage,cabbage,2026-08-23,2750,413
-Cabbage,cabbage,2026-08-30,2600,393
-Cabbage,cabbage,2026-09-06,2600,415
-Cabbage,cabbage,2026-09-13,2500,428
-Cabbage,cabbage,2026-09-20,2500,417
-Cabbage,cabbage,2026-09-27,2500,435
-Cabbage,cabbage,2026-10-04,2400,412
-Cabbage,cabbage,2026-10-11,2350,427
-Cabbage,cabbage,2026-10-18,2250,420
-Cabbage,cabbage,2026-10-25,2300,362
-Cabbage,cabbage,2026-11-01,2400,413
-Cabbage,cabbage,2026-11-08,2250,372
-Cabbage,cabbage,2026-11-15,2400,391
-Cabbage,cabbage,2026-11-22,2300,449
-Capsicum,capsicum,2026-08-23,5000,209
-Capsicum,capsicum,2026-08-30,5000,204
-Capsicum,capsicum,2026-09-06,4800,204
-Capsicum,capsicum,2026-09-13,4600,220
-Capsicum,capsicum,2026-09-20,4750,216
-Capsicum,capsicum,2026-09-27,5000,222
-Capsicum,capsicum,2026-10-04,5000,215
-Capsicum,capsicum,2026-10-11,5500,211
-Capsicum,capsicum,2026-10-18,5750,212
-Capsicum,capsicum,2026-10-25,6100,176
-Capsicum,capsicum,2026-11-01,5800,189
-Capsicum,capsicum,2026-11-08,5500,176
-Capsicum,capsicum,2026-11-15,5500,166
-Capsicum,capsicum,2026-11-22,5200,198
-Carrot,carrot,2026-08-23,6750,306
-Carrot,carrot,2026-08-30,6000,301
-Carrot,carrot,2026-09-06,5500,310
-Carrot,carrot,2026-09-13,5200,317
-Carrot,carrot,2026-09-20,5000,308
-Carrot,carrot,2026-09-27,4500,317
-Carrot,carrot,2026-10-04,4500,305
-Carrot,carrot,2026-10-11,4500,333
-Carrot,carrot,2026-10-18,4250,322
-Carrot,carrot,2026-10-25,4400,279
-Carrot,carrot,2026-11-01,4250,317
-Carrot,carrot,2026-11-08,4100,302
-Carrot,carrot,2026-11-15,4500,294
-Carrot,carrot,2026-11-22,4000,376
-Castor seed,castor-seed,2026-10-18,8088,36
-Castor seed,castor-seed,2026-10-25,8525,37
-Castor seed,castor-seed,2026-11-01,8252,37
-Castor seed,castor-seed,2026-11-08,7862,37
-Castor seed,castor-seed,2026-11-15,7564,4
-Castor seed,castor-seed,2026-11-22,7925,34
-Cauliflower,cauliflower,2026-08-23,3500,371
-Cauliflower,cauliflower,2026-08-30,3500,372
-Cauliflower,cauliflower,2026-09-06,3250,376
+Broken rice,broken-rice,2026-11-22,2155,15
+Broken rice,broken-rice,2026-11-29,2150,11
+Cabbage,cabbage,2026-08-23,2700,403
+Cabbage,cabbage,2026-08-30,2600,384
+Cabbage,cabbage,2026-09-06,2550,403
+Cabbage,cabbage,2026-09-13,2500,419
+Cabbage,cabbage,2026-09-20,2400,410
+Cabbage,cabbage,2026-09-27,2500,429
+Cabbage,cabbage,2026-10-04,2350,407
+Cabbage,cabbage,2026-10-11,2300,425
+Cabbage,cabbage,2026-10-18,2250,417
+Cabbage,cabbage,2026-10-25,2300,369
+Cabbage,cabbage,2026-11-01,2325,427
+Cabbage,cabbage,2026-11-08,2250,378
+Cabbage,cabbage,2026-11-15,2350,402
+Cabbage,cabbage,2026-11-22,2300,443
+Cabbage,cabbage,2026-11-29,2250,464
+Capsicum,capsicum,2026-08-23,5000,204
+Capsicum,capsicum,2026-08-30,5000,198
+Capsicum,capsicum,2026-09-06,4750,197
+Capsicum,capsicum,2026-09-13,4500,214
+Capsicum,capsicum,2026-09-20,4750,211
+Capsicum,capsicum,2026-09-27,5000,213
+Capsicum,capsicum,2026-10-04,5000,210
+Capsicum,capsicum,2026-10-11,5500,207
+Capsicum,capsicum,2026-10-18,5750,215
+Capsicum,capsicum,2026-10-25,6200,175
+Capsicum,capsicum,2026-11-01,5750,195
+Capsicum,capsicum,2026-11-08,5500,180
+Capsicum,capsicum,2026-11-15,5500,169
+Capsicum,capsicum,2026-11-22,5450,191
+Capsicum,capsicum,2026-11-29,5500,208
+Carrot,carrot,2026-08-23,6600,297
+Carrot,carrot,2026-08-30,6000,291
+Carrot,carrot,2026-09-06,5500,303
+Carrot,carrot,2026-09-13,5000,309
+Carrot,carrot,2026-09-20,5000,304
+Carrot,carrot,2026-09-27,4500,313
+Carrot,carrot,2026-10-04,4500,301
+Carrot,carrot,2026-10-11,4400,327
+Carrot,carrot,2026-10-18,4250,318
+Carrot,carrot,2026-10-25,4300,284
+Carrot,carrot,2026-11-01,4250,322
+Carrot,carrot,2026-11-08,4100,307
+Carrot,carrot,2026-11-15,4500,305
+Carrot,carrot,2026-11-22,4000,367
+Carrot,carrot,2026-11-29,3800,388
+Castor seed,castor-seed,2026-10-18,8090,38
+Castor seed,castor-seed,2026-10-25,8525,42
+Castor seed,castor-seed,2026-11-01,8250,40
+Castor seed,castor-seed,2026-11-08,7865,41
+Castor seed,castor-seed,2026-11-15,7597,5
+Castor seed,castor-seed,2026-11-22,7925,38
+Castor seed,castor-seed,2026-11-29,7780,41
+Cauliflower,cauliflower,2026-08-23,3500,363
+Cauliflower,cauliflower,2026-08-30,3500,366
+Cauliflower,cauliflower,2026-09-06,3250,373
 Cauliflower,cauliflower,2026-09-13,3250,388
-Cauliflower,cauliflower,2026-09-20,3250,393
-Cauliflower,cauliflower,2026-09-27,3200,416
-Cauliflower,cauliflower,2026-10-04,3200,415
-Cauliflower,cauliflower,2026-10-11,3200,417
-Cauliflower,cauliflower,2026-10-18,3000,432
-Cauliflower,cauliflower,2026-10-25,2900,388
-Cauliflower,cauliflower,2026-11-01,2750,429
-Cauliflower,cauliflower,2026-11-08,2750,364
-Cauliflower,cauliflower,2026-11-15,2750,355
-Cauliflower,cauliflower,2026-11-22,2500,474
-Chana dal,bengal-gram-dal,2026-08-23,7600,16
-Chana dal,bengal-gram-dal,2026-08-30,7656,15
-Chana dal,bengal-gram-dal,2026-09-06,7600,26
+Cauliflower,cauliflower,2026-09-20,3250,395
+Cauliflower,cauliflower,2026-09-27,3200,413
+Cauliflower,cauliflower,2026-10-04,3200,416
+Cauliflower,cauliflower,2026-10-11,3200,418
+Cauliflower,cauliflower,2026-10-18,3000,437
+Cauliflower,cauliflower,2026-10-25,2900,399
+Cauliflower,cauliflower,2026-11-01,2750,443
+Cauliflower,cauliflower,2026-11-08,2600,378
+Cauliflower,cauliflower,2026-11-15,2625,373
+Cauliflower,cauliflower,2026-11-22,2500,454
+Cauliflower,cauliflower,2026-11-29,2750,464
+Chana dal,bengal-gram-dal,2026-08-23,7600,14
+Chana dal,bengal-gram-dal,2026-08-30,7701,14
+Chana dal,bengal-gram-dal,2026-09-06,7601,23
 Chana dal,bengal-gram-dal,2026-09-13,7750,14
-Chana dal,bengal-gram-dal,2026-09-20,7765,16
+Chana dal,bengal-gram-dal,2026-09-20,7800,16
 Chana dal,bengal-gram-dal,2026-09-27,7900,17
-Chana dal,bengal-gram-dal,2026-10-04,7900,19
-Chana dal,bengal-gram-dal,2026-10-11,8318,16
-Chana dal,bengal-gram-dal,2026-10-18,8375,22
+Chana dal,bengal-gram-dal,2026-10-04,7912,17
+Chana dal,bengal-gram-dal,2026-10-11,8478,14
+Chana dal,bengal-gram-dal,2026-10-18,8388,21
 Chana dal,bengal-gram-dal,2026-10-25,8800,7
 Chana dal,bengal-gram-dal,2026-11-01,9875,9
 Chana dal,bengal-gram-dal,2026-11-08,10750,6
 Chana dal,bengal-gram-dal,2026-11-15,10000,6
 Chana dal,bengal-gram-dal,2026-11-22,9500,13
-Chilly capsicum,chilly-capsicum,2026-08-23,2600,32
-Chilly capsicum,chilly-capsicum,2026-08-30,2500,34
-Chilly capsicum,chilly-capsicum,2026-09-06,2000,31
+Chana dal,bengal-gram-dal,2026-11-29,10750,12
+Chilly capsicum,chilly-capsicum,2026-08-23,2600,33
+Chilly capsicum,chilly-capsicum,2026-08-30,2500,35
+Chilly capsicum,chilly-capsicum,2026-09-06,2200,32
 Chilly capsicum,chilly-capsicum,2026-09-13,2000,33
-Chilly capsicum,chilly-capsicum,2026-09-20,2180,32
-Chilly capsicum,chilly-capsicum,2026-09-27,2400,37
-Chilly capsicum,chilly-capsicum,2026-10-04,2500,34
+Chilly capsicum,chilly-capsicum,2026-09-20,2200,33
+Chilly capsicum,chilly-capsicum,2026-09-27,2500,38
+Chilly capsicum,chilly-capsicum,2026-10-04,2500,35
 Chilly capsicum,chilly-capsicum,2026-10-11,3000,29
-Chilly capsicum,chilly-capsicum,2026-10-18,3250,30
-Chilly capsicum,chilly-capsicum,2026-10-25,3000,27
-Chilly capsicum,chilly-capsicum,2026-11-01,3000,33
-Chilly capsicum,chilly-capsicum,2026-11-08,2725,25
-Chilly capsicum,chilly-capsicum,2026-11-15,3000,24
-Chilly capsicum,chilly-capsicum,2026-11-22,2750,31
-Chow chow (chayote),chow-chow,2026-08-23,3650,130
-Chow chow (chayote),chow-chow,2026-08-30,3700,129
-Chow chow (chayote),chow-chow,2026-09-06,3750,133
-Chow chow (chayote),chow-chow,2026-09-13,3350,138
-Chow chow (chayote),chow-chow,2026-09-20,3600,137
-Chow chow (chayote),chow-chow,2026-09-27,3500,139
-Chow chow (chayote),chow-chow,2026-10-04,3600,137
-Chow chow (chayote),chow-chow,2026-10-11,3500,139
-Chow chow (chayote),chow-chow,2026-10-18,3600,133
+Chilly capsicum,chilly-capsicum,2026-10-18,3300,31
+Chilly capsicum,chilly-capsicum,2026-10-25,3000,28
+Chilly capsicum,chilly-capsicum,2026-11-01,3000,34
+Chilly capsicum,chilly-capsicum,2026-11-08,2750,26
+Chilly capsicum,chilly-capsicum,2026-11-15,3000,26
+Chilly capsicum,chilly-capsicum,2026-11-22,2775,31
+Chilly capsicum,chilly-capsicum,2026-11-29,3000,30
+Chow chow (chayote),chow-chow,2026-08-23,3650,122
+Chow chow (chayote),chow-chow,2026-08-30,3650,121
+Chow chow (chayote),chow-chow,2026-09-06,3750,126
+Chow chow (chayote),chow-chow,2026-09-13,3350,132
+Chow chow (chayote),chow-chow,2026-09-20,3600,129
+Chow chow (chayote),chow-chow,2026-09-27,3500,131
+Chow chow (chayote),chow-chow,2026-10-04,3500,129
+Chow chow (chayote),chow-chow,2026-10-11,3500,131
+Chow chow (chayote),chow-chow,2026-10-18,3600,131
 Chow chow (chayote),chow-chow,2026-10-25,3600,131
 Chow chow (chayote),chow-chow,2026-11-01,3500,130
 Chow chow (chayote),chow-chow,2026-11-08,3500,128
 Chow chow (chayote),chow-chow,2026-11-15,3500,124
-Chow chow (chayote),chow-chow,2026-11-22,3300,133
-Cluster beans,cluster-beans,2026-08-23,3800,216
-Cluster beans,cluster-beans,2026-08-30,3750,210
-Cluster beans,cluster-beans,2026-09-06,3600,217
-Cluster beans,cluster-beans,2026-09-13,3600,222
-Cluster beans,cluster-beans,2026-09-20,3750,222
-Cluster beans,cluster-beans,2026-09-27,3750,225
-Cluster beans,cluster-beans,2026-10-04,3825,216
-Cluster beans,cluster-beans,2026-10-11,4000,214
-Cluster beans,cluster-beans,2026-10-18,3800,221
+Chow chow (chayote),chow-chow,2026-11-22,3300,131
+Chow chow (chayote),chow-chow,2026-11-29,3250,136
+Cluster beans,cluster-beans,2026-08-23,3800,208
+Cluster beans,cluster-beans,2026-08-30,3750,201
+Cluster beans,cluster-beans,2026-09-06,3600,208
+Cluster beans,cluster-beans,2026-09-13,3600,214
+Cluster beans,cluster-beans,2026-09-20,3750,212
+Cluster beans,cluster-beans,2026-09-27,3750,217
+Cluster beans,cluster-beans,2026-10-04,3800,208
+Cluster beans,cluster-beans,2026-10-11,4000,206
+Cluster beans,cluster-beans,2026-10-18,3800,212
 Cluster beans,cluster-beans,2026-10-25,3750,199
-Cluster beans,cluster-beans,2026-11-01,3800,211
-Cluster beans,cluster-beans,2026-11-08,4000,200
-Cluster beans,cluster-beans,2026-11-15,3850,203
-Cluster beans,cluster-beans,2026-11-22,4000,219
-Coconut,coconut,2026-08-23,5750,215
-Coconut,coconut,2026-08-30,5750,216
-Coconut,coconut,2026-09-06,5800,226
-Coconut,coconut,2026-09-13,5800,228
-Coconut,coconut,2026-09-20,5800,224
-Coconut,coconut,2026-09-27,5800,224
-Coconut,coconut,2026-10-04,5750,220
-Coconut,coconut,2026-10-11,5750,223
-Coconut,coconut,2026-10-18,5750,202
-Coconut,coconut,2026-10-25,5750,204
+Cluster beans,cluster-beans,2026-11-01,3800,212
+Cluster beans,cluster-beans,2026-11-08,4000,201
+Cluster beans,cluster-beans,2026-11-15,3850,204
+Cluster beans,cluster-beans,2026-11-22,4000,216
+Cluster beans,cluster-beans,2026-11-29,4000,217
+Coconut,coconut,2026-08-23,5750,203
+Coconut,coconut,2026-08-30,5750,207
+Coconut,coconut,2026-09-06,5800,215
+Coconut,coconut,2026-09-13,5800,217
+Coconut,coconut,2026-09-20,5800,213
+Coconut,coconut,2026-09-27,5800,213
+Coconut,coconut,2026-10-04,5800,210
+Coconut,coconut,2026-10-11,5750,213
+Coconut,coconut,2026-10-18,5750,199
+Coconut,coconut,2026-10-25,5750,206
 Coconut,coconut,2026-11-01,5800,211
-Coconut,coconut,2026-11-08,5750,202
+Coconut,coconut,2026-11-08,5750,203
 Coconut,coconut,2026-11-15,5750,202
-Coconut,coconut,2026-11-22,5750,207
-Coconut Seed,coconut-seed,2026-08-23,6000,8
+Coconut,coconut,2026-11-22,5750,205
+Coconut,coconut,2026-11-29,5750,208
+Coconut Seed,coconut-seed,2026-08-23,6150,7
 Coconut Seed,coconut-seed,2026-08-30,6500,8
-Coconut Seed,coconut-seed,2026-09-06,6000,9
-Coconut Seed,coconut-seed,2026-09-13,5900,8
+Coconut Seed,coconut-seed,2026-09-06,6150,9
+Coconut Seed,coconut-seed,2026-09-13,6000,8
 Coconut Seed,coconut-seed,2026-09-20,5500,7
 Coconut Seed,coconut-seed,2026-09-27,6000,9
 Coconut Seed,coconut-seed,2026-10-04,6000,8
@@ -424,562 +464,602 @@ Coconut Seed,coconut-seed,2026-11-01,6000,7
 Coconut Seed,coconut-seed,2026-11-08,5800,7
 Coconut Seed,coconut-seed,2026-11-15,5800,7
 Coconut Seed,coconut-seed,2026-11-22,5800,7
-Colocasia (arbi),colocasia,2026-08-23,4600,152
-Colocasia (arbi),colocasia,2026-08-30,4750,149
-Colocasia (arbi),colocasia,2026-09-06,4500,153
-Colocasia (arbi),colocasia,2026-09-13,4500,159
-Colocasia (arbi),colocasia,2026-09-20,4750,150
-Colocasia (arbi),colocasia,2026-09-27,4750,154
-Colocasia (arbi),colocasia,2026-10-04,4750,144
-Colocasia (arbi),colocasia,2026-10-11,4750,151
-Colocasia (arbi),colocasia,2026-10-18,5000,146
-Colocasia (arbi),colocasia,2026-10-25,5000,116
-Colocasia (arbi),colocasia,2026-11-01,4800,129
+Coconut Seed,coconut-seed,2026-11-29,6000,7
+Colocasia (arbi),colocasia,2026-08-23,4750,142
+Colocasia (arbi),colocasia,2026-08-30,4750,138
+Colocasia (arbi),colocasia,2026-09-06,4500,144
+Colocasia (arbi),colocasia,2026-09-13,4500,150
+Colocasia (arbi),colocasia,2026-09-20,4750,143
+Colocasia (arbi),colocasia,2026-09-27,4750,149
+Colocasia (arbi),colocasia,2026-10-04,4750,143
+Colocasia (arbi),colocasia,2026-10-11,4750,149
+Colocasia (arbi),colocasia,2026-10-18,4750,146
+Colocasia (arbi),colocasia,2026-10-25,4900,118
+Colocasia (arbi),colocasia,2026-11-01,4750,133
 Colocasia (arbi),colocasia,2026-11-08,5000,116
-Colocasia (arbi),colocasia,2026-11-15,5250,119
-Colocasia (arbi),colocasia,2026-11-22,5200,127
-Copra,copra,2026-08-23,15500,17
-Copra,copra,2026-08-30,16000,16
-Copra,copra,2026-09-06,14350,15
-Copra,copra,2026-09-13,16000,16
-Copra,copra,2026-09-20,16000,22
-Copra,copra,2026-09-27,14200,17
-Copra,copra,2026-10-04,16000,19
-Copra,copra,2026-10-11,14500,20
-Copra,copra,2026-10-18,13500,12
-Copra,copra,2026-10-25,14150,6
-Copra,copra,2026-11-01,14200,20
-Copra,copra,2026-11-08,14100,10
+Colocasia (arbi),colocasia,2026-11-15,5250,120
+Colocasia (arbi),colocasia,2026-11-22,5200,124
+Colocasia (arbi),colocasia,2026-11-29,5200,138
+Copra,copra,2026-08-23,16500,18
+Copra,copra,2026-08-30,16000,17
+Copra,copra,2026-09-06,15500,16
+Copra,copra,2026-09-13,16000,17
+Copra,copra,2026-09-20,16000,23
+Copra,copra,2026-09-27,16000,18
+Copra,copra,2026-10-04,16050,20
+Copra,copra,2026-10-11,15600,21
+Copra,copra,2026-10-18,13500,13
+Copra,copra,2026-10-25,14200,7
+Copra,copra,2026-11-01,14400,21
+Copra,copra,2026-11-08,14200,11
 Copra,copra,2026-11-15,14200,8
-Copra,copra,2026-11-22,14200,14
-Coriander leaves,coriander-leaves,2026-08-23,4250,236
-Coriander leaves,coriander-leaves,2026-08-30,4000,235
-Coriander leaves,coriander-leaves,2026-09-06,4000,247
-Coriander leaves,coriander-leaves,2026-09-13,4000,250
-Coriander leaves,coriander-leaves,2026-09-20,4500,257
-Coriander leaves,coriander-leaves,2026-09-27,4550,262
-Coriander leaves,coriander-leaves,2026-10-04,5750,252
-Coriander leaves,coriander-leaves,2026-10-11,6750,250
-Coriander leaves,coriander-leaves,2026-10-18,7200,261
-Coriander leaves,coriander-leaves,2026-10-25,7000,229
-Coriander leaves,coriander-leaves,2026-11-01,8000,251
-Coriander leaves,coriander-leaves,2026-11-08,7500,238
-Coriander leaves,coriander-leaves,2026-11-15,6250,213
-Coriander leaves,coriander-leaves,2026-11-22,4750,247
+Copra,copra,2026-11-22,14200,15
+Copra,copra,2026-11-29,14000,13
+Coriander leaves,coriander-leaves,2026-08-23,4250,228
+Coriander leaves,coriander-leaves,2026-08-30,4000,225
+Coriander leaves,coriander-leaves,2026-09-06,4000,238
+Coriander leaves,coriander-leaves,2026-09-13,4000,242
+Coriander leaves,coriander-leaves,2026-09-20,4500,248
+Coriander leaves,coriander-leaves,2026-09-27,4550,250
+Coriander leaves,coriander-leaves,2026-10-04,5750,242
+Coriander leaves,coriander-leaves,2026-10-11,6650,239
+Coriander leaves,coriander-leaves,2026-10-18,7000,251
+Coriander leaves,coriander-leaves,2026-10-25,7000,232
+Coriander leaves,coriander-leaves,2026-11-01,8000,254
+Coriander leaves,coriander-leaves,2026-11-08,7500,240
+Coriander leaves,coriander-leaves,2026-11-15,6250,217
+Coriander leaves,coriander-leaves,2026-11-22,4750,235
+Coriander leaves,coriander-leaves,2026-11-29,4500,246
 Coriander seed,corriander-seed,2026-08-23,14000,23
 Coriander seed,corriander-seed,2026-08-30,14000,24
-Coriander seed,corriander-seed,2026-09-06,13501,19
-Coriander seed,corriander-seed,2026-09-13,13500,24
+Coriander seed,corriander-seed,2026-09-06,13700,18
+Coriander seed,corriander-seed,2026-09-13,13500,22
 Coriander seed,corriander-seed,2026-09-20,13500,18
-Coriander seed,corriander-seed,2026-09-27,13478,23
-Coriander seed,corriander-seed,2026-10-04,13381,25
-Coriander seed,corriander-seed,2026-10-11,13600,25
-Coriander seed,corriander-seed,2026-10-18,14500,24
-Coriander seed,corriander-seed,2026-10-25,14595,17
-Coriander seed,corriander-seed,2026-11-01,14562,24
-Coriander seed,corriander-seed,2026-11-08,14500,16
-Coriander seed,corriander-seed,2026-11-15,14940,12
-Coriander seed,corriander-seed,2026-11-22,14950,22
-Cotton,cotton,2026-08-23,8600,36
-Cotton,cotton,2026-08-30,8328,46
+Coriander seed,corriander-seed,2026-09-27,13500,22
+Coriander seed,corriander-seed,2026-10-04,13432,24
+Coriander seed,corriander-seed,2026-10-11,13625,24
+Coriander seed,corriander-seed,2026-10-18,14550,23
+Coriander seed,corriander-seed,2026-10-25,14550,18
+Coriander seed,corriander-seed,2026-11-01,14500,25
+Coriander seed,corriander-seed,2026-11-08,14500,17
+Coriander seed,corriander-seed,2026-11-15,15000,12
+Coriander seed,corriander-seed,2026-11-22,15000,23
+Coriander seed,corriander-seed,2026-11-29,14100,25
+Cotton,cotton,2026-08-23,8700,38
+Cotton,cotton,2026-08-30,8438,47
 Cotton,cotton,2026-09-06,8200,52
-Cotton,cotton,2026-09-13,8652,78
-Cotton,cotton,2026-09-20,8722,98
-Cotton,cotton,2026-09-27,8500,120
-Cotton,cotton,2026-10-04,8330,139
-Cotton,cotton,2026-10-11,8500,145
-Cotton,cotton,2026-10-18,8981,158
-Cotton,cotton,2026-10-25,9096,140
-Cotton,cotton,2026-11-01,8925,180
-Cotton,cotton,2026-11-08,8800,145
-Cotton,cotton,2026-11-15,8808,120
-Cotton,cotton,2026-11-22,9000,195
-Cowpea (Bobbarlu),cowpea,2026-08-23,8281,11
+Cotton,cotton,2026-09-13,8700,81
+Cotton,cotton,2026-09-20,8750,103
+Cotton,cotton,2026-09-27,8553,127
+Cotton,cotton,2026-10-04,8350,147
+Cotton,cotton,2026-10-11,8550,157
+Cotton,cotton,2026-10-18,9000,168
+Cotton,cotton,2026-10-25,9100,152
+Cotton,cotton,2026-11-01,8950,199
+Cotton,cotton,2026-11-08,8800,157
+Cotton,cotton,2026-11-15,8814,140
+Cotton,cotton,2026-11-22,9000,216
+Cotton,cotton,2026-11-29,9030,230
+Cowpea (Bobbarlu),cowpea,2026-08-23,8199,11
 Cowpea (Bobbarlu),cowpea,2026-08-30,8200,11
-Cowpea (Bobbarlu),cowpea,2026-09-06,8112,10
-Cowpea (Bobbarlu),cowpea,2026-09-13,8400,11
-Cowpea (Bobbarlu),cowpea,2026-09-20,7475,14
-Cowpea (Bobbarlu),cowpea,2026-09-27,7890,13
-Cowpea (Bobbarlu),cowpea,2026-10-04,7580,18
-Cowpea (Bobbarlu),cowpea,2026-10-11,7675,15
-Cowpea (Bobbarlu),cowpea,2026-10-18,9000,15
+Cowpea (Bobbarlu),cowpea,2026-09-06,8106,10
+Cowpea (Bobbarlu),cowpea,2026-09-13,8399,11
+Cowpea (Bobbarlu),cowpea,2026-09-20,7400,14
+Cowpea (Bobbarlu),cowpea,2026-09-27,7800,13
+Cowpea (Bobbarlu),cowpea,2026-10-04,7508,18
+Cowpea (Bobbarlu),cowpea,2026-10-11,7675,14
+Cowpea (Bobbarlu),cowpea,2026-10-18,9000,13
 Cowpea (Bobbarlu),cowpea,2026-10-25,9000,8
 Cowpea (Bobbarlu),cowpea,2026-11-01,9197,9
 Cowpea (Bobbarlu),cowpea,2026-11-08,9000,9
 Cowpea (Bobbarlu),cowpea,2026-11-15,9100,8
-Cowpea (Bobbarlu),cowpea,2026-11-22,9100,15
-Cowpea (vegetable),cowpea-veg,2026-08-23,4800,142
-Cowpea (vegetable),cowpea-veg,2026-08-30,4500,118
-Cowpea (vegetable),cowpea-veg,2026-09-06,4275,137
-Cowpea (vegetable),cowpea-veg,2026-09-13,4500,141
-Cowpea (vegetable),cowpea-veg,2026-09-20,4400,149
-Cowpea (vegetable),cowpea-veg,2026-09-27,4500,153
-Cowpea (vegetable),cowpea-veg,2026-10-04,4750,143
-Cowpea (vegetable),cowpea-veg,2026-10-11,4600,161
-Cowpea (vegetable),cowpea-veg,2026-10-18,4500,159
+Cowpea (Bobbarlu),cowpea,2026-11-22,9156,15
+Cowpea (Bobbarlu),cowpea,2026-11-29,9100,8
+Cowpea (vegetable),cowpea-veg,2026-08-23,4900,138
+Cowpea (vegetable),cowpea-veg,2026-08-30,4500,113
+Cowpea (vegetable),cowpea-veg,2026-09-06,4400,132
+Cowpea (vegetable),cowpea-veg,2026-09-13,4500,137
+Cowpea (vegetable),cowpea-veg,2026-09-20,4300,146
+Cowpea (vegetable),cowpea-veg,2026-09-27,4500,149
+Cowpea (vegetable),cowpea-veg,2026-10-04,4750,137
+Cowpea (vegetable),cowpea-veg,2026-10-11,4600,154
+Cowpea (vegetable),cowpea-veg,2026-10-18,4500,150
 Cowpea (vegetable),cowpea-veg,2026-10-25,4250,118
-Cowpea (vegetable),cowpea-veg,2026-11-01,4700,131
+Cowpea (vegetable),cowpea-veg,2026-11-01,4700,132
 Cowpea (vegetable),cowpea-veg,2026-11-08,4800,133
-Cowpea (vegetable),cowpea-veg,2026-11-15,4850,126
-Cowpea (vegetable),cowpea-veg,2026-11-22,4750,146
-Cucumber,cucumber,2026-08-23,2600,402
-Cucumber,cucumber,2026-08-30,2700,390
-Cucumber,cucumber,2026-09-06,2750,390
-Cucumber,cucumber,2026-09-13,2700,403
-Cucumber,cucumber,2026-09-20,2800,410
-Cucumber,cucumber,2026-09-27,3000,423
-Cucumber,cucumber,2026-10-04,3000,391
-Cucumber,cucumber,2026-10-11,3000,388
-Cucumber,cucumber,2026-10-18,3100,377
-Cucumber,cucumber,2026-10-25,3100,333
-Cucumber,cucumber,2026-11-01,3000,370
-Cucumber,cucumber,2026-11-08,3000,299
-Cucumber,cucumber,2026-11-15,3000,304
-Cucumber,cucumber,2026-11-22,3000,375
-Cumin seed (Jeera),cummin-seed,2026-08-23,18500,40
-Cumin seed (Jeera),cummin-seed,2026-08-30,18630,37
-Cumin seed (Jeera),cummin-seed,2026-09-06,19112,28
+Cowpea (vegetable),cowpea-veg,2026-11-15,4800,126
+Cowpea (vegetable),cowpea-veg,2026-11-22,4750,142
+Cowpea (vegetable),cowpea-veg,2026-11-29,4600,159
+Cucumber,cucumber,2026-08-23,2550,388
+Cucumber,cucumber,2026-08-30,2600,371
+Cucumber,cucumber,2026-09-06,2700,378
+Cucumber,cucumber,2026-09-13,2600,395
+Cucumber,cucumber,2026-09-20,2800,403
+Cucumber,cucumber,2026-09-27,2900,420
+Cucumber,cucumber,2026-10-04,3000,388
+Cucumber,cucumber,2026-10-11,3000,382
+Cucumber,cucumber,2026-10-18,3100,373
+Cucumber,cucumber,2026-10-25,3100,340
+Cucumber,cucumber,2026-11-01,3000,380
+Cucumber,cucumber,2026-11-08,3000,307
+Cucumber,cucumber,2026-11-15,3000,314
+Cucumber,cucumber,2026-11-22,3000,364
+Cucumber,cucumber,2026-11-29,3000,357
+Cumin seed (Jeera),cummin-seed,2026-08-23,18500,39
+Cumin seed (Jeera),cummin-seed,2026-08-30,18640,36
+Cumin seed (Jeera),cummin-seed,2026-09-06,19125,27
 Cumin seed (Jeera),cummin-seed,2026-09-13,19100,35
-Cumin seed (Jeera),cummin-seed,2026-09-20,19188,38
-Cumin seed (Jeera),cummin-seed,2026-09-27,19600,36
-Cumin seed (Jeera),cummin-seed,2026-10-04,19875,40
-Cumin seed (Jeera),cummin-seed,2026-10-11,21802,40
+Cumin seed (Jeera),cummin-seed,2026-09-20,19200,40
+Cumin seed (Jeera),cummin-seed,2026-09-27,19580,37
+Cumin seed (Jeera),cummin-seed,2026-10-04,19875,42
+Cumin seed (Jeera),cummin-seed,2026-10-11,21800,39
 Cumin seed (Jeera),cummin-seed,2026-10-18,24250,36
-Cumin seed (Jeera),cummin-seed,2026-10-25,24500,32
-Cumin seed (Jeera),cummin-seed,2026-11-01,24000,40
-Cumin seed (Jeera),cummin-seed,2026-11-08,24255,37
-Cumin seed (Jeera),cummin-seed,2026-11-15,25750,25
-Cumin seed (Jeera),cummin-seed,2026-11-22,25500,36
-Custard apple,custard-apple,2026-08-23,4750,19
-Custard apple,custard-apple,2026-08-30,4600,19
-Custard apple,custard-apple,2026-09-06,4600,21
-Custard apple,custard-apple,2026-09-13,4500,21
-Custard apple,custard-apple,2026-09-20,4550,18
-Custard apple,custard-apple,2026-09-27,5000,20
-Custard apple,custard-apple,2026-10-04,4675,23
-Custard apple,custard-apple,2026-10-11,4550,24
-Custard apple,custard-apple,2026-10-18,4750,27
+Cumin seed (Jeera),cummin-seed,2026-10-25,24500,33
+Cumin seed (Jeera),cummin-seed,2026-11-01,24000,42
+Cumin seed (Jeera),cummin-seed,2026-11-08,24250,38
+Cumin seed (Jeera),cummin-seed,2026-11-15,25700,26
+Cumin seed (Jeera),cummin-seed,2026-11-22,25500,37
+Cumin seed (Jeera),cummin-seed,2026-11-29,24050,39
+Custard apple,custard-apple,2026-08-23,4750,17
+Custard apple,custard-apple,2026-08-30,4750,18
+Custard apple,custard-apple,2026-09-06,4675,20
+Custard apple,custard-apple,2026-09-13,4500,19
+Custard apple,custard-apple,2026-09-20,4600,16
+Custard apple,custard-apple,2026-09-27,5000,19
+Custard apple,custard-apple,2026-10-04,5000,21
+Custard apple,custard-apple,2026-10-11,4600,21
+Custard apple,custard-apple,2026-10-18,4750,26
 Custard apple,custard-apple,2026-10-25,4500,24
 Custard apple,custard-apple,2026-11-01,4500,25
 Custard apple,custard-apple,2026-11-08,4600,25
 Custard apple,custard-apple,2026-11-15,4500,24
 Custard apple,custard-apple,2026-11-22,4500,27
-Custard apple (Seetapal),seetapal,2026-08-23,4000,10
+Custard apple,custard-apple,2026-11-29,4500,37
+Custard apple (Seetapal),seetapal,2026-08-23,4000,9
 Custard apple (Seetapal),seetapal,2026-08-30,4825,8
-Custard apple (Seetapal),seetapal,2026-09-06,4500,7
-Custard apple (Seetapal),seetapal,2026-09-13,5450,11
-Custard apple (Seetapal),seetapal,2026-09-20,5000,11
-Custard apple (Seetapal),seetapal,2026-09-27,4700,9
+Custard apple (Seetapal),seetapal,2026-09-06,4000,8
+Custard apple (Seetapal),seetapal,2026-09-13,5400,12
+Custard apple (Seetapal),seetapal,2026-09-20,5375,11
+Custard apple (Seetapal),seetapal,2026-09-27,5000,9
 Custard apple (Seetapal),seetapal,2026-10-04,5000,10
-Custard apple (Seetapal),seetapal,2026-10-11,5500,9
+Custard apple (Seetapal),seetapal,2026-10-11,5650,8
 Custard apple (Seetapal),seetapal,2026-10-18,5500,14
-Custard apple (Seetapal),seetapal,2026-10-25,5750,16
+Custard apple (Seetapal),seetapal,2026-10-25,5625,16
 Custard apple (Seetapal),seetapal,2026-11-01,4500,16
 Custard apple (Seetapal),seetapal,2026-11-08,4500,19
 Custard apple (Seetapal),seetapal,2026-11-15,4500,15
-Custard apple (Seetapal),seetapal,2026-11-22,4000,17
+Custard apple (Seetapal),seetapal,2026-11-22,4000,16
+Custard apple (Seetapal),seetapal,2026-11-29,4000,16
 Dhaincha,dhaincha,2026-08-23,8700,1
-Dhaincha,dhaincha,2026-09-27,1500,1
 Dhaincha,dhaincha,2026-10-04,8038,1
 Dhaincha,dhaincha,2026-10-11,8675,6
-Dhaincha,dhaincha,2026-10-18,8388,8
+Dhaincha,dhaincha,2026-10-18,8400,7
 Dhaincha,dhaincha,2026-10-25,8244,9
 Dhaincha,dhaincha,2026-11-01,8250,10
 Dhaincha,dhaincha,2026-11-08,7851,8
 Dhaincha,dhaincha,2026-11-15,7690,3
 Dhaincha,dhaincha,2026-11-22,7231,10
-Drumstick,drumstick,2026-08-23,3600,236
-Drumstick,drumstick,2026-08-30,3600,227
-Drumstick,drumstick,2026-09-06,3600,235
-Drumstick,drumstick,2026-09-13,3500,245
-Drumstick,drumstick,2026-09-20,3850,242
-Drumstick,drumstick,2026-09-27,4500,257
-Drumstick,drumstick,2026-10-04,4800,236
-Drumstick,drumstick,2026-10-11,5200,247
-Drumstick,drumstick,2026-10-18,5750,256
-Drumstick,drumstick,2026-10-25,6500,218
-Drumstick,drumstick,2026-11-01,8000,226
-Drumstick,drumstick,2026-11-08,8000,210
-Drumstick,drumstick,2026-11-15,8500,206
-Drumstick,drumstick,2026-11-22,9750,227
-Dry ginger,ginger-dry,2026-08-23,11000,19
-Dry ginger,ginger-dry,2026-08-30,10000,15
-Dry ginger,ginger-dry,2026-09-06,11000,17
-Dry ginger,ginger-dry,2026-09-13,12000,16
-Dry ginger,ginger-dry,2026-09-20,12000,20
-Dry ginger,ginger-dry,2026-09-27,12550,16
-Dry ginger,ginger-dry,2026-10-04,12500,17
-Dry ginger,ginger-dry,2026-10-11,10500,18
-Dry ginger,ginger-dry,2026-10-18,10750,19
-Dry ginger,ginger-dry,2026-10-25,7000,13
-Dry ginger,ginger-dry,2026-11-01,6500,12
-Dry ginger,ginger-dry,2026-11-08,6500,9
-Dry ginger,ginger-dry,2026-11-15,7000,8
-Dry ginger,ginger-dry,2026-11-22,6500,12
-Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-08-23,4500,158
-Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-08-30,4500,161
-Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-09-06,4400,154
-Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-09-13,4250,161
-Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-09-20,4400,164
-Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-09-27,4250,163
-Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-10-04,4400,161
-Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-10-11,4250,168
-Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-10-18,4250,172
+Dhaincha,dhaincha,2026-11-29,6856,8
+Drumstick,drumstick,2026-08-23,3650,229
+Drumstick,drumstick,2026-08-30,3600,218
+Drumstick,drumstick,2026-09-06,3600,225
+Drumstick,drumstick,2026-09-13,3500,237
+Drumstick,drumstick,2026-09-20,3800,231
+Drumstick,drumstick,2026-09-27,4500,249
+Drumstick,drumstick,2026-10-04,4800,228
+Drumstick,drumstick,2026-10-11,5200,240
+Drumstick,drumstick,2026-10-18,5750,245
+Drumstick,drumstick,2026-10-25,6500,219
+Drumstick,drumstick,2026-11-01,8000,228
+Drumstick,drumstick,2026-11-08,8000,211
+Drumstick,drumstick,2026-11-15,8500,208
+Drumstick,drumstick,2026-11-22,9750,217
+Drumstick,drumstick,2026-11-29,11000,218
+Dry ginger,ginger-dry,2026-08-23,11900,17
+Dry ginger,ginger-dry,2026-08-30,11900,14
+Dry ginger,ginger-dry,2026-09-06,12050,17
+Dry ginger,ginger-dry,2026-09-13,12100,16
+Dry ginger,ginger-dry,2026-09-20,12500,19
+Dry ginger,ginger-dry,2026-09-27,12700,17
+Dry ginger,ginger-dry,2026-10-04,12525,17
+Dry ginger,ginger-dry,2026-10-11,11000,18
+Dry ginger,ginger-dry,2026-10-18,10000,21
+Dry ginger,ginger-dry,2026-10-25,7000,16
+Dry ginger,ginger-dry,2026-11-01,6500,13
+Dry ginger,ginger-dry,2026-11-08,6600,10
+Dry ginger,ginger-dry,2026-11-15,7000,10
+Dry ginger,ginger-dry,2026-11-22,6500,16
+Dry ginger,ginger-dry,2026-11-29,6200,12
+Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-08-23,4500,152
+Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-08-30,4500,154
+Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-09-06,4300,148
+Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-09-13,4250,155
+Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-09-20,4250,158
+Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-09-27,4250,157
+Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-10-04,4275,153
+Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-10-11,4250,161
+Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-10-18,4250,165
 Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-10-25,4400,147
 Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-11-01,4400,160
 Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-11-08,4400,148
 Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-11-15,4400,148
-Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-11-22,4250,167
-Fennel (Saunf),soanf,2026-08-23,9000,15
-Fennel (Saunf),soanf,2026-08-30,9500,13
-Fennel (Saunf),soanf,2026-09-06,9700,11
+Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-11-22,4250,164
+Elephant foot yam (Suran),elephant-yam-amorphophallus,2026-11-29,4250,161
+Fennel (Saunf),soanf,2026-08-23,9000,14
+Fennel (Saunf),soanf,2026-08-30,9400,11
+Fennel (Saunf),soanf,2026-09-06,9775,11
 Fennel (Saunf),soanf,2026-09-13,10000,9
-Fennel (Saunf),soanf,2026-09-20,10200,13
+Fennel (Saunf),soanf,2026-09-20,10000,13
 Fennel (Saunf),soanf,2026-09-27,10500,14
-Fennel (Saunf),soanf,2026-10-04,10356,13
-Fennel (Saunf),soanf,2026-10-11,11104,13
-Fennel (Saunf),soanf,2026-10-18,11750,15
-Fennel (Saunf),soanf,2026-10-25,11992,8
-Fennel (Saunf),soanf,2026-11-01,12375,10
-Fennel (Saunf),soanf,2026-11-08,12500,11
+Fennel (Saunf),soanf,2026-10-04,10303,12
+Fennel (Saunf),soanf,2026-10-11,11025,13
+Fennel (Saunf),soanf,2026-10-18,11639,13
+Fennel (Saunf),soanf,2026-10-25,12184,9
+Fennel (Saunf),soanf,2026-11-01,12350,11
+Fennel (Saunf),soanf,2026-11-08,12500,12
 Fennel (Saunf),soanf,2026-11-15,11000,5
-Fennel (Saunf),soanf,2026-11-22,14450,9
-Fish,fish,2026-08-23,12500,19
-Fish,fish,2026-08-30,8750,20
-Fish,fish,2026-09-06,14000,20
-Fish,fish,2026-09-13,11750,18
-Fish,fish,2026-09-20,9250,21
-Fish,fish,2026-09-27,9900,21
-Fish,fish,2026-10-04,9000,20
-Fish,fish,2026-10-11,9900,18
-Fish,fish,2026-10-18,9900,17
+Fennel (Saunf),soanf,2026-11-22,14388,9
+Fennel (Saunf),soanf,2026-11-29,13415,12
+Fish,fish,2026-08-23,12500,18
+Fish,fish,2026-08-30,9900,18
+Fish,fish,2026-09-06,13750,18
+Fish,fish,2026-09-13,10700,17
+Fish,fish,2026-09-20,9900,20
+Fish,fish,2026-09-27,9900,18
+Fish,fish,2026-10-04,9000,18
+Fish,fish,2026-10-11,11500,16
+Fish,fish,2026-10-18,9900,14
 Fish,fish,2026-10-25,9000,16
 Fish,fish,2026-11-01,20000,8
 Fish,fish,2026-11-08,21000,9
-Fish,fish,2026-11-15,10500,10
-Fish,fish,2026-11-22,7500,20
+Fish,fish,2026-11-15,10550,10
+Fish,fish,2026-11-22,7250,20
+Fish,fish,2026-11-29,9350,17
 Foxtail millet (Navane),foxtail-millet,2026-08-23,3826,3
 Foxtail millet (Navane),foxtail-millet,2026-08-30,4027,4
 Foxtail millet (Navane),foxtail-millet,2026-09-06,3840,2
-Foxtail millet (Navane),foxtail-millet,2026-09-13,3802,4
+Foxtail millet (Navane),foxtail-millet,2026-09-13,3828,4
 Foxtail millet (Navane),foxtail-millet,2026-09-20,3725,5
-Foxtail millet (Navane),foxtail-millet,2026-09-27,3942,3
-Foxtail millet (Navane),foxtail-millet,2026-10-04,3935,7
+Foxtail millet (Navane),foxtail-millet,2026-09-27,4152,3
+Foxtail millet (Navane),foxtail-millet,2026-10-04,3937,7
 Foxtail millet (Navane),foxtail-millet,2026-10-11,3900,3
-Foxtail millet (Navane),foxtail-millet,2026-10-18,4000,4
+Foxtail millet (Navane),foxtail-millet,2026-10-18,4126,4
 Foxtail millet (Navane),foxtail-millet,2026-10-25,3900,4
-Foxtail millet (Navane),foxtail-millet,2026-11-01,4622,4
+Foxtail millet (Navane),foxtail-millet,2026-11-01,4556,5
 Foxtail millet (Navane),foxtail-millet,2026-11-08,4925,5
 Foxtail millet (Navane),foxtail-millet,2026-11-15,5345,4
-Foxtail millet (Navane),foxtail-millet,2026-11-22,5176,4
-French beans,french-beans,2026-08-23,6300,70
-French beans,french-beans,2026-08-30,5500,67
-French beans,french-beans,2026-09-06,5000,70
-French beans,french-beans,2026-09-13,5200,74
-French beans,french-beans,2026-09-20,5000,73
-French beans,french-beans,2026-09-27,5000,74
-French beans,french-beans,2026-10-04,5000,70
-French beans,french-beans,2026-10-11,5500,72
-French beans,french-beans,2026-10-18,5000,72
-French beans,french-beans,2026-10-25,5200,54
-French beans,french-beans,2026-11-01,5500,65
-French beans,french-beans,2026-11-08,5250,51
-French beans,french-beans,2026-11-15,5500,47
+Foxtail millet (Navane),foxtail-millet,2026-11-22,5154,4
+Foxtail millet (Navane),foxtail-millet,2026-11-29,5169,5
+French beans,french-beans,2026-08-23,6500,68
+French beans,french-beans,2026-08-30,5750,65
+French beans,french-beans,2026-09-06,5150,68
+French beans,french-beans,2026-09-13,5200,72
+French beans,french-beans,2026-09-20,5000,74
+French beans,french-beans,2026-09-27,5000,76
+French beans,french-beans,2026-10-04,5150,69
+French beans,french-beans,2026-10-11,5500,74
+French beans,french-beans,2026-10-18,5000,74
+French beans,french-beans,2026-10-25,5200,57
+French beans,french-beans,2026-11-01,5500,69
+French beans,french-beans,2026-11-08,5250,56
+French beans,french-beans,2026-11-15,5500,52
 French beans,french-beans,2026-11-22,5000,65
-Garlic,garlic,2026-08-23,15000,242
-Garlic,garlic,2026-08-30,15400,234
-Garlic,garlic,2026-09-06,15550,228
-Garlic,garlic,2026-09-13,15814,238
-Garlic,garlic,2026-09-20,16000,248
-Garlic,garlic,2026-09-27,16000,248
-Garlic,garlic,2026-10-04,15000,243
-Garlic,garlic,2026-10-11,15200,254
-Garlic,garlic,2026-10-18,15000,246
-Garlic,garlic,2026-10-25,17950,196
-Garlic,garlic,2026-11-01,17000,215
-Garlic,garlic,2026-11-08,18950,184
-Garlic,garlic,2026-11-15,19000,172
-Garlic,garlic,2026-11-22,16000,238
-Ginger,ginger,2026-08-23,14000,313
-Ginger,ginger,2026-08-30,14000,309
-Ginger,ginger,2026-09-06,13500,320
-Ginger,ginger,2026-09-13,13000,328
-Ginger,ginger,2026-09-20,12250,338
-Ginger,ginger,2026-09-27,12250,339
-Ginger,ginger,2026-10-04,11005,323
-Ginger,ginger,2026-10-11,10750,339
-Ginger,ginger,2026-10-18,10000,332
-Ginger,ginger,2026-10-25,10500,279
-Ginger,ginger,2026-11-01,9500,291
-Ginger,ginger,2026-11-08,9000,263
-Ginger,ginger,2026-11-15,8500,254
-Ginger,ginger,2026-11-22,7800,327
+French beans,french-beans,2026-11-29,4000,67
+Garlic,garlic,2026-08-23,15000,235
+Garlic,garlic,2026-08-30,15000,226
+Garlic,garlic,2026-09-06,15000,219
+Garlic,garlic,2026-09-13,15500,231
+Garlic,garlic,2026-09-20,15500,241
+Garlic,garlic,2026-09-27,15750,240
+Garlic,garlic,2026-10-04,15000,237
+Garlic,garlic,2026-10-11,15000,247
+Garlic,garlic,2026-10-18,15000,240
+Garlic,garlic,2026-10-25,17500,198
+Garlic,garlic,2026-11-01,17000,220
+Garlic,garlic,2026-11-08,18500,186
+Garlic,garlic,2026-11-15,19000,173
+Garlic,garlic,2026-11-22,16000,235
+Garlic,garlic,2026-11-29,18000,257
+Ginger,ginger,2026-08-23,14000,304
+Ginger,ginger,2026-08-30,13500,299
+Ginger,ginger,2026-09-06,13000,309
+Ginger,ginger,2026-09-13,12500,321
+Ginger,ginger,2026-09-20,12000,331
+Ginger,ginger,2026-09-27,12000,334
+Ginger,ginger,2026-10-04,11000,316
+Ginger,ginger,2026-10-11,10200,329
+Ginger,ginger,2026-10-18,10000,333
+Ginger,ginger,2026-10-25,10000,286
+Ginger,ginger,2026-11-01,9200,295
+Ginger,ginger,2026-11-08,9000,268
+Ginger,ginger,2026-11-15,8500,257
+Ginger,ginger,2026-11-22,7800,319
+Ginger,ginger,2026-11-29,7500,341
 Grapes,grapes,2026-08-23,10000,38
-Grapes,grapes,2026-08-30,10000,36
-Grapes,grapes,2026-09-06,10000,39
-Grapes,grapes,2026-09-13,10000,39
-Grapes,grapes,2026-09-20,10500,38
-Grapes,grapes,2026-09-27,11000,43
+Grapes,grapes,2026-08-30,10000,35
+Grapes,grapes,2026-09-06,10000,37
+Grapes,grapes,2026-09-13,10000,38
+Grapes,grapes,2026-09-20,11000,37
+Grapes,grapes,2026-09-27,10875,43
 Grapes,grapes,2026-10-04,10500,41
-Grapes,grapes,2026-10-11,11000,43
-Grapes,grapes,2026-10-18,10500,39
-Grapes,grapes,2026-10-25,11000,39
-Grapes,grapes,2026-11-01,10000,44
-Grapes,grapes,2026-11-08,10000,40
+Grapes,grapes,2026-10-11,11000,41
+Grapes,grapes,2026-10-18,10250,41
+Grapes,grapes,2026-10-25,11000,40
+Grapes,grapes,2026-11-01,10000,45
+Grapes,grapes,2026-11-08,10000,42
 Grapes,grapes,2026-11-15,10000,37
 Grapes,grapes,2026-11-22,10000,49
-Green Chilli,green-chilli,2026-08-23,4500,558
-Green Chilli,green-chilli,2026-08-30,4500,559
-Green Chilli,green-chilli,2026-09-06,4200,559
-Green Chilli,green-chilli,2026-09-13,4000,566
-Green Chilli,green-chilli,2026-09-20,4500,560
-Green Chilli,green-chilli,2026-09-27,4400,577
-Green Chilli,green-chilli,2026-10-04,4750,580
-Green Chilli,green-chilli,2026-10-11,5000,559
-Green Chilli,green-chilli,2026-10-18,5000,552
-Green Chilli,green-chilli,2026-10-25,5000,489
-Green Chilli,green-chilli,2026-11-01,4800,502
-Green Chilli,green-chilli,2026-11-08,4750,444
-Green Chilli,green-chilli,2026-11-15,5000,435
-Green Chilli,green-chilli,2026-11-22,4700,563
-Green Gram (Moong),green-gram,2026-08-23,6940,157
-Green Gram (Moong),green-gram,2026-08-30,7078,161
-Green Gram (Moong),green-gram,2026-09-06,7464,176
-Green Gram (Moong),green-gram,2026-09-13,7600,193
-Green Gram (Moong),green-gram,2026-09-20,7500,189
-Green Gram (Moong),green-gram,2026-09-27,7756,194
-Green Gram (Moong),green-gram,2026-10-04,7805,200
-Green Gram (Moong),green-gram,2026-10-11,8000,187
-Green Gram (Moong),green-gram,2026-10-18,8141,181
-Green Gram (Moong),green-gram,2026-10-25,8025,110
-Green Gram (Moong),green-gram,2026-11-01,7900,157
-Green Gram (Moong),green-gram,2026-11-08,7850,105
-Green Gram (Moong),green-gram,2026-11-15,8001,84
-Green Gram (Moong),green-gram,2026-11-22,7900,115
-Green avare (field beans),green-avare,2026-08-23,6000,161
-Green avare (field beans),green-avare,2026-08-30,5500,156
-Green avare (field beans),green-avare,2026-09-06,6000,165
-Green avare (field beans),green-avare,2026-09-13,6200,161
-Green avare (field beans),green-avare,2026-09-20,6500,165
-Green avare (field beans),green-avare,2026-09-27,8000,163
-Green avare (field beans),green-avare,2026-10-04,9500,159
-Green avare (field beans),green-avare,2026-10-11,8350,159
-Green avare (field beans),green-avare,2026-10-18,7500,160
-Green avare (field beans),green-avare,2026-10-25,7000,157
-Green avare (field beans),green-avare,2026-11-01,7950,154
-Green avare (field beans),green-avare,2026-11-08,8500,154
-Green avare (field beans),green-avare,2026-11-15,8000,152
-Green avare (field beans),green-avare,2026-11-22,8400,157
-Green chickpeas (Chholia),gram-raw,2026-08-23,5925,24
-Green chickpeas (Chholia),gram-raw,2026-08-30,6100,24
-Green chickpeas (Chholia),gram-raw,2026-09-06,6231,23
-Green chickpeas (Chholia),gram-raw,2026-09-13,6100,21
-Green chickpeas (Chholia),gram-raw,2026-09-20,6150,22
-Green chickpeas (Chholia),gram-raw,2026-09-27,6340,29
-Green chickpeas (Chholia),gram-raw,2026-10-04,6783,26
-Green chickpeas (Chholia),gram-raw,2026-10-11,6800,21
-Green chickpeas (Chholia),gram-raw,2026-10-18,7000,30
+Grapes,grapes,2026-11-29,10000,45
+Green Chilli,green-chilli,2026-08-23,4500,549
+Green Chilli,green-chilli,2026-08-30,4500,547
+Green Chilli,green-chilli,2026-09-06,4100,552
+Green Chilli,green-chilli,2026-09-13,4000,562
+Green Chilli,green-chilli,2026-09-20,4500,553
+Green Chilli,green-chilli,2026-09-27,4400,575
+Green Chilli,green-chilli,2026-10-04,4700,580
+Green Chilli,green-chilli,2026-10-11,5000,561
+Green Chilli,green-chilli,2026-10-18,5000,553
+Green Chilli,green-chilli,2026-10-25,5000,498
+Green Chilli,green-chilli,2026-11-01,4850,514
+Green Chilli,green-chilli,2026-11-08,4750,454
+Green Chilli,green-chilli,2026-11-15,5000,450
+Green Chilli,green-chilli,2026-11-22,4700,559
+Green Chilli,green-chilli,2026-11-29,5000,543
+Green Gram (Moong),green-gram,2026-08-23,6900,145
+Green Gram (Moong),green-gram,2026-08-30,7001,151
+Green Gram (Moong),green-gram,2026-09-06,7424,166
+Green Gram (Moong),green-gram,2026-09-13,7600,182
+Green Gram (Moong),green-gram,2026-09-20,7500,178
+Green Gram (Moong),green-gram,2026-09-27,7762,183
+Green Gram (Moong),green-gram,2026-10-04,7805,193
+Green Gram (Moong),green-gram,2026-10-11,8000,178
+Green Gram (Moong),green-gram,2026-10-18,8140,172
+Green Gram (Moong),green-gram,2026-10-25,8035,111
+Green Gram (Moong),green-gram,2026-11-01,7900,160
+Green Gram (Moong),green-gram,2026-11-08,7850,107
+Green Gram (Moong),green-gram,2026-11-15,8026,89
+Green Gram (Moong),green-gram,2026-11-22,7921,117
+Green Gram (Moong),green-gram,2026-11-29,7775,92
+Green avare (field beans),green-avare,2026-08-23,6200,152
+Green avare (field beans),green-avare,2026-08-30,5500,150
+Green avare (field beans),green-avare,2026-09-06,6000,156
+Green avare (field beans),green-avare,2026-09-13,6200,154
+Green avare (field beans),green-avare,2026-09-20,6500,157
+Green avare (field beans),green-avare,2026-09-27,8000,156
+Green avare (field beans),green-avare,2026-10-04,9500,151
+Green avare (field beans),green-avare,2026-10-11,8250,153
+Green avare (field beans),green-avare,2026-10-18,7500,156
+Green avare (field beans),green-avare,2026-10-25,7000,158
+Green avare (field beans),green-avare,2026-11-01,7900,155
+Green avare (field beans),green-avare,2026-11-08,8500,155
+Green avare (field beans),green-avare,2026-11-15,8000,153
+Green avare (field beans),green-avare,2026-11-22,8400,153
+Green avare (field beans),green-avare,2026-11-29,7500,158
+Green chickpeas (Chholia),gram-raw,2026-08-23,5980,21
+Green chickpeas (Chholia),gram-raw,2026-08-30,6155,23
+Green chickpeas (Chholia),gram-raw,2026-09-06,6471,21
+Green chickpeas (Chholia),gram-raw,2026-09-13,6100,20
+Green chickpeas (Chholia),gram-raw,2026-09-20,6151,20
+Green chickpeas (Chholia),gram-raw,2026-09-27,6450,26
+Green chickpeas (Chholia),gram-raw,2026-10-04,6917,25
+Green chickpeas (Chholia),gram-raw,2026-10-11,6775,19
+Green chickpeas (Chholia),gram-raw,2026-10-18,7000,25
 Green chickpeas (Chholia),gram-raw,2026-10-25,6593,17
 Green chickpeas (Chholia),gram-raw,2026-11-01,4600,3
 Green chickpeas (Chholia),gram-raw,2026-11-08,4800,3
 Green chickpeas (Chholia),gram-raw,2026-11-15,6950,3
-Green chickpeas (Chholia),gram-raw,2026-11-22,7000,30
-Green peas,green-peas,2026-08-23,7500,69
-Green peas,green-peas,2026-08-30,7500,72
-Green peas,green-peas,2026-09-06,7500,68
-Green peas,green-peas,2026-09-13,7350,74
-Green peas,green-peas,2026-09-20,7200,75
-Green peas,green-peas,2026-09-27,8000,81
-Green peas,green-peas,2026-10-04,8000,73
-Green peas,green-peas,2026-10-11,8000,83
-Green peas,green-peas,2026-10-18,7700,77
-Green peas,green-peas,2026-10-25,9200,67
-Green peas,green-peas,2026-11-01,6500,71
+Green chickpeas (Chholia),gram-raw,2026-11-22,7056,29
+Green chickpeas (Chholia),gram-raw,2026-11-29,6973,23
+Green peas,green-peas,2026-08-23,7500,68
+Green peas,green-peas,2026-08-30,7500,70
+Green peas,green-peas,2026-09-06,7500,67
+Green peas,green-peas,2026-09-13,7400,72
+Green peas,green-peas,2026-09-20,7268,74
+Green peas,green-peas,2026-09-27,8000,79
+Green peas,green-peas,2026-10-04,8000,71
+Green peas,green-peas,2026-10-11,8000,80
+Green peas,green-peas,2026-10-18,7700,75
+Green peas,green-peas,2026-10-25,9150,67
+Green peas,green-peas,2026-11-01,6100,71
 Green peas,green-peas,2026-11-08,8000,63
-Green peas,green-peas,2026-11-15,7700,72
-Green peas,green-peas,2026-11-22,5350,83
-Groundnut,groundnut,2026-08-23,7000,116
-Groundnut,groundnut,2026-08-30,7000,107
-Groundnut,groundnut,2026-09-06,7013,114
-Groundnut,groundnut,2026-09-13,7000,118
-Groundnut,groundnut,2026-09-20,7000,129
-Groundnut,groundnut,2026-09-27,7000,143
-Groundnut,groundnut,2026-10-04,7000,169
-Groundnut,groundnut,2026-10-11,7000,181
-Groundnut,groundnut,2026-10-18,7145,194
-Groundnut,groundnut,2026-10-25,7250,152
-Groundnut,groundnut,2026-11-01,7169,178
-Groundnut,groundnut,2026-11-08,7000,162
-Groundnut,groundnut,2026-11-15,7000,129
-Groundnut,groundnut,2026-11-22,7200,191
-Groundnut seed,ground-nut-seed,2026-08-23,10167,20
+Green peas,green-peas,2026-11-15,7700,73
+Green peas,green-peas,2026-11-22,5500,81
+Green peas,green-peas,2026-11-29,6000,91
+Groundnut,groundnut,2026-08-23,7000,113
+Groundnut,groundnut,2026-08-30,7048,105
+Groundnut,groundnut,2026-09-06,7064,107
+Groundnut,groundnut,2026-09-13,7000,115
+Groundnut,groundnut,2026-09-20,7000,125
+Groundnut,groundnut,2026-09-27,7000,137
+Groundnut,groundnut,2026-10-04,7000,165
+Groundnut,groundnut,2026-10-11,7000,174
+Groundnut,groundnut,2026-10-18,7155,188
+Groundnut,groundnut,2026-10-25,7250,158
+Groundnut,groundnut,2026-11-01,7174,182
+Groundnut,groundnut,2026-11-08,7000,166
+Groundnut,groundnut,2026-11-15,7000,131
+Groundnut,groundnut,2026-11-22,7200,198
+Groundnut,groundnut,2026-11-29,7228,173
+Groundnut seed,ground-nut-seed,2026-08-23,10400,18
 Groundnut seed,ground-nut-seed,2026-08-30,10500,19
-Groundnut seed,ground-nut-seed,2026-09-06,11800,10
+Groundnut seed,ground-nut-seed,2026-09-06,11500,11
 Groundnut seed,ground-nut-seed,2026-09-13,10500,16
-Groundnut seed,ground-nut-seed,2026-09-20,11100,14
-Groundnut seed,ground-nut-seed,2026-09-27,10500,15
-Groundnut seed,ground-nut-seed,2026-10-04,9500,16
-Groundnut seed,ground-nut-seed,2026-10-11,10750,17
-Groundnut seed,ground-nut-seed,2026-10-18,10710,17
+Groundnut seed,ground-nut-seed,2026-09-20,10832,14
+Groundnut seed,ground-nut-seed,2026-09-27,10500,16
+Groundnut seed,ground-nut-seed,2026-10-04,9375,17
+Groundnut seed,ground-nut-seed,2026-10-11,11000,17
+Groundnut seed,ground-nut-seed,2026-10-18,10960,16
 Groundnut seed,ground-nut-seed,2026-10-25,11100,12
 Groundnut seed,ground-nut-seed,2026-11-01,11100,16
 Groundnut seed,ground-nut-seed,2026-11-08,12000,13
 Groundnut seed,ground-nut-seed,2026-11-15,11500,10
 Groundnut seed,ground-nut-seed,2026-11-22,11100,16
-Guar (cluster beans),guar,2026-08-23,5800,52
-Guar (cluster beans),guar,2026-08-30,5638,55
+Groundnut seed,ground-nut-seed,2026-11-29,10200,15
+Guar (cluster beans),guar,2026-08-23,5850,51
+Guar (cluster beans),guar,2026-08-30,5646,53
 Guar (cluster beans),guar,2026-09-06,5400,48
 Guar (cluster beans),guar,2026-09-13,5000,50
-Guar (cluster beans),guar,2026-09-20,5000,52
-Guar (cluster beans),guar,2026-09-27,5000,52
-Guar (cluster beans),guar,2026-10-04,6000,52
-Guar (cluster beans),guar,2026-10-11,6350,63
-Guar (cluster beans),guar,2026-10-18,6275,61
-Guar (cluster beans),guar,2026-10-25,5000,44
-Guar (cluster beans),guar,2026-11-01,5000,61
-Guar (cluster beans),guar,2026-11-08,5000,46
-Guar (cluster beans),guar,2026-11-15,5500,39
-Guar (cluster beans),guar,2026-11-22,5500,65
-Guar seed,guar-seed,2026-08-23,5550,36
-Guar seed,guar-seed,2026-08-30,5650,24
-Guar seed,guar-seed,2026-09-06,5900,25
-Guar seed,guar-seed,2026-09-13,5898,20
-Guar seed,guar-seed,2026-09-20,5962,21
-Guar seed,guar-seed,2026-09-27,6098,28
-Guar seed,guar-seed,2026-10-04,6088,27
-Guar seed,guar-seed,2026-10-11,6450,28
-Guar seed,guar-seed,2026-10-18,7200,29
+Guar (cluster beans),guar,2026-09-20,5000,51
+Guar (cluster beans),guar,2026-09-27,5000,50
+Guar (cluster beans),guar,2026-10-04,6000,51
+Guar (cluster beans),guar,2026-10-11,6352,63
+Guar (cluster beans),guar,2026-10-18,6350,58
+Guar (cluster beans),guar,2026-10-25,5000,45
+Guar (cluster beans),guar,2026-11-01,5000,62
+Guar (cluster beans),guar,2026-11-08,5000,47
+Guar (cluster beans),guar,2026-11-15,5500,40
+Guar (cluster beans),guar,2026-11-22,5720,64
+Guar (cluster beans),guar,2026-11-29,5500,58
+Guar seed,guar-seed,2026-08-23,5550,33
+Guar seed,guar-seed,2026-08-30,5650,23
+Guar seed,guar-seed,2026-09-06,5900,24
+Guar seed,guar-seed,2026-09-13,5895,19
+Guar seed,guar-seed,2026-09-20,5961,20
+Guar seed,guar-seed,2026-09-27,6081,28
+Guar seed,guar-seed,2026-10-04,6100,26
+Guar seed,guar-seed,2026-10-11,6450,27
+Guar seed,guar-seed,2026-10-18,7168,28
 Guar seed,guar-seed,2026-10-25,7415,30
 Guar seed,guar-seed,2026-11-01,7250,33
 Guar seed,guar-seed,2026-11-08,7350,39
 Guar seed,guar-seed,2026-11-15,7700,19
-Guar seed,guar-seed,2026-11-22,7750,42
-Guava,guava,2026-08-23,5000,183
-Guava,guava,2026-08-30,5000,180
-Guava,guava,2026-09-06,5188,181
-Guava,guava,2026-09-13,5500,178
-Guava,guava,2026-09-20,5750,157
-Guava,guava,2026-09-27,6000,163
-Guava,guava,2026-10-04,6000,164
-Guava,guava,2026-10-11,6250,165
-Guava,guava,2026-10-18,6250,162
-Guava,guava,2026-10-25,6250,161
-Guava,guava,2026-11-01,6000,168
-Guava,guava,2026-11-08,6000,167
-Guava,guava,2026-11-15,5750,172
-Guava,guava,2026-11-22,5500,199
+Guar seed,guar-seed,2026-11-22,7730,43
+Guar seed,guar-seed,2026-11-29,7700,41
+Guava,guava,2026-08-23,4750,177
+Guava,guava,2026-08-30,5000,173
+Guava,guava,2026-09-06,5000,174
+Guava,guava,2026-09-13,5500,173
+Guava,guava,2026-09-20,5750,152
+Guava,guava,2026-09-27,6000,156
+Guava,guava,2026-10-04,6000,155
+Guava,guava,2026-10-11,6000,160
+Guava,guava,2026-10-18,6350,163
+Guava,guava,2026-10-25,6300,163
+Guava,guava,2026-11-01,6000,171
+Guava,guava,2026-11-08,6000,169
+Guava,guava,2026-11-15,5800,172
+Guava,guava,2026-11-22,5750,195
+Guava,guava,2026-11-29,5700,200
 Horse gram (Kulthi),kulthi,2026-08-23,5250,7
-Horse gram (Kulthi),kulthi,2026-08-30,5418,5
-Horse gram (Kulthi),kulthi,2026-09-06,4918,8
+Horse gram (Kulthi),kulthi,2026-08-30,5209,6
+Horse gram (Kulthi),kulthi,2026-09-06,4922,8
 Horse gram (Kulthi),kulthi,2026-09-13,5250,8
-Horse gram (Kulthi),kulthi,2026-09-20,5500,9
-Horse gram (Kulthi),kulthi,2026-09-27,5300,10
+Horse gram (Kulthi),kulthi,2026-09-20,5500,8
+Horse gram (Kulthi),kulthi,2026-09-27,5290,10
 Horse gram (Kulthi),kulthi,2026-10-04,5100,10
-Horse gram (Kulthi),kulthi,2026-10-11,5560,11
-Horse gram (Kulthi),kulthi,2026-10-18,5376,9
+Horse gram (Kulthi),kulthi,2026-10-11,5780,11
+Horse gram (Kulthi),kulthi,2026-10-18,5534,8
 Horse gram (Kulthi),kulthi,2026-10-25,5000,8
 Horse gram (Kulthi),kulthi,2026-11-01,5860,10
 Horse gram (Kulthi),kulthi,2026-11-08,5850,10
 Horse gram (Kulthi),kulthi,2026-11-15,5371,5
 Horse gram (Kulthi),kulthi,2026-11-22,5975,8
-Indian beans (Seam),indian-beans,2026-08-23,5750,52
-Indian beans (Seam),indian-beans,2026-08-30,5750,49
-Indian beans (Seam),indian-beans,2026-09-06,5750,56
-Indian beans (Seam),indian-beans,2026-09-13,5800,57
-Indian beans (Seam),indian-beans,2026-09-20,5900,58
-Indian beans (Seam),indian-beans,2026-09-27,6000,52
-Indian beans (Seam),indian-beans,2026-10-04,6400,51
-Indian beans (Seam),indian-beans,2026-10-11,6750,52
-Indian beans (Seam),indian-beans,2026-10-18,6600,48
+Horse gram (Kulthi),kulthi,2026-11-29,5349,8
+Indian beans (Seam),indian-beans,2026-08-23,5750,48
+Indian beans (Seam),indian-beans,2026-08-30,5750,45
+Indian beans (Seam),indian-beans,2026-09-06,5750,52
+Indian beans (Seam),indian-beans,2026-09-13,5750,53
+Indian beans (Seam),indian-beans,2026-09-20,5800,54
+Indian beans (Seam),indian-beans,2026-09-27,6000,48
+Indian beans (Seam),indian-beans,2026-10-04,6500,47
+Indian beans (Seam),indian-beans,2026-10-11,6750,48
+Indian beans (Seam),indian-beans,2026-10-18,6675,47
 Indian beans (Seam),indian-beans,2026-10-25,6250,51
 Indian beans (Seam),indian-beans,2026-11-01,6000,49
-Indian beans (Seam),indian-beans,2026-11-08,6250,54
+Indian beans (Seam),indian-beans,2026-11-08,6250,55
 Indian beans (Seam),indian-beans,2026-11-15,6250,55
-Indian beans (Seam),indian-beans,2026-11-22,6500,59
-Isabgol (psyllium),isabgul,2026-08-23,10750,11
-Isabgol (psyllium),isabgul,2026-08-30,11325,6
-Isabgol (psyllium),isabgul,2026-09-06,11438,9
-Isabgol (psyllium),isabgul,2026-09-13,11100,8
-Isabgol (psyllium),isabgul,2026-09-20,11500,8
-Isabgol (psyllium),isabgul,2026-09-27,11750,13
-Isabgol (psyllium),isabgul,2026-10-04,12200,12
-Isabgol (psyllium),isabgul,2026-10-11,13000,13
+Indian beans (Seam),indian-beans,2026-11-22,6500,58
+Indian beans (Seam),indian-beans,2026-11-29,6900,57
+Isabgol (psyllium),isabgul,2026-08-23,10775,12
+Isabgol (psyllium),isabgul,2026-08-30,11325,7
+Isabgol (psyllium),isabgul,2026-09-06,11450,10
+Isabgol (psyllium),isabgul,2026-09-13,11275,8
+Isabgol (psyllium),isabgul,2026-09-20,11550,8
+Isabgol (psyllium),isabgul,2026-09-27,11775,13
+Isabgol (psyllium),isabgul,2026-10-04,12400,12
+Isabgol (psyllium),isabgul,2026-10-11,13125,13
 Isabgol (psyllium),isabgul,2026-10-18,13500,11
 Isabgol (psyllium),isabgul,2026-10-25,14000,8
-Isabgol (psyllium),isabgul,2026-11-01,13860,12
+Isabgol (psyllium),isabgul,2026-11-01,13910,12
 Isabgol (psyllium),isabgul,2026-11-08,14331,8
-Isabgol (psyllium),isabgul,2026-11-15,15400,4
-Isabgol (psyllium),isabgul,2026-11-22,15778,12
-Ivy gourd (tindora),ivy-gourd,2026-08-23,4388,58
-Ivy gourd (tindora),ivy-gourd,2026-08-30,3350,50
+Isabgol (psyllium),isabgul,2026-11-15,15800,4
+Isabgol (psyllium),isabgul,2026-11-22,15785,12
+Isabgol (psyllium),isabgul,2026-11-29,15000,12
+Ivy gourd (tindora),ivy-gourd,2026-08-23,4400,58
+Ivy gourd (tindora),ivy-gourd,2026-08-30,3500,49
 Ivy gourd (tindora),ivy-gourd,2026-09-06,3300,51
 Ivy gourd (tindora),ivy-gourd,2026-09-13,3500,60
 Ivy gourd (tindora),ivy-gourd,2026-09-20,3800,59
-Ivy gourd (tindora),ivy-gourd,2026-09-27,3650,62
+Ivy gourd (tindora),ivy-gourd,2026-09-27,3750,61
 Ivy gourd (tindora),ivy-gourd,2026-10-04,4000,55
 Ivy gourd (tindora),ivy-gourd,2026-10-11,4000,54
 Ivy gourd (tindora),ivy-gourd,2026-10-18,3600,60
-Ivy gourd (tindora),ivy-gourd,2026-10-25,3300,50
+Ivy gourd (tindora),ivy-gourd,2026-10-25,3300,51
 Ivy gourd (tindora),ivy-gourd,2026-11-01,3000,56
-Ivy gourd (tindora),ivy-gourd,2026-11-08,3200,49
+Ivy gourd (tindora),ivy-gourd,2026-11-08,3150,49
 Ivy gourd (tindora),ivy-gourd,2026-11-15,3500,45
-Ivy gourd (tindora),ivy-gourd,2026-11-22,3500,61
-Jackfruit,jack-fruit,2026-08-23,3000,10
-Jackfruit,jack-fruit,2026-08-30,3250,9
-Jackfruit,jack-fruit,2026-09-06,3250,10
-Jackfruit,jack-fruit,2026-09-13,3250,9
-Jackfruit,jack-fruit,2026-09-20,3250,9
-Jackfruit,jack-fruit,2026-09-27,3750,7
-Jackfruit,jack-fruit,2026-10-04,3250,10
-Jackfruit,jack-fruit,2026-10-11,3250,9
-Jackfruit,jack-fruit,2026-10-18,3750,10
+Ivy gourd (tindora),ivy-gourd,2026-11-22,3500,59
+Ivy gourd (tindora),ivy-gourd,2026-11-29,3700,49
+Jackfruit,jack-fruit,2026-08-23,3000,8
+Jackfruit,jack-fruit,2026-08-30,3750,7
+Jackfruit,jack-fruit,2026-09-06,3500,7
+Jackfruit,jack-fruit,2026-09-13,3750,6
+Jackfruit,jack-fruit,2026-09-20,3750,6
+Jackfruit,jack-fruit,2026-09-27,3750,6
+Jackfruit,jack-fruit,2026-10-04,3750,7
+Jackfruit,jack-fruit,2026-10-11,3750,6
+Jackfruit,jack-fruit,2026-10-18,3750,7
 Jackfruit,jack-fruit,2026-10-25,4000,6
 Jackfruit,jack-fruit,2026-11-01,3750,7
 Jackfruit,jack-fruit,2026-11-08,4700,8
 Jackfruit,jack-fruit,2026-11-15,4700,6
 Jackfruit,jack-fruit,2026-11-22,4000,9
+Jackfruit,jack-fruit,2026-11-29,3738,7
 Jaggery,jaggery,2026-08-23,4500,37
-Jaggery,jaggery,2026-08-30,4700,37
+Jaggery,jaggery,2026-08-30,4795,39
 Jaggery,jaggery,2026-09-06,4601,33
-Jaggery,jaggery,2026-09-13,4792,36
-Jaggery,jaggery,2026-09-20,4700,37
-Jaggery,jaggery,2026-09-27,4586,42
-Jaggery,jaggery,2026-10-04,4583,44
-Jaggery,jaggery,2026-10-11,4676,49
-Jaggery,jaggery,2026-10-18,4800,55
-Jaggery,jaggery,2026-10-25,4650,42
-Jaggery,jaggery,2026-11-01,4778,27
-Jaggery,jaggery,2026-11-08,4625,28
-Jaggery,jaggery,2026-11-15,4550,29
-Jaggery,jaggery,2026-11-22,4500,62
-Jasmine,jasmine,2026-08-23,50000,18
-Jasmine,jasmine,2026-08-30,52500,16
-Jasmine,jasmine,2026-09-06,55000,17
-Jasmine,jasmine,2026-09-13,47500,21
-Jasmine,jasmine,2026-09-20,52500,20
-Jasmine,jasmine,2026-09-27,42500,18
-Jasmine,jasmine,2026-10-04,42500,20
-Jasmine,jasmine,2026-10-11,42500,20
-Jasmine,jasmine,2026-10-18,50000,18
+Jaggery,jaggery,2026-09-13,4783,37
+Jaggery,jaggery,2026-09-20,4705,37
+Jaggery,jaggery,2026-09-27,4603,42
+Jaggery,jaggery,2026-10-04,4600,45
+Jaggery,jaggery,2026-10-11,4700,50
+Jaggery,jaggery,2026-10-18,4800,54
+Jaggery,jaggery,2026-10-25,4650,43
+Jaggery,jaggery,2026-11-01,4752,28
+Jaggery,jaggery,2026-11-08,4602,28
+Jaggery,jaggery,2026-11-15,4537,30
+Jaggery,jaggery,2026-11-22,4464,66
+Jaggery,jaggery,2026-11-29,4400,63
+Jasmine,jasmine,2026-08-23,50000,16
+Jasmine,jasmine,2026-08-30,52500,14
+Jasmine,jasmine,2026-09-06,52500,16
+Jasmine,jasmine,2026-09-13,45000,18
+Jasmine,jasmine,2026-09-20,51000,18
+Jasmine,jasmine,2026-09-27,42500,17
+Jasmine,jasmine,2026-10-04,42500,17
+Jasmine,jasmine,2026-10-11,40000,17
+Jasmine,jasmine,2026-10-18,49500,16
 Jasmine,jasmine,2026-10-25,55000,15
 Jasmine,jasmine,2026-11-01,60000,18
 Jasmine,jasmine,2026-11-08,60000,15
 Jasmine,jasmine,2026-11-15,60000,14
-Jasmine,jasmine,2026-11-22,66250,13
-Jowar,jowar,2026-08-23,3032,92
-Jowar,jowar,2026-08-30,3041,90
-Jowar,jowar,2026-09-06,2800,91
-Jowar,jowar,2026-09-13,3060,82
-Jowar,jowar,2026-09-20,3200,90
-Jowar,jowar,2026-09-27,3375,90
-Jowar,jowar,2026-10-04,3500,98
-Jowar,jowar,2026-10-11,3705,89
-Jowar,jowar,2026-10-18,3500,99
-Jowar,jowar,2026-10-25,3904,69
-Jowar,jowar,2026-11-01,3725,88
-Jowar,jowar,2026-11-08,3750,69
-Jowar,jowar,2026-11-15,3688,60
-Jowar,jowar,2026-11-22,3688,92
+Jasmine,jasmine,2026-11-22,62500,12
+Jasmine,jasmine,2026-11-29,83750,11
+Jowar,jowar,2026-08-23,3050,89
+Jowar,jowar,2026-08-30,3100,83
+Jowar,jowar,2026-09-06,2796,83
+Jowar,jowar,2026-09-13,3200,79
+Jowar,jowar,2026-09-20,3200,83
+Jowar,jowar,2026-09-27,3400,91
+Jowar,jowar,2026-10-04,3500,99
+Jowar,jowar,2026-10-11,3800,87
+Jowar,jowar,2026-10-18,3700,91
+Jowar,jowar,2026-10-25,3924,71
+Jowar,jowar,2026-11-01,3744,93
+Jowar,jowar,2026-11-08,3750,73
+Jowar,jowar,2026-11-15,3700,62
+Jowar,jowar,2026-11-22,3532,92
+Jowar,jowar,2026-11-29,3700,108
 Jute,jute,2026-08-23,12500,13
 Jute,jute,2026-08-30,12300,12
 Jute,jute,2026-09-06,12300,13
@@ -988,12 +1068,13 @@ Jute,jute,2026-09-20,11800,13
 Jute,jute,2026-09-27,12300,13
 Jute,jute,2026-10-04,12800,13
 Jute,jute,2026-10-11,13300,13
-Jute,jute,2026-10-18,12400,13
+Jute,jute,2026-10-18,12400,12
 Jute,jute,2026-10-25,11300,5
 Jute,jute,2026-11-01,14300,13
 Jute,jute,2026-11-08,14000,9
 Jute,jute,2026-11-15,13700,9
 Jute,jute,2026-11-22,15500,11
+Jute,jute,2026-11-29,14750,7
 Kabuli chana,kabuli-chana,2026-08-23,7501,22
 Kabuli chana,kabuli-chana,2026-08-30,7466,24
 Kabuli chana,kabuli-chana,2026-09-06,7410,23
@@ -1002,199 +1083,214 @@ Kabuli chana,kabuli-chana,2026-09-20,7601,25
 Kabuli chana,kabuli-chana,2026-09-27,7950,24
 Kabuli chana,kabuli-chana,2026-10-04,8800,24
 Kabuli chana,kabuli-chana,2026-10-11,9301,26
-Kabuli chana,kabuli-chana,2026-10-18,8700,28
+Kabuli chana,kabuli-chana,2026-10-18,8700,27
 Kabuli chana,kabuli-chana,2026-10-25,8950,28
 Kabuli chana,kabuli-chana,2026-11-01,8700,28
 Kabuli chana,kabuli-chana,2026-11-08,8376,28
 Kabuli chana,kabuli-chana,2026-11-15,9740,21
-Kabuli chana,kabuli-chana,2026-11-22,9000,31
-Kakada (jasmine),kakada,2026-08-23,45000,8
-Kakada (jasmine),kakada,2026-08-30,37500,8
-Kakada (jasmine),kakada,2026-09-06,40000,10
-Kakada (jasmine),kakada,2026-09-13,40000,9
-Kakada (jasmine),kakada,2026-09-20,42500,10
-Kakada (jasmine),kakada,2026-09-27,37500,10
-Kakada (jasmine),kakada,2026-10-04,42500,11
-Kakada (jasmine),kakada,2026-10-11,40000,12
-Kakada (jasmine),kakada,2026-10-18,44000,8
+Kabuli chana,kabuli-chana,2026-11-22,9005,30
+Kabuli chana,kabuli-chana,2026-11-29,9000,29
+Kakada (jasmine),kakada,2026-08-23,47500,7
+Kakada (jasmine),kakada,2026-08-30,42500,7
+Kakada (jasmine),kakada,2026-09-06,40000,9
+Kakada (jasmine),kakada,2026-09-13,40000,8
+Kakada (jasmine),kakada,2026-09-20,42000,9
+Kakada (jasmine),kakada,2026-09-27,37500,9
+Kakada (jasmine),kakada,2026-10-04,40500,9
+Kakada (jasmine),kakada,2026-10-11,40000,10
+Kakada (jasmine),kakada,2026-10-18,42750,8
 Kakada (jasmine),kakada,2026-10-25,50000,7
 Kakada (jasmine),kakada,2026-11-01,53000,9
 Kakada (jasmine),kakada,2026-11-08,52000,6
 Kakada (jasmine),kakada,2026-11-15,55000,6
-Kakada (jasmine),kakada,2026-11-22,58750,8
-Kinnow,kinnow,2026-08-23,6850,1
+Kakada (jasmine),kakada,2026-11-22,53500,8
+Kakada (jasmine),kakada,2026-11-29,57500,8
+Kinnow,kinnow,2026-08-23,6200,1
 Kinnow,kinnow,2026-08-30,6500,1
 Kinnow,kinnow,2026-09-06,9000,1
 Kinnow,kinnow,2026-09-13,1905,2
 Kinnow,kinnow,2026-09-20,1850,2
 Kinnow,kinnow,2026-09-27,2050,4
-Kinnow,kinnow,2026-10-04,2250,6
+Kinnow,kinnow,2026-10-04,2000,7
 Kinnow,kinnow,2026-10-11,2250,6
 Kinnow,kinnow,2026-10-18,2200,7
 Kinnow,kinnow,2026-10-25,2250,9
-Kinnow,kinnow,2026-11-01,2500,13
-Kinnow,kinnow,2026-11-08,2700,10
-Kinnow,kinnow,2026-11-15,2500,11
-Kinnow,kinnow,2026-11-22,3250,30
-Knol khol,knol-khol,2026-08-23,4000,94
-Knol khol,knol-khol,2026-08-30,3950,91
-Knol khol,knol-khol,2026-09-06,3750,95
-Knol khol,knol-khol,2026-09-13,3750,101
-Knol khol,knol-khol,2026-09-20,4000,99
-Knol khol,knol-khol,2026-09-27,4000,96
-Knol khol,knol-khol,2026-10-04,4250,102
-Knol khol,knol-khol,2026-10-11,4400,100
-Knol khol,knol-khol,2026-10-18,4750,92
+Kinnow,kinnow,2026-11-01,2500,14
+Kinnow,kinnow,2026-11-08,2800,11
+Kinnow,kinnow,2026-11-15,2800,11
+Kinnow,kinnow,2026-11-22,3100,33
+Kinnow,kinnow,2026-11-29,3000,42
+Knol khol,knol-khol,2026-08-23,4000,89
+Knol khol,knol-khol,2026-08-30,3900,86
+Knol khol,knol-khol,2026-09-06,3750,90
+Knol khol,knol-khol,2026-09-13,3625,96
+Knol khol,knol-khol,2026-09-20,4000,94
+Knol khol,knol-khol,2026-09-27,4000,90
+Knol khol,knol-khol,2026-10-04,4250,96
+Knol khol,knol-khol,2026-10-11,4250,94
+Knol khol,knol-khol,2026-10-18,4750,90
 Knol khol,knol-khol,2026-10-25,5400,86
 Knol khol,knol-khol,2026-11-01,5400,92
 Knol khol,knol-khol,2026-11-08,5750,89
 Knol khol,knol-khol,2026-11-15,5500,85
-Knol khol,knol-khol,2026-11-22,5500,88
+Knol khol,knol-khol,2026-11-22,5500,87
+Knol khol,knol-khol,2026-11-29,4900,93
 Kodo millet (Varagu),kodo-millet,2026-08-23,2600,9
 Kodo millet (Varagu),kodo-millet,2026-08-30,2600,9
 Kodo millet (Varagu),kodo-millet,2026-09-06,2640,8
 Kodo millet (Varagu),kodo-millet,2026-09-13,2625,10
-Kodo millet (Varagu),kodo-millet,2026-09-20,2560,9
+Kodo millet (Varagu),kodo-millet,2026-09-20,2580,9
 Kodo millet (Varagu),kodo-millet,2026-09-27,2500,7
 Kodo millet (Varagu),kodo-millet,2026-10-04,2500,9
 Kodo millet (Varagu),kodo-millet,2026-10-11,2500,9
 Kodo millet (Varagu),kodo-millet,2026-10-18,2500,8
-Kodo millet (Varagu),kodo-millet,2026-10-25,2510,7
-Kodo millet (Varagu),kodo-millet,2026-11-01,2500,11
-Kodo millet (Varagu),kodo-millet,2026-11-08,2215,13
-Kodo millet (Varagu),kodo-millet,2026-11-15,2235,10
-Kodo millet (Varagu),kodo-millet,2026-11-22,2205,14
+Kodo millet (Varagu),kodo-millet,2026-10-25,2508,7
+Kodo millet (Varagu),kodo-millet,2026-11-01,2445,12
+Kodo millet (Varagu),kodo-millet,2026-11-08,2208,14
+Kodo millet (Varagu),kodo-millet,2026-11-15,2211,10
+Kodo millet (Varagu),kodo-millet,2026-11-22,2200,14
+Kodo millet (Varagu),kodo-millet,2026-11-29,2275,13
 Ladies finger,ladies-finger-2,2026-08-23,2500,21
-Ladies finger,ladies-finger-2,2026-08-30,2200,20
+Ladies finger,ladies-finger-2,2026-08-30,2250,19
 Ladies finger,ladies-finger-2,2026-09-06,2400,20
 Ladies finger,ladies-finger-2,2026-09-13,2200,24
 Ladies finger,ladies-finger-2,2026-09-20,2250,21
-Ladies finger,ladies-finger-2,2026-09-27,2200,22
+Ladies finger,ladies-finger-2,2026-09-27,2000,22
 Ladies finger,ladies-finger-2,2026-10-04,2800,21
 Ladies finger,ladies-finger-2,2026-10-11,2800,21
 Ladies finger,ladies-finger-2,2026-10-18,2800,20
 Ladies finger,ladies-finger-2,2026-10-25,2500,15
 Ladies finger,ladies-finger-2,2026-11-01,3000,21
 Ladies finger,ladies-finger-2,2026-11-08,3315,17
-Ladies finger,ladies-finger-2,2026-11-15,3000,14
-Ladies finger,ladies-finger-2,2026-11-22,3500,20
-Ladies finger (bhindi),ladies-finger,2026-08-23,3250,536
-Ladies finger (bhindi),ladies-finger,2026-08-30,3000,498
-Ladies finger (bhindi),ladies-finger,2026-09-06,3000,515
-Ladies finger (bhindi),ladies-finger,2026-09-13,3000,533
-Ladies finger (bhindi),ladies-finger,2026-09-20,3000,531
-Ladies finger (bhindi),ladies-finger,2026-09-27,3250,559
-Ladies finger (bhindi),ladies-finger,2026-10-04,3350,528
-Ladies finger (bhindi),ladies-finger,2026-10-11,3250,540
-Ladies finger (bhindi),ladies-finger,2026-10-18,3000,535
-Ladies finger (bhindi),ladies-finger,2026-10-25,3000,468
-Ladies finger (bhindi),ladies-finger,2026-11-01,3250,501
-Ladies finger (bhindi),ladies-finger,2026-11-08,3250,481
-Ladies finger (bhindi),ladies-finger,2026-11-15,3100,383
-Ladies finger (bhindi),ladies-finger,2026-11-22,3900,448
+Ladies finger,ladies-finger-2,2026-11-15,3000,15
+Ladies finger,ladies-finger-2,2026-11-22,3550,18
+Ladies finger,ladies-finger-2,2026-11-29,3350,18
+Ladies finger (bhindi),ladies-finger,2026-08-23,3250,516
+Ladies finger (bhindi),ladies-finger,2026-08-30,3000,483
+Ladies finger (bhindi),ladies-finger,2026-09-06,3000,498
+Ladies finger (bhindi),ladies-finger,2026-09-13,3000,518
+Ladies finger (bhindi),ladies-finger,2026-09-20,3000,519
+Ladies finger (bhindi),ladies-finger,2026-09-27,3250,538
+Ladies finger (bhindi),ladies-finger,2026-10-04,3400,515
+Ladies finger (bhindi),ladies-finger,2026-10-11,3300,528
+Ladies finger (bhindi),ladies-finger,2026-10-18,3000,530
+Ladies finger (bhindi),ladies-finger,2026-10-25,3000,477
+Ladies finger (bhindi),ladies-finger,2026-11-01,3250,509
+Ladies finger (bhindi),ladies-finger,2026-11-08,3250,487
+Ladies finger (bhindi),ladies-finger,2026-11-15,3100,391
+Ladies finger (bhindi),ladies-finger,2026-11-22,3900,434
+Ladies finger (bhindi),ladies-finger,2026-11-29,3750,428
 Lak (Teora),lak,2026-08-23,3100,18
-Lak (Teora),lak,2026-08-30,3152,18
-Lak (Teora),lak,2026-09-06,3180,16
-Lak (Teora),lak,2026-09-13,3250,20
-Lak (Teora),lak,2026-09-20,3255,18
+Lak (Teora),lak,2026-08-30,3162,17
+Lak (Teora),lak,2026-09-06,3192,16
+Lak (Teora),lak,2026-09-13,3270,19
+Lak (Teora),lak,2026-09-20,3260,17
 Lak (Teora),lak,2026-09-27,3400,19
 Lak (Teora),lak,2026-10-04,3400,16
-Lak (Teora),lak,2026-10-11,3565,18
-Lak (Teora),lak,2026-10-18,3550,19
+Lak (Teora),lak,2026-10-11,3575,18
+Lak (Teora),lak,2026-10-18,3555,19
 Lak (Teora),lak,2026-10-25,3418,15
-Lak (Teora),lak,2026-11-01,3408,24
+Lak (Teora),lak,2026-11-01,3405,25
 Lak (Teora),lak,2026-11-08,3350,19
 Lak (Teora),lak,2026-11-15,3455,16
-Lak (Teora),lak,2026-11-22,3308,18
-Leafy vegetables,leafy-vegetables,2026-08-23,3000,12
+Lak (Teora),lak,2026-11-22,3305,18
+Lak (Teora),lak,2026-11-29,3305,15
+Leafy vegetables,leafy-vegetables,2026-08-23,3000,13
 Leafy vegetables,leafy-vegetables,2026-08-30,3000,11
-Leafy vegetables,leafy-vegetables,2026-09-06,2500,12
-Leafy vegetables,leafy-vegetables,2026-09-13,2340,12
+Leafy vegetables,leafy-vegetables,2026-09-06,2750,12
+Leafy vegetables,leafy-vegetables,2026-09-13,2500,12
 Leafy vegetables,leafy-vegetables,2026-09-20,3000,13
-Leafy vegetables,leafy-vegetables,2026-09-27,3000,12
-Leafy vegetables,leafy-vegetables,2026-10-04,3000,13
-Leafy vegetables,leafy-vegetables,2026-10-11,3000,14
-Leafy vegetables,leafy-vegetables,2026-10-18,3000,12
-Leafy vegetables,leafy-vegetables,2026-10-25,3000,12
-Leafy vegetables,leafy-vegetables,2026-11-01,3000,15
-Leafy vegetables,leafy-vegetables,2026-11-08,2325,14
-Leafy vegetables,leafy-vegetables,2026-11-15,3000,16
-Leafy vegetables,leafy-vegetables,2026-11-22,3000,16
-Lemon,lemon,2026-08-23,8000,270
-Lemon,lemon,2026-08-30,9250,262
-Lemon,lemon,2026-09-06,11000,261
-Lemon,lemon,2026-09-13,12525,269
-Lemon,lemon,2026-09-20,15000,260
-Lemon,lemon,2026-09-27,15500,262
-Lemon,lemon,2026-10-04,15000,258
-Lemon,lemon,2026-10-11,15000,261
-Lemon,lemon,2026-10-18,14600,266
-Lemon,lemon,2026-10-25,15000,225
-Lemon,lemon,2026-11-01,15000,238
-Lemon,lemon,2026-11-08,13600,218
-Lemon,lemon,2026-11-15,13500,219
-Lemon,lemon,2026-11-22,12000,260
-"Lentil (Masur, whole)",lentil,2026-08-23,6400,57
-"Lentil (Masur, whole)",lentil,2026-08-30,6340,54
-"Lentil (Masur, whole)",lentil,2026-09-06,6520,48
-"Lentil (Masur, whole)",lentil,2026-09-13,6401,54
-"Lentil (Masur, whole)",lentil,2026-09-20,6400,56
-"Lentil (Masur, whole)",lentil,2026-09-27,6380,55
-"Lentil (Masur, whole)",lentil,2026-10-04,6400,50
-"Lentil (Masur, whole)",lentil,2026-10-11,6455,58
-"Lentil (Masur, whole)",lentil,2026-10-18,6221,56
+Leafy vegetables,leafy-vegetables,2026-09-27,2500,13
+Leafy vegetables,leafy-vegetables,2026-10-04,2800,15
+Leafy vegetables,leafy-vegetables,2026-10-11,2750,14
+Leafy vegetables,leafy-vegetables,2026-10-18,2800,14
+Leafy vegetables,leafy-vegetables,2026-10-25,3000,13
+Leafy vegetables,leafy-vegetables,2026-11-01,2565,16
+Leafy vegetables,leafy-vegetables,2026-11-08,2300,16
+Leafy vegetables,leafy-vegetables,2026-11-15,2700,18
+Leafy vegetables,leafy-vegetables,2026-11-22,2300,15
+Leafy vegetables,leafy-vegetables,2026-11-29,3000,14
+Lemon,lemon,2026-08-23,8000,264
+Lemon,lemon,2026-08-30,9250,255
+Lemon,lemon,2026-09-06,11000,253
+Lemon,lemon,2026-09-13,12500,260
+Lemon,lemon,2026-09-20,15000,254
+Lemon,lemon,2026-09-27,15500,254
+Lemon,lemon,2026-10-04,15000,247
+Lemon,lemon,2026-10-11,15000,252
+Lemon,lemon,2026-10-18,14500,259
+Lemon,lemon,2026-10-25,15000,228
+Lemon,lemon,2026-11-01,15000,241
+Lemon,lemon,2026-11-08,13500,220
+Lemon,lemon,2026-11-15,13500,220
+Lemon,lemon,2026-11-22,12000,254
+Lemon,lemon,2026-11-29,11500,255
+"Lentil (Masur, whole)",lentil,2026-08-23,6441,57
+"Lentil (Masur, whole)",lentil,2026-08-30,6385,53
+"Lentil (Masur, whole)",lentil,2026-09-06,6536,48
+"Lentil (Masur, whole)",lentil,2026-09-13,6410,53
+"Lentil (Masur, whole)",lentil,2026-09-20,6400,55
+"Lentil (Masur, whole)",lentil,2026-09-27,6385,55
+"Lentil (Masur, whole)",lentil,2026-10-04,6400,49
+"Lentil (Masur, whole)",lentil,2026-10-11,6484,57
+"Lentil (Masur, whole)",lentil,2026-10-18,6240,55
 "Lentil (Masur, whole)",lentil,2026-10-25,6438,48
 "Lentil (Masur, whole)",lentil,2026-11-01,6200,61
 "Lentil (Masur, whole)",lentil,2026-11-08,6000,60
 "Lentil (Masur, whole)",lentil,2026-11-15,6000,57
-"Lentil (Masur, whole)",lentil,2026-11-22,5895,64
-Lime,lime,2026-08-23,4000,73
-Lime,lime,2026-08-30,4600,70
-Lime,lime,2026-09-06,4750,72
-Lime,lime,2026-09-13,5250,73
-Lime,lime,2026-09-20,5750,71
-Lime,lime,2026-09-27,5600,79
-Lime,lime,2026-10-04,6250,80
-Lime,lime,2026-10-11,5500,81
-Lime,lime,2026-10-18,6000,81
+"Lentil (Masur, whole)",lentil,2026-11-22,5853,64
+"Lentil (Masur, whole)",lentil,2026-11-29,5805,62
+Lime,lime,2026-08-23,4000,70
+Lime,lime,2026-08-30,4562,68
+Lime,lime,2026-09-06,4750,71
+Lime,lime,2026-09-13,5375,71
+Lime,lime,2026-09-20,6000,71
+Lime,lime,2026-09-27,6000,77
+Lime,lime,2026-10-04,6500,78
+Lime,lime,2026-10-11,6000,78
+Lime,lime,2026-10-18,6000,78
 Lime,lime,2026-10-25,6000,76
 Lime,lime,2026-11-01,5500,81
 Lime,lime,2026-11-08,5500,76
 Lime,lime,2026-11-15,5500,71
-Lime,lime,2026-11-22,4875,82
-Linseed,linseed,2026-08-23,9351,18
-Linseed,linseed,2026-08-30,9001,15
-Linseed,linseed,2026-09-06,9050,19
-Linseed,linseed,2026-09-13,9198,17
+Lime,lime,2026-11-22,4900,79
+Lime,lime,2026-11-29,4500,81
+Linseed,linseed,2026-08-23,9351,16
+Linseed,linseed,2026-08-30,9000,15
+Linseed,linseed,2026-09-06,9038,18
+Linseed,linseed,2026-09-13,9196,16
 Linseed,linseed,2026-09-20,9194,19
-Linseed,linseed,2026-09-27,9090,17
-Linseed,linseed,2026-10-04,9101,23
+Linseed,linseed,2026-09-27,9085,17
+Linseed,linseed,2026-10-04,9100,22
 Linseed,linseed,2026-10-11,9500,16
-Linseed,linseed,2026-10-18,10025,23
+Linseed,linseed,2026-10-18,10012,20
 Linseed,linseed,2026-10-25,10194,16
 Linseed,linseed,2026-11-01,10175,18
 Linseed,linseed,2026-11-08,9943,17
 Linseed,linseed,2026-11-15,10000,14
 Linseed,linseed,2026-11-22,10200,18
-Liquid jaggery,rab-liquid-jaggery-molasses,2026-10-18,3113,4
-Liquid jaggery,rab-liquid-jaggery-molasses,2026-10-25,3900,8
+Linseed,linseed,2026-11-29,10105,15
+Liquid jaggery,rab-liquid-jaggery-molasses,2026-10-18,3000,4
+Liquid jaggery,rab-liquid-jaggery-molasses,2026-10-25,3925,8
 Liquid jaggery,rab-liquid-jaggery-molasses,2026-11-08,3660,3
 Liquid jaggery,rab-liquid-jaggery-molasses,2026-11-15,3900,3
 Liquid jaggery,rab-liquid-jaggery-molasses,2026-11-22,3500,4
+Liquid jaggery,rab-liquid-jaggery-molasses,2026-11-29,3100,2
 Little millet (Kutki),kutki,2026-08-23,7750,5
 Little millet (Kutki),kutki,2026-08-30,7261,4
 Little millet (Kutki),kutki,2026-09-06,7500,4
 Little millet (Kutki),kutki,2026-09-13,7500,4
-Little millet (Kutki),kutki,2026-09-20,7173,5
+Little millet (Kutki),kutki,2026-09-20,7100,5
 Little millet (Kutki),kutki,2026-09-27,7200,6
 Little millet (Kutki),kutki,2026-10-04,7256,5
-Little millet (Kutki),kutki,2026-10-11,7157,6
+Little millet (Kutki),kutki,2026-10-11,7150,7
 Little millet (Kutki),kutki,2026-10-18,7650,4
 Little millet (Kutki),kutki,2026-10-25,7220,5
 Little millet (Kutki),kutki,2026-11-01,7213,4
 Little millet (Kutki),kutki,2026-11-08,7425,3
 Little millet (Kutki),kutki,2026-11-15,7525,3
 Little millet (Kutki),kutki,2026-11-22,7000,2
+Little millet (Kutki),kutki,2026-11-29,6800,4
 Long melon (Kakri),long-melon,2026-08-23,1950,8
 Long melon (Kakri),long-melon,2026-08-30,1800,5
 Long melon (Kakri),long-melon,2026-09-06,1800,7
@@ -1209,193 +1305,208 @@ Long melon (Kakri),long-melon,2026-11-01,2400,9
 Long melon (Kakri),long-melon,2026-11-08,2800,7
 Long melon (Kakri),long-melon,2026-11-15,3500,5
 Long melon (Kakri),long-melon,2026-11-22,2900,12
-Mahua flowers,mahua,2026-08-23,3000,5
-Mahua flowers,mahua,2026-08-30,3100,4
-Mahua flowers,mahua,2026-09-06,3000,5
+Long melon (Kakri),long-melon,2026-11-29,3500,9
+Mahua flowers,mahua,2026-08-23,3000,6
+Mahua flowers,mahua,2026-08-30,3550,4
+Mahua flowers,mahua,2026-09-06,3000,4
 Mahua flowers,mahua,2026-09-13,3000,5
 Mahua flowers,mahua,2026-09-20,3000,4
 Mahua flowers,mahua,2026-09-27,3000,5
 Mahua flowers,mahua,2026-10-04,3000,3
 Mahua flowers,mahua,2026-10-11,3000,6
-Mahua flowers,mahua,2026-10-18,3000,6
+Mahua flowers,mahua,2026-10-18,3000,4
 Mahua flowers,mahua,2026-10-25,3000,3
 Mahua flowers,mahua,2026-11-01,4000,3
 Mahua flowers,mahua,2026-11-08,4000,3
 Mahua flowers,mahua,2026-11-15,3050,3
-Mahua flowers,mahua,2026-11-22,3550,2
-Maize,maize,2026-08-23,2252,258
-Maize,maize,2026-08-30,2260,254
-Maize,maize,2026-09-06,2300,259
-Maize,maize,2026-09-13,2300,260
-Maize,maize,2026-09-20,2300,257
-Maize,maize,2026-09-27,2300,285
-Maize,maize,2026-10-04,2300,323
-Maize,maize,2026-10-11,2300,343
-Maize,maize,2026-10-18,2310,387
-Maize,maize,2026-10-25,2396,288
-Maize,maize,2026-11-01,2500,370
-Maize,maize,2026-11-08,2600,300
-Maize,maize,2026-11-15,2690,274
-Maize,maize,2026-11-22,2750,357
-Mango,mango,2026-08-23,5000,9
+Mahua flowers,mahua,2026-11-22,3650,3
+Mahua flowers,mahua,2026-11-29,2500,3
+Maize,maize,2026-08-23,2250,241
+Maize,maize,2026-08-30,2250,236
+Maize,maize,2026-09-06,2300,246
+Maize,maize,2026-09-13,2300,240
+Maize,maize,2026-09-20,2300,240
+Maize,maize,2026-09-27,2300,263
+Maize,maize,2026-10-04,2275,301
+Maize,maize,2026-10-11,2300,321
+Maize,maize,2026-10-18,2312,379
+Maize,maize,2026-10-25,2400,302
+Maize,maize,2026-11-01,2500,394
+Maize,maize,2026-11-08,2600,322
+Maize,maize,2026-11-15,2700,283
+Maize,maize,2026-11-22,2750,380
+Maize,maize,2026-11-29,2650,304
+Mango,mango,2026-08-23,5050,9
 Mango,mango,2026-08-30,4750,9
-Mango,mango,2026-09-06,5550,8
+Mango,mango,2026-09-06,5600,8
 Mango,mango,2026-09-13,4500,7
 Mango,mango,2026-09-20,5525,7
 Mango,mango,2026-09-27,5100,7
-Mango,mango,2026-10-04,5625,8
-Mango,mango,2026-10-11,5000,7
-Mango,mango,2026-10-18,2975,6
-Mango,mango,2026-10-25,9425,8
-Mango,mango,2026-11-01,4800,7
-Mango,mango,2026-11-08,5200,8
+Mango,mango,2026-10-04,5750,8
+Mango,mango,2026-10-11,6000,8
+Mango,mango,2026-10-18,4175,7
+Mango,mango,2026-10-25,9250,9
+Mango,mango,2026-11-01,5100,8
+Mango,mango,2026-11-08,5300,9
 Mango,mango,2026-11-15,3333,6
 Mango,mango,2026-11-22,8550,7
-Mango (raw and ripe),mango-raw-ripe,2026-08-23,6500,104
-Mango (raw and ripe),mango-raw-ripe,2026-08-30,7000,93
-Mango (raw and ripe),mango-raw-ripe,2026-09-06,7500,105
-Mango (raw and ripe),mango-raw-ripe,2026-09-13,8750,99
-Mango (raw and ripe),mango-raw-ripe,2026-09-20,9500,90
-Mango (raw and ripe),mango-raw-ripe,2026-09-27,10000,96
-Mango (raw and ripe),mango-raw-ripe,2026-10-04,10000,106
-Mango (raw and ripe),mango-raw-ripe,2026-10-11,9750,108
-Mango (raw and ripe),mango-raw-ripe,2026-10-18,9500,111
+Mango,mango,2026-11-29,6600,8
+Mango (raw and ripe),mango-raw-ripe,2026-08-23,6600,98
+Mango (raw and ripe),mango-raw-ripe,2026-08-30,7000,88
+Mango (raw and ripe),mango-raw-ripe,2026-09-06,7500,101
+Mango (raw and ripe),mango-raw-ripe,2026-09-13,8750,95
+Mango (raw and ripe),mango-raw-ripe,2026-09-20,9500,86
+Mango (raw and ripe),mango-raw-ripe,2026-09-27,10000,90
+Mango (raw and ripe),mango-raw-ripe,2026-10-04,10000,99
+Mango (raw and ripe),mango-raw-ripe,2026-10-11,9750,101
+Mango (raw and ripe),mango-raw-ripe,2026-10-18,9500,110
 Mango (raw and ripe),mango-raw-ripe,2026-10-25,9000,108
 Mango (raw and ripe),mango-raw-ripe,2026-11-01,8275,108
 Mango (raw and ripe),mango-raw-ripe,2026-11-08,7200,116
 Mango (raw and ripe),mango-raw-ripe,2026-11-15,7500,118
-Mango (raw and ripe),mango-raw-ripe,2026-11-22,7500,132
-Marigold,marigold,2026-08-23,20000,29
-Marigold,marigold,2026-08-30,17500,29
-Marigold,marigold,2026-09-06,15500,32
-Marigold,marigold,2026-09-13,19000,33
-Marigold,marigold,2026-09-20,19000,31
-Marigold,marigold,2026-09-27,13800,32
-Marigold,marigold,2026-10-04,11000,34
-Marigold,marigold,2026-10-11,11000,33
-Marigold,marigold,2026-10-18,15000,35
+Mango (raw and ripe),mango-raw-ripe,2026-11-22,7500,131
+Mango (raw and ripe),mango-raw-ripe,2026-11-29,7500,127
+Marigold,marigold,2026-08-23,19000,27
+Marigold,marigold,2026-08-30,17250,27
+Marigold,marigold,2026-09-06,14500,30
+Marigold,marigold,2026-09-13,18000,31
+Marigold,marigold,2026-09-20,19000,29
+Marigold,marigold,2026-09-27,13500,31
+Marigold,marigold,2026-10-04,11000,32
+Marigold,marigold,2026-10-11,11000,32
+Marigold,marigold,2026-10-18,15000,33
 Marigold,marigold,2026-10-25,17000,26
 Marigold,marigold,2026-11-01,12000,29
-Marigold,marigold,2026-11-08,10000,34
+Marigold,marigold,2026-11-08,10000,33
 Marigold,marigold,2026-11-15,10000,30
-Marigold,marigold,2026-11-22,10500,32
-Masur dal,masur-dal,2026-08-23,9300,38
-Masur dal,masur-dal,2026-08-30,9250,38
-Masur dal,masur-dal,2026-09-06,9758,43
-Masur dal,masur-dal,2026-09-13,9775,39
-Masur dal,masur-dal,2026-09-20,9765,36
-Masur dal,masur-dal,2026-09-27,9765,38
-Masur dal,masur-dal,2026-10-04,9500,42
-Masur dal,masur-dal,2026-10-11,9758,36
-Masur dal,masur-dal,2026-10-18,9765,41
+Marigold,marigold,2026-11-22,10500,29
+Marigold,marigold,2026-11-29,11000,32
+Masur dal,masur-dal,2026-08-23,9600,36
+Masur dal,masur-dal,2026-08-30,9500,37
+Masur dal,masur-dal,2026-09-06,9758,40
+Masur dal,masur-dal,2026-09-13,9800,36
+Masur dal,masur-dal,2026-09-20,9800,35
+Masur dal,masur-dal,2026-09-27,9765,37
+Masur dal,masur-dal,2026-10-04,9500,39
+Masur dal,masur-dal,2026-10-11,9782,35
+Masur dal,masur-dal,2026-10-18,9765,36
 Masur dal,masur-dal,2026-10-25,10600,15
 Masur dal,masur-dal,2026-11-01,10750,24
 Masur dal,masur-dal,2026-11-08,10750,23
 Masur dal,masur-dal,2026-11-15,10750,24
-Masur dal,masur-dal,2026-11-22,10400,35
+Masur dal,masur-dal,2026-11-22,10400,34
+Masur dal,masur-dal,2026-11-29,10500,35
 Mentha oil,mentha-oil,2026-10-18,137500,9
 Mentha oil,mentha-oil,2026-10-25,137033,8
 Mentha oil,mentha-oil,2026-11-08,143000,6
 Mentha oil,mentha-oil,2026-11-15,142000,5
 Mentha oil,mentha-oil,2026-11-22,143000,4
+Mentha oil,mentha-oil,2026-11-29,139000,1
 Methi (fenugreek) seeds,methi-seeds,2026-08-23,6300,28
-Methi (fenugreek) seeds,methi-seeds,2026-08-30,6300,20
-Methi (fenugreek) seeds,methi-seeds,2026-09-06,6299,25
-Methi (fenugreek) seeds,methi-seeds,2026-09-13,6300,25
-Methi (fenugreek) seeds,methi-seeds,2026-09-20,6300,29
-Methi (fenugreek) seeds,methi-seeds,2026-09-27,6250,27
-Methi (fenugreek) seeds,methi-seeds,2026-10-04,6228,31
-Methi (fenugreek) seeds,methi-seeds,2026-10-11,6788,26
-Methi (fenugreek) seeds,methi-seeds,2026-10-18,7332,28
+Methi (fenugreek) seeds,methi-seeds,2026-08-30,6250,18
+Methi (fenugreek) seeds,methi-seeds,2026-09-06,6282,21
+Methi (fenugreek) seeds,methi-seeds,2026-09-13,6294,24
+Methi (fenugreek) seeds,methi-seeds,2026-09-20,6250,28
+Methi (fenugreek) seeds,methi-seeds,2026-09-27,6250,25
+Methi (fenugreek) seeds,methi-seeds,2026-10-04,6200,28
+Methi (fenugreek) seeds,methi-seeds,2026-10-11,6762,25
+Methi (fenugreek) seeds,methi-seeds,2026-10-18,7332,25
 Methi (fenugreek) seeds,methi-seeds,2026-10-25,7512,22
 Methi (fenugreek) seeds,methi-seeds,2026-11-01,7240,33
 Methi (fenugreek) seeds,methi-seeds,2026-11-08,7180,21
 Methi (fenugreek) seeds,methi-seeds,2026-11-15,7176,13
-Methi (fenugreek) seeds,methi-seeds,2026-11-22,7450,28
+Methi (fenugreek) seeds,methi-seeds,2026-11-22,7402,29
+Methi (fenugreek) seeds,methi-seeds,2026-11-29,7401,23
 Methi (leaves),methi,2026-08-23,2200,20
-Methi (leaves),methi,2026-08-30,2500,19
-Methi (leaves),methi,2026-09-06,2500,28
+Methi (leaves),methi,2026-08-30,2450,19
+Methi (leaves),methi,2026-09-06,2500,27
 Methi (leaves),methi,2026-09-13,2210,24
 Methi (leaves),methi,2026-09-20,2750,24
-Methi (leaves),methi,2026-09-27,3167,26
+Methi (leaves),methi,2026-09-27,3100,25
 Methi (leaves),methi,2026-10-04,3000,21
 Methi (leaves),methi,2026-10-11,4000,30
 Methi (leaves),methi,2026-10-18,4000,35
-Methi (leaves),methi,2026-10-25,3638,30
-Methi (leaves),methi,2026-11-01,3000,46
+Methi (leaves),methi,2026-10-25,3525,30
+Methi (leaves),methi,2026-11-01,3000,47
 Methi (leaves),methi,2026-11-08,2500,44
 Methi (leaves),methi,2026-11-15,2000,42
-Methi (leaves),methi,2026-11-22,1931,61
-Millets,millets,2026-08-23,2352,3
+Methi (leaves),methi,2026-11-22,1900,57
+Methi (leaves),methi,2026-11-29,1900,62
+Millets,millets,2026-08-23,2380,4
 Millets,millets,2026-08-30,2400,3
-Millets,millets,2026-09-06,2427,2
+Millets,millets,2026-09-06,2454,1
 Millets,millets,2026-09-13,2300,3
-Millets,millets,2026-09-20,2317,2
+Millets,millets,2026-09-20,2392,2
 Millets,millets,2026-09-27,2400,4
-Millets,millets,2026-10-04,2420,4
-Millets,millets,2026-10-11,2401,3
-Millets,millets,2026-10-18,2175,2
+Millets,millets,2026-10-04,2476,4
+Millets,millets,2026-10-11,2401,2
+Millets,millets,2026-10-18,2165,2
 Millets,millets,2026-10-25,2400,3
 Millets,millets,2026-11-01,2400,5
 Millets,millets,2026-11-08,2375,2
 Millets,millets,2026-11-15,2300,1
 Millets,millets,2026-11-22,2512,2
-Mint (Pudina),mint,2026-08-23,4600,167
-Mint (Pudina),mint,2026-08-30,4750,168
-Mint (Pudina),mint,2026-09-06,4750,175
-Mint (Pudina),mint,2026-09-13,4750,179
-Mint (Pudina),mint,2026-09-20,4750,174
-Mint (Pudina),mint,2026-09-27,4750,172
-Mint (Pudina),mint,2026-10-04,4600,176
-Mint (Pudina),mint,2026-10-11,4750,175
-Mint (Pudina),mint,2026-10-18,4750,174
+Millets,millets,2026-11-29,2655,3
+Mint (Pudina),mint,2026-08-23,4600,158
+Mint (Pudina),mint,2026-08-30,4750,159
+Mint (Pudina),mint,2026-09-06,4750,166
+Mint (Pudina),mint,2026-09-13,4750,170
+Mint (Pudina),mint,2026-09-20,4750,165
+Mint (Pudina),mint,2026-09-27,4900,163
+Mint (Pudina),mint,2026-10-04,4600,167
+Mint (Pudina),mint,2026-10-11,4750,166
+Mint (Pudina),mint,2026-10-18,4750,166
 Mint (Pudina),mint,2026-10-25,4750,166
 Mint (Pudina),mint,2026-11-01,5500,165
 Mint (Pudina),mint,2026-11-08,5750,161
 Mint (Pudina),mint,2026-11-15,5750,162
-Mint (Pudina),mint,2026-11-22,5700,168
+Mint (Pudina),mint,2026-11-22,5750,164
+Mint (Pudina),mint,2026-11-29,5500,170
 Mirchi (Dry Red Chilli),mirchi,2026-08-23,20000,32
-Mirchi (Dry Red Chilli),mirchi,2026-08-30,20000,34
-Mirchi (Dry Red Chilli),mirchi,2026-09-06,20000,34
-Mirchi (Dry Red Chilli),mirchi,2026-09-13,21000,32
-Mirchi (Dry Red Chilli),mirchi,2026-09-20,20000,36
-Mirchi (Dry Red Chilli),mirchi,2026-09-27,20000,36
-Mirchi (Dry Red Chilli),mirchi,2026-10-04,20000,40
-Mirchi (Dry Red Chilli),mirchi,2026-10-11,19000,40
-Mirchi (Dry Red Chilli),mirchi,2026-10-18,19750,39
+Mirchi (Dry Red Chilli),mirchi,2026-08-30,20000,30
+Mirchi (Dry Red Chilli),mirchi,2026-09-06,20000,31
+Mirchi (Dry Red Chilli),mirchi,2026-09-13,21500,31
+Mirchi (Dry Red Chilli),mirchi,2026-09-20,20000,33
+Mirchi (Dry Red Chilli),mirchi,2026-09-27,20000,35
+Mirchi (Dry Red Chilli),mirchi,2026-10-04,20000,37
+Mirchi (Dry Red Chilli),mirchi,2026-10-11,19000,39
+Mirchi (Dry Red Chilli),mirchi,2026-10-18,19500,37
 Mirchi (Dry Red Chilli),mirchi,2026-10-25,20512,26
 Mirchi (Dry Red Chilli),mirchi,2026-11-01,21000,43
 Mirchi (Dry Red Chilli),mirchi,2026-11-08,22000,33
 Mirchi (Dry Red Chilli),mirchi,2026-11-15,21400,26
-Mirchi (Dry Red Chilli),mirchi,2026-11-22,21500,42
-Moong dal,moong-dal,2026-08-23,9812,20
-Moong dal,moong-dal,2026-08-30,10753,19
-Moong dal,moong-dal,2026-09-06,9900,25
+Mirchi (Dry Red Chilli),mirchi,2026-11-22,21500,41
+Mirchi (Dry Red Chilli),mirchi,2026-11-29,22475,43
+Moong dal,moong-dal,2026-08-23,9900,19
+Moong dal,moong-dal,2026-08-30,10470,17
+Moong dal,moong-dal,2026-09-06,9800,21
 Moong dal,moong-dal,2026-09-13,10300,19
-Moong dal,moong-dal,2026-09-20,10411,19
-Moong dal,moong-dal,2026-09-27,10400,19
-Moong dal,moong-dal,2026-10-04,10320,23
-Moong dal,moong-dal,2026-10-11,10300,20
-Moong dal,moong-dal,2026-10-18,10387,21
+Moong dal,moong-dal,2026-09-20,10431,18
+Moong dal,moong-dal,2026-09-27,10400,16
+Moong dal,moong-dal,2026-10-04,10314,19
+Moong dal,moong-dal,2026-10-11,10331,19
+Moong dal,moong-dal,2026-10-18,10300,20
 Moong dal,moong-dal,2026-10-25,10283,9
 Moong dal,moong-dal,2026-11-01,11000,14
 Moong dal,moong-dal,2026-11-08,11700,11
 Moong dal,moong-dal,2026-11-15,11000,12
 Moong dal,moong-dal,2026-11-22,11000,19
-Mosambi (sweet lime),mosambi,2026-08-23,4000,124
-Mosambi (sweet lime),mosambi,2026-08-30,3750,120
-Mosambi (sweet lime),mosambi,2026-09-06,3750,136
-Mosambi (sweet lime),mosambi,2026-09-13,3750,140
-Mosambi (sweet lime),mosambi,2026-09-20,3750,144
-Mosambi (sweet lime),mosambi,2026-09-27,3750,138
-Mosambi (sweet lime),mosambi,2026-10-04,3750,140
-Mosambi (sweet lime),mosambi,2026-10-11,3750,140
-Mosambi (sweet lime),mosambi,2026-10-18,3750,140
-Mosambi (sweet lime),mosambi,2026-10-25,4000,117
-Mosambi (sweet lime),mosambi,2026-11-01,3750,129
+Moong dal,moong-dal,2026-11-29,11700,18
+Mosambi (sweet lime),mosambi,2026-08-23,4000,119
+Mosambi (sweet lime),mosambi,2026-08-30,3750,119
+Mosambi (sweet lime),mosambi,2026-09-06,3750,130
+Mosambi (sweet lime),mosambi,2026-09-13,3750,138
+Mosambi (sweet lime),mosambi,2026-09-20,3750,142
+Mosambi (sweet lime),mosambi,2026-09-27,3700,133
+Mosambi (sweet lime),mosambi,2026-10-04,3750,135
+Mosambi (sweet lime),mosambi,2026-10-11,3750,139
+Mosambi (sweet lime),mosambi,2026-10-18,3750,137
+Mosambi (sweet lime),mosambi,2026-10-25,4000,118
+Mosambi (sweet lime),mosambi,2026-11-01,3750,132
 Mosambi (sweet lime),mosambi,2026-11-08,4000,112
-Mosambi (sweet lime),mosambi,2026-11-15,3900,103
-Mosambi (sweet lime),mosambi,2026-11-22,4000,119
+Mosambi (sweet lime),mosambi,2026-11-15,4000,103
+Mosambi (sweet lime),mosambi,2026-11-22,4000,118
+Mosambi (sweet lime),mosambi,2026-11-29,4000,118
 Moth beans (Matki),mataki,2026-08-23,7800,2
 Moth beans (Matki),mataki,2026-08-30,7725,2
 Moth beans (Matki),mataki,2026-09-06,9400,2
@@ -1409,11 +1520,19 @@ Moth beans (Matki),mataki,2026-10-25,9650,4
 Moth beans (Matki),mataki,2026-11-01,8255,5
 Moth beans (Matki),mataki,2026-11-08,8035,3
 Moth beans (Matki),mataki,2026-11-15,9546,2
-Moth beans (Matki),mataki,2026-11-22,7895,5
+Moth beans (Matki),mataki,2026-11-22,8078,3
+Moth beans (Matki),mataki,2026-11-29,8605,4
+Moth dal,moath-dal,2026-10-18,8163,4
+Moth dal,moath-dal,2026-10-25,8430,4
+Moth dal,moath-dal,2026-11-01,8441,3
+Moth dal,moath-dal,2026-11-08,8460,3
+Moth dal,moath-dal,2026-11-15,7936,2
+Moth dal,moath-dal,2026-11-22,8610,5
+Moth dal,moath-dal,2026-11-29,9900,4
 Mushroom,mushroom,2026-09-06,22000,43
 Mushroom,mushroom,2026-09-13,22000,40
-Mushroom,mushroom,2026-09-20,22000,41
-Mushroom,mushroom,2026-09-27,22000,40
+Mushroom,mushroom,2026-09-20,22000,40
+Mushroom,mushroom,2026-09-27,22000,39
 Mushroom,mushroom,2026-10-04,22500,41
 Mushroom,mushroom,2026-10-11,22500,41
 Mushroom,mushroom,2026-10-18,22500,40
@@ -1422,661 +1541,727 @@ Mushroom,mushroom,2026-11-01,22500,42
 Mushroom,mushroom,2026-11-08,22000,39
 Mushroom,mushroom,2026-11-15,22000,37
 Mushroom,mushroom,2026-11-22,22000,40
-Musk melon (Kharbuja),karbuja,2026-08-23,3225,15
-Musk melon (Kharbuja),karbuja,2026-08-30,3200,18
-Musk melon (Kharbuja),karbuja,2026-09-06,3500,17
-Musk melon (Kharbuja),karbuja,2026-09-13,3750,18
+Mushroom,mushroom,2026-11-29,22000,43
+Musk melon (Kharbuja),karbuja,2026-08-23,3250,15
+Musk melon (Kharbuja),karbuja,2026-08-30,3200,17
+Musk melon (Kharbuja),karbuja,2026-09-06,3625,17
+Musk melon (Kharbuja),karbuja,2026-09-13,3750,17
 Musk melon (Kharbuja),karbuja,2026-09-20,4500,21
 Musk melon (Kharbuja),karbuja,2026-09-27,4500,19
-Musk melon (Kharbuja),karbuja,2026-10-04,4475,20
-Musk melon (Kharbuja),karbuja,2026-10-11,4000,19
+Musk melon (Kharbuja),karbuja,2026-10-04,4500,21
+Musk melon (Kharbuja),karbuja,2026-10-11,4000,20
 Musk melon (Kharbuja),karbuja,2026-10-18,4000,23
 Musk melon (Kharbuja),karbuja,2026-10-25,4000,17
-Musk melon (Kharbuja),karbuja,2026-11-01,3800,19
+Musk melon (Kharbuja),karbuja,2026-11-01,3824,20
 Musk melon (Kharbuja),karbuja,2026-11-08,3325,19
 Musk melon (Kharbuja),karbuja,2026-11-15,3625,18
-Musk melon (Kharbuja),karbuja,2026-11-22,3821,20
-Mustard,mustard,2026-08-23,7500,208
-Mustard,mustard,2026-08-30,7450,176
-Mustard,mustard,2026-09-06,7464,190
+Musk melon (Kharbuja),karbuja,2026-11-22,4000,20
+Musk melon (Kharbuja),karbuja,2026-11-29,3500,20
+Mustard,mustard,2026-08-23,7500,212
+Mustard,mustard,2026-08-30,7450,178
+Mustard,mustard,2026-09-06,7460,192
 Mustard,mustard,2026-09-13,7450,198
-Mustard,mustard,2026-09-20,7460,197
+Mustard,mustard,2026-09-20,7464,197
 Mustard,mustard,2026-09-27,7500,192
-Mustard,mustard,2026-10-04,7564,216
-Mustard,mustard,2026-10-11,7785,200
-Mustard,mustard,2026-10-18,7900,191
-Mustard,mustard,2026-10-25,8103,154
-Mustard,mustard,2026-11-01,8250,169
-Mustard,mustard,2026-11-08,8250,114
-Mustard,mustard,2026-11-15,8284,102
-Mustard,mustard,2026-11-22,8780,175
-Onion,onion,2026-08-23,3500,671
-Onion,onion,2026-08-30,4200,625
-Onion,onion,2026-09-06,4500,647
-Onion,onion,2026-09-13,4750,660
-Onion,onion,2026-09-20,4800,658
-Onion,onion,2026-09-27,4800,655
-Onion,onion,2026-10-04,4700,647
-Onion,onion,2026-10-11,4600,642
-Onion,onion,2026-10-18,4500,638
-Onion,onion,2026-10-25,4750,550
-Onion,onion,2026-11-01,4800,598
-Onion,onion,2026-11-08,5000,518
-Onion,onion,2026-11-15,4900,487
-Onion,onion,2026-11-22,4600,645
+Mustard,mustard,2026-10-04,7570,215
+Mustard,mustard,2026-10-11,7785,203
+Mustard,mustard,2026-10-18,7900,190
+Mustard,mustard,2026-10-25,8100,159
+Mustard,mustard,2026-11-01,8243,173
+Mustard,mustard,2026-11-08,8213,117
+Mustard,mustard,2026-11-15,8238,105
+Mustard,mustard,2026-11-22,8758,184
+Mustard,mustard,2026-11-29,9020,118
+Neem seed,neem-seed,2026-08-23,1350,5
+Neem seed,neem-seed,2026-08-30,1250,3
+Neem seed,neem-seed,2026-09-06,1250,2
+Neem seed,neem-seed,2026-09-13,1350,3
+Neem seed,neem-seed,2026-09-20,1278,4
+Neem seed,neem-seed,2026-09-27,1280,1
+Neem seed,neem-seed,2026-10-04,1211,1
+Neem seed,neem-seed,2026-10-11,1112,1
+Neem seed,neem-seed,2026-10-18,1200,3
+Neem seed,neem-seed,2026-10-25,1275,1
+Neem seed,neem-seed,2026-11-01,1325,2
+Neem seed,neem-seed,2026-11-08,1425,3
+Neem seed,neem-seed,2026-11-15,1450,1
+Neem seed,neem-seed,2026-11-22,1550,1
+Neem seed,neem-seed,2026-11-29,1700,2
+Onion,onion,2026-08-23,3500,667
+Onion,onion,2026-08-30,4200,620
+Onion,onion,2026-09-06,4500,649
+Onion,onion,2026-09-13,4700,664
+Onion,onion,2026-09-20,4750,664
+Onion,onion,2026-09-27,4780,656
+Onion,onion,2026-10-04,4600,656
+Onion,onion,2026-10-11,4500,648
+Onion,onion,2026-10-18,4500,657
+Onion,onion,2026-10-25,4700,574
+Onion,onion,2026-11-01,4750,622
+Onion,onion,2026-11-08,5000,537
+Onion,onion,2026-11-15,4800,508
+Onion,onion,2026-11-22,4600,662
+Onion,onion,2026-11-29,4800,557
 Orange,orange,2026-08-23,12000,37
 Orange,orange,2026-08-30,12000,32
 Orange,orange,2026-09-06,12500,34
-Orange,orange,2026-09-13,12000,40
+Orange,orange,2026-09-13,12000,41
 Orange,orange,2026-09-20,10500,44
 Orange,orange,2026-09-27,9000,53
-Orange,orange,2026-10-04,8500,58
-Orange,orange,2026-10-11,7750,66
-Orange,orange,2026-10-18,7500,76
-Orange,orange,2026-10-25,7000,67
-Orange,orange,2026-11-01,7000,79
-Orange,orange,2026-11-08,7000,75
-Orange,orange,2026-11-15,7000,72
-Orange,orange,2026-11-22,7000,95
-Paddy (Basmati),paddy-basmati,2026-08-23,3500,6
-Paddy (Basmati),paddy-basmati,2026-08-30,3615,5
-Paddy (Basmati),paddy-basmati,2026-09-06,3653,21
-Paddy (Basmati),paddy-basmati,2026-09-13,3612,36
-Paddy (Basmati),paddy-basmati,2026-09-20,3622,65
-Paddy (Basmati),paddy-basmati,2026-09-27,3614,85
-Paddy (Basmati),paddy-basmati,2026-10-04,3718,89
-Paddy (Basmati),paddy-basmati,2026-10-11,3600,97
-Paddy (Basmati),paddy-basmati,2026-10-18,3500,98
-Paddy (Basmati),paddy-basmati,2026-10-25,3789,95
-Paddy (Basmati),paddy-basmati,2026-11-01,4362,36
-Paddy (Basmati),paddy-basmati,2026-11-08,4006,56
-Paddy (Basmati),paddy-basmati,2026-11-15,4250,39
-Paddy (Basmati),paddy-basmati,2026-11-22,4068,107
-Paddy (Dhan),paddy,2026-08-23,2372,297
-Paddy (Dhan),paddy,2026-08-30,2372,300
-Paddy (Dhan),paddy,2026-09-06,2375,322
-Paddy (Dhan),paddy,2026-09-13,2389,323
-Paddy (Dhan),paddy,2026-09-20,2400,358
-Paddy (Dhan),paddy,2026-09-27,2420,372
-Paddy (Dhan),paddy,2026-10-04,2441,411
-Paddy (Dhan),paddy,2026-10-11,2461,533
-Paddy (Dhan),paddy,2026-10-18,2461,515
-Paddy (Dhan),paddy,2026-10-25,2461,409
-Paddy (Dhan),paddy,2026-11-01,2461,462
-Paddy (Dhan),paddy,2026-11-08,2461,370
-Paddy (Dhan),paddy,2026-11-15,2461,279
-Paddy (Dhan),paddy,2026-11-22,2461,428
+Orange,orange,2026-10-04,8500,57
+Orange,orange,2026-10-11,7750,68
+Orange,orange,2026-10-18,7500,74
+Orange,orange,2026-10-25,7000,70
+Orange,orange,2026-11-01,7000,82
+Orange,orange,2026-11-08,7000,79
+Orange,orange,2026-11-15,7000,75
+Orange,orange,2026-11-22,7000,92
+Orange,orange,2026-11-29,7000,101
+Paddy (Basmati),paddy-basmati,2026-08-23,3705,4
+Paddy (Basmati),paddy-basmati,2026-08-30,3340,5
+Paddy (Basmati),paddy-basmati,2026-09-06,3577,17
+Paddy (Basmati),paddy-basmati,2026-09-13,3577,34
+Paddy (Basmati),paddy-basmati,2026-09-20,3600,61
+Paddy (Basmati),paddy-basmati,2026-09-27,3584,80
+Paddy (Basmati),paddy-basmati,2026-10-04,3692,92
+Paddy (Basmati),paddy-basmati,2026-10-11,3560,100
+Paddy (Basmati),paddy-basmati,2026-10-18,3455,103
+Paddy (Basmati),paddy-basmati,2026-10-25,3746,105
+Paddy (Basmati),paddy-basmati,2026-11-01,4355,37
+Paddy (Basmati),paddy-basmati,2026-11-08,4038,65
+Paddy (Basmati),paddy-basmati,2026-11-15,4249,46
+Paddy (Basmati),paddy-basmati,2026-11-22,4067,116
+Paddy (Basmati),paddy-basmati,2026-11-29,4250,122
+Paddy (Dhan),paddy,2026-08-23,2372,280
+Paddy (Dhan),paddy,2026-08-30,2372,283
+Paddy (Dhan),paddy,2026-09-06,2375,307
+Paddy (Dhan),paddy,2026-09-13,2389,302
+Paddy (Dhan),paddy,2026-09-20,2400,334
+Paddy (Dhan),paddy,2026-09-27,2400,351
+Paddy (Dhan),paddy,2026-10-04,2441,387
+Paddy (Dhan),paddy,2026-10-11,2461,511
+Paddy (Dhan),paddy,2026-10-18,2461,514
+Paddy (Dhan),paddy,2026-10-25,2461,429
+Paddy (Dhan),paddy,2026-11-01,2461,476
+Paddy (Dhan),paddy,2026-11-08,2461,376
+Paddy (Dhan),paddy,2026-11-15,2461,283
+Paddy (Dhan),paddy,2026-11-22,2461,441
+Paddy (Dhan),paddy,2026-11-29,2450,438
 Paddy (Fine/Superfine/Grade A),paddy-fine-superfine-grade-a,2026-11-01,2461,58
-Paddy (Fine/Superfine/Grade A),paddy-fine-superfine-grade-a,2026-11-08,2481,69
-Paddy (Fine/Superfine/Grade A),paddy-fine-superfine-grade-a,2026-11-15,2500,67
-Paddy (Fine/Superfine/Grade A),paddy-fine-superfine-grade-a,2026-11-22,2500,69
-Papaya,papaya,2026-08-23,3250,225
-Papaya,papaya,2026-08-30,3400,220
-Papaya,papaya,2026-09-06,3500,230
-Papaya,papaya,2026-09-13,3500,233
-Papaya,papaya,2026-09-20,3500,233
-Papaya,papaya,2026-09-27,3500,230
-Papaya,papaya,2026-10-04,3600,232
-Papaya,papaya,2026-10-11,3500,230
-Papaya,papaya,2026-10-18,3750,234
-Papaya,papaya,2026-10-25,3750,215
-Papaya,papaya,2026-11-01,3650,224
-Papaya,papaya,2026-11-08,3750,201
-Papaya,papaya,2026-11-15,3500,206
-Papaya,papaya,2026-11-22,3500,229
-Papaya (raw),papaya-raw,2026-08-23,2100,19
+Paddy (Fine/Superfine/Grade A),paddy-fine-superfine-grade-a,2026-11-08,2476,69
+Paddy (Fine/Superfine/Grade A),paddy-fine-superfine-grade-a,2026-11-15,2500,66
+Paddy (Fine/Superfine/Grade A),paddy-fine-superfine-grade-a,2026-11-22,2500,68
+Paddy (Fine/Superfine/Grade A),paddy-fine-superfine-grade-a,2026-11-29,2500,69
+Papaya,papaya,2026-08-23,3250,220
+Papaya,papaya,2026-08-30,3350,212
+Papaya,papaya,2026-09-06,3500,222
+Papaya,papaya,2026-09-13,3500,227
+Papaya,papaya,2026-09-20,3500,228
+Papaya,papaya,2026-09-27,3500,220
+Papaya,papaya,2026-10-04,3600,225
+Papaya,papaya,2026-10-11,3500,225
+Papaya,papaya,2026-10-18,3750,236
+Papaya,papaya,2026-10-25,3750,218
+Papaya,papaya,2026-11-01,3700,228
+Papaya,papaya,2026-11-08,3750,203
+Papaya,papaya,2026-11-15,3500,209
+Papaya,papaya,2026-11-22,3500,224
+Papaya,papaya,2026-11-29,3500,229
+Papaya (raw),papaya-raw,2026-08-23,2100,17
 Papaya (raw),papaya-raw,2026-08-30,2000,17
 Papaya (raw),papaya-raw,2026-09-06,2100,20
-Papaya (raw),papaya-raw,2026-09-13,2000,20
-Papaya (raw),papaya-raw,2026-09-20,2000,23
+Papaya (raw),papaya-raw,2026-09-13,2000,19
+Papaya (raw),papaya-raw,2026-09-20,2000,22
 Papaya (raw),papaya-raw,2026-09-27,2000,22
 Papaya (raw),papaya-raw,2026-10-04,1800,23
-Papaya (raw),papaya-raw,2026-10-11,2000,23
-Papaya (raw),papaya-raw,2026-10-18,1800,21
+Papaya (raw),papaya-raw,2026-10-11,1900,23
+Papaya (raw),papaya-raw,2026-10-18,1800,20
 Papaya (raw),papaya-raw,2026-10-25,1600,16
 Papaya (raw),papaya-raw,2026-11-01,1800,19
 Papaya (raw),papaya-raw,2026-11-08,1600,20
-Papaya (raw),papaya-raw,2026-11-15,1500,20
-Papaya (raw),papaya-raw,2026-11-22,1500,22
-Pea pods,pea-pod-pea-cod,2026-08-23,7500,15
-Pea pods,pea-pod-pea-cod,2026-08-30,8000,17
+Papaya (raw),papaya-raw,2026-11-15,1500,21
+Papaya (raw),papaya-raw,2026-11-22,1500,23
+Papaya (raw),papaya-raw,2026-11-29,1700,18
+Pea pods,pea-pod-pea-cod,2026-08-23,9000,14
+Pea pods,pea-pod-pea-cod,2026-08-30,8500,15
 Pea pods,pea-pod-pea-cod,2026-09-06,9000,15
-Pea pods,pea-pod-pea-cod,2026-09-13,9000,16
-Pea pods,pea-pod-pea-cod,2026-09-20,9000,13
-Pea pods,pea-pod-pea-cod,2026-09-27,9000,17
-Pea pods,pea-pod-pea-cod,2026-10-04,8500,12
-Pea pods,pea-pod-pea-cod,2026-10-11,8750,15
-Pea pods,pea-pod-pea-cod,2026-10-18,9000,17
+Pea pods,pea-pod-pea-cod,2026-09-13,9000,15
+Pea pods,pea-pod-pea-cod,2026-09-20,11000,12
+Pea pods,pea-pod-pea-cod,2026-09-27,11000,15
+Pea pods,pea-pod-pea-cod,2026-10-04,9000,10
+Pea pods,pea-pod-pea-cod,2026-10-11,9500,14
+Pea pods,pea-pod-pea-cod,2026-10-18,10000,17
 Pea pods,pea-pod-pea-cod,2026-10-25,9000,18
-Pea pods,pea-pod-pea-cod,2026-11-01,9000,20
-Pea pods,pea-pod-pea-cod,2026-11-08,10000,20
+Pea pods,pea-pod-pea-cod,2026-11-01,9000,22
+Pea pods,pea-pod-pea-cod,2026-11-08,9500,22
 Pea pods,pea-pod-pea-cod,2026-11-15,8000,16
-Pea pods,pea-pod-pea-cod,2026-11-22,5000,33
-Peas (dry),peas,2026-08-23,3700,16
-Peas (dry),peas,2026-08-30,3902,18
+Pea pods,pea-pod-pea-cod,2026-11-22,4500,30
+Pea pods,pea-pod-pea-cod,2026-11-29,3700,33
+Peas (dry),peas,2026-08-23,3693,16
+Peas (dry),peas,2026-08-30,3870,18
 Peas (dry),peas,2026-09-06,3931,18
-Peas (dry),peas,2026-09-13,3770,16
-Peas (dry),peas,2026-09-20,3893,20
-Peas (dry),peas,2026-09-27,3972,18
-Peas (dry),peas,2026-10-04,3861,20
-Peas (dry),peas,2026-10-11,3792,16
-Peas (dry),peas,2026-10-18,3687,20
-Peas (dry),peas,2026-10-25,3879,14
+Peas (dry),peas,2026-09-13,3772,16
+Peas (dry),peas,2026-09-20,3889,20
+Peas (dry),peas,2026-09-27,3977,17
+Peas (dry),peas,2026-10-04,3893,19
+Peas (dry),peas,2026-10-11,3786,16
+Peas (dry),peas,2026-10-18,3698,19
+Peas (dry),peas,2026-10-25,3878,15
 Peas (dry),peas,2026-11-01,6225,2
 Peas (dry),peas,2026-11-08,4077,6
 Peas (dry),peas,2026-11-15,6000,4
-Peas (dry),peas,2026-11-22,3787,20
-Peas (fresh),peas-wet,2026-08-23,8000,38
-Peas (fresh),peas-wet,2026-08-30,7500,37
+Peas (dry),peas,2026-11-22,3829,19
+Peas (dry),peas,2026-11-29,4200,17
+Peas (fresh),peas-wet,2026-08-23,8000,37
+Peas (fresh),peas-wet,2026-08-30,7500,36
 Peas (fresh),peas-wet,2026-09-06,8000,39
-Peas (fresh),peas-wet,2026-09-13,8000,39
-Peas (fresh),peas-wet,2026-09-20,8500,35
-Peas (fresh),peas-wet,2026-09-27,9000,33
-Peas (fresh),peas-wet,2026-10-04,10000,33
+Peas (fresh),peas-wet,2026-09-13,8000,41
+Peas (fresh),peas-wet,2026-09-20,8550,37
+Peas (fresh),peas-wet,2026-09-27,9500,34
+Peas (fresh),peas-wet,2026-10-04,10000,35
 Peas (fresh),peas-wet,2026-10-11,10000,41
-Peas (fresh),peas-wet,2026-10-18,9250,45
-Peas (fresh),peas-wet,2026-10-25,9000,41
-Peas (fresh),peas-wet,2026-11-01,9000,49
-Peas (fresh),peas-wet,2026-11-08,8900,39
-Peas (fresh),peas-wet,2026-11-15,7500,37
-Peas (fresh),peas-wet,2026-11-22,5300,57
+Peas (fresh),peas-wet,2026-10-18,9000,46
+Peas (fresh),peas-wet,2026-10-25,9000,42
+Peas (fresh),peas-wet,2026-11-01,9000,51
+Peas (fresh),peas-wet,2026-11-08,8950,42
+Peas (fresh),peas-wet,2026-11-15,7500,38
+Peas (fresh),peas-wet,2026-11-22,5300,51
+Peas (fresh),peas-wet,2026-11-29,3800,62
 Persimmon,persimon,2026-09-06,6600,3
 Persimmon,persimon,2026-09-13,7500,8
 Persimmon,persimon,2026-09-20,7000,9
-Persimmon,persimon,2026-09-27,8500,11
-Persimmon,persimon,2026-10-04,7500,11
+Persimmon,persimon,2026-09-27,8500,10
+Persimmon,persimon,2026-10-04,7500,10
 Persimmon,persimon,2026-10-11,9000,12
 Persimmon,persimon,2026-10-18,9500,15
 Persimmon,persimon,2026-10-25,9000,13
-Persimmon,persimon,2026-11-01,10000,12
+Persimmon,persimon,2026-11-01,10000,13
 Persimmon,persimon,2026-11-08,10000,12
 Persimmon,persimon,2026-11-15,11000,10
 Persimmon,persimon,2026-11-22,12000,11
+Persimmon,persimon,2026-11-29,11000,11
 Pigeon pea pods (Arhar fali),pegeon-pea,2026-08-23,10500,15
-Pigeon pea pods (Arhar fali),pegeon-pea,2026-08-30,9950,16
-Pigeon pea pods (Arhar fali),pegeon-pea,2026-09-06,9583,23
-Pigeon pea pods (Arhar fali),pegeon-pea,2026-09-13,9641,17
-Pigeon pea pods (Arhar fali),pegeon-pea,2026-09-20,10573,15
-Pigeon pea pods (Arhar fali),pegeon-pea,2026-09-27,10374,16
-Pigeon pea pods (Arhar fali),pegeon-pea,2026-10-04,10143,21
+Pigeon pea pods (Arhar fali),pegeon-pea,2026-08-30,9930,14
+Pigeon pea pods (Arhar fali),pegeon-pea,2026-09-06,9278,19
+Pigeon pea pods (Arhar fali),pegeon-pea,2026-09-13,9575,16
+Pigeon pea pods (Arhar fali),pegeon-pea,2026-09-20,10516,14
+Pigeon pea pods (Arhar fali),pegeon-pea,2026-09-27,10320,16
+Pigeon pea pods (Arhar fali),pegeon-pea,2026-10-04,9529,17
 Pigeon pea pods (Arhar fali),pegeon-pea,2026-10-11,10500,16
-Pigeon pea pods (Arhar fali),pegeon-pea,2026-10-18,11544,19
-Pigeon pea pods (Arhar fali),pegeon-pea,2026-10-25,9000,11
-Pigeon pea pods (Arhar fali),pegeon-pea,2026-11-01,6275,5
-Pigeon pea pods (Arhar fali),pegeon-pea,2026-11-08,6625,6
-Pigeon pea pods (Arhar fali),pegeon-pea,2026-11-15,6500,3
-Pigeon pea pods (Arhar fali),pegeon-pea,2026-11-22,8622,13
-Pineapple,pineapple,2026-08-23,5000,77
+Pigeon pea pods (Arhar fali),pegeon-pea,2026-10-18,11000,19
+Pigeon pea pods (Arhar fali),pegeon-pea,2026-10-25,9000,12
+Pigeon pea pods (Arhar fali),pegeon-pea,2026-11-01,6000,5
+Pigeon pea pods (Arhar fali),pegeon-pea,2026-11-08,5500,7
+Pigeon pea pods (Arhar fali),pegeon-pea,2026-11-15,5500,4
+Pigeon pea pods (Arhar fali),pegeon-pea,2026-11-22,6750,14
+Pigeon pea pods (Arhar fali),pegeon-pea,2026-11-29,6500,16
+Pineapple,pineapple,2026-08-23,5000,78
 Pineapple,pineapple,2026-08-30,5000,64
-Pineapple,pineapple,2026-09-06,5025,75
-Pineapple,pineapple,2026-09-13,5100,80
-Pineapple,pineapple,2026-09-20,5300,78
-Pineapple,pineapple,2026-09-27,5200,76
-Pineapple,pineapple,2026-10-04,5000,75
-Pineapple,pineapple,2026-10-11,5000,88
+Pineapple,pineapple,2026-09-06,5100,74
+Pineapple,pineapple,2026-09-13,5100,79
+Pineapple,pineapple,2026-09-20,5400,78
+Pineapple,pineapple,2026-09-27,5150,75
+Pineapple,pineapple,2026-10-04,5000,76
+Pineapple,pineapple,2026-10-11,5050,87
 Pineapple,pineapple,2026-10-18,5400,82
-Pineapple,pineapple,2026-10-25,5500,66
-Pineapple,pineapple,2026-11-01,5050,67
-Pineapple,pineapple,2026-11-08,5000,58
-Pineapple,pineapple,2026-11-15,4600,53
-Pineapple,pineapple,2026-11-22,4750,77
-Pointed gourd (Parval),pointed-gourd,2026-08-23,3750,70
-Pointed gourd (Parval),pointed-gourd,2026-08-30,3600,64
-Pointed gourd (Parval),pointed-gourd,2026-09-06,3500,66
-Pointed gourd (Parval),pointed-gourd,2026-09-13,3500,75
-Pointed gourd (Parval),pointed-gourd,2026-09-20,3800,67
-Pointed gourd (Parval),pointed-gourd,2026-09-27,3608,69
-Pointed gourd (Parval),pointed-gourd,2026-10-04,3627,72
-Pointed gourd (Parval),pointed-gourd,2026-10-11,3900,64
-Pointed gourd (Parval),pointed-gourd,2026-10-18,3750,64
-Pointed gourd (Parval),pointed-gourd,2026-10-25,3750,49
-Pointed gourd (Parval),pointed-gourd,2026-11-01,3525,66
+Pineapple,pineapple,2026-10-25,5400,68
+Pineapple,pineapple,2026-11-01,5000,68
+Pineapple,pineapple,2026-11-08,5000,59
+Pineapple,pineapple,2026-11-15,4550,53
+Pineapple,pineapple,2026-11-22,4800,74
+Pineapple,pineapple,2026-11-29,4768,77
+Pointed gourd (Parval),pointed-gourd,2026-08-23,3600,72
+Pointed gourd (Parval),pointed-gourd,2026-08-30,3600,67
+Pointed gourd (Parval),pointed-gourd,2026-09-06,3500,67
+Pointed gourd (Parval),pointed-gourd,2026-09-13,3500,78
+Pointed gourd (Parval),pointed-gourd,2026-09-20,3600,67
+Pointed gourd (Parval),pointed-gourd,2026-09-27,3600,70
+Pointed gourd (Parval),pointed-gourd,2026-10-04,3600,73
+Pointed gourd (Parval),pointed-gourd,2026-10-11,3800,67
+Pointed gourd (Parval),pointed-gourd,2026-10-18,3750,68
+Pointed gourd (Parval),pointed-gourd,2026-10-25,3700,53
+Pointed gourd (Parval),pointed-gourd,2026-11-01,3500,69
 Pointed gourd (Parval),pointed-gourd,2026-11-08,3250,53
-Pointed gourd (Parval),pointed-gourd,2026-11-15,3475,46
-Pointed gourd (Parval),pointed-gourd,2026-11-22,3250,56
-Pomegranate,pomegranate,2026-08-23,10000,130
-Pomegranate,pomegranate,2026-08-30,9505,137
-Pomegranate,pomegranate,2026-09-06,10000,139
-Pomegranate,pomegranate,2026-09-13,9500,143
-Pomegranate,pomegranate,2026-09-20,10000,149
-Pomegranate,pomegranate,2026-09-27,11000,145
-Pomegranate,pomegranate,2026-10-04,11500,140
+Pointed gourd (Parval),pointed-gourd,2026-11-15,3475,48
+Pointed gourd (Parval),pointed-gourd,2026-11-22,3300,56
+Pointed gourd (Parval),pointed-gourd,2026-11-29,3500,43
+Pomegranate,pomegranate,2026-08-23,9675,128
+Pomegranate,pomegranate,2026-08-30,9500,136
+Pomegranate,pomegranate,2026-09-06,9695,138
+Pomegranate,pomegranate,2026-09-13,9300,144
+Pomegranate,pomegranate,2026-09-20,10000,151
+Pomegranate,pomegranate,2026-09-27,10200,145
+Pomegranate,pomegranate,2026-10-04,11200,139
 Pomegranate,pomegranate,2026-10-11,12000,144
-Pomegranate,pomegranate,2026-10-18,12845,138
-Pomegranate,pomegranate,2026-10-25,14000,116
-Pomegranate,pomegranate,2026-11-01,14000,123
-Pomegranate,pomegranate,2026-11-08,14000,123
-Pomegranate,pomegranate,2026-11-15,14000,98
+Pomegranate,pomegranate,2026-10-18,12500,137
+Pomegranate,pomegranate,2026-10-25,14000,121
+Pomegranate,pomegranate,2026-11-01,14000,127
+Pomegranate,pomegranate,2026-11-08,14000,127
+Pomegranate,pomegranate,2026-11-15,14000,101
 Pomegranate,pomegranate,2026-11-22,14000,134
-Potato,potato,2026-08-23,1150,654
-Potato,potato,2026-08-30,1189,641
-Potato,potato,2026-09-06,1200,622
-Potato,potato,2026-09-13,1100,671
-Potato,potato,2026-09-20,1100,675
-Potato,potato,2026-09-27,1100,663
-Potato,potato,2026-10-04,1100,660
-Potato,potato,2026-10-11,1100,658
-Potato,potato,2026-10-18,1167,655
-Potato,potato,2026-10-25,1400,512
-Potato,potato,2026-11-01,1500,542
-Potato,potato,2026-11-08,1500,501
-Potato,potato,2026-11-15,1400,453
-Potato,potato,2026-11-22,1300,670
-Pumpkin,pumpkin,2026-08-23,1900,379
-Pumpkin,pumpkin,2026-08-30,1900,376
-Pumpkin,pumpkin,2026-09-06,1850,371
-Pumpkin,pumpkin,2026-09-13,1800,397
-Pumpkin,pumpkin,2026-09-20,1800,388
-Pumpkin,pumpkin,2026-09-27,1800,383
-Pumpkin,pumpkin,2026-10-04,1800,374
-Pumpkin,pumpkin,2026-10-11,1800,381
-Pumpkin,pumpkin,2026-10-18,1800,376
-Pumpkin,pumpkin,2026-10-25,1900,315
-Pumpkin,pumpkin,2026-11-01,1800,362
-Pumpkin,pumpkin,2026-11-08,1838,324
-Pumpkin,pumpkin,2026-11-15,1800,328
-Pumpkin,pumpkin,2026-11-22,1800,375
-Radish,radish,2026-08-23,2800,257
-Radish,radish,2026-08-30,2750,253
-Radish,radish,2026-09-06,2600,272
-Radish,radish,2026-09-13,2650,293
-Radish,radish,2026-09-20,2650,279
-Radish,radish,2026-09-27,2650,294
-Radish,radish,2026-10-04,2750,291
-Radish,radish,2026-10-11,2800,299
-Radish,radish,2026-10-18,3200,295
-Radish,radish,2026-10-25,3250,286
-Radish,radish,2026-11-01,3250,315
-Radish,radish,2026-11-08,3600,306
-Radish,radish,2026-11-15,3500,293
-Radish,radish,2026-11-22,3200,335
-Ragi,ragi,2026-08-23,3440,22
-Ragi,ragi,2026-08-30,3392,23
-Ragi,ragi,2026-09-06,3498,30
-Ragi,ragi,2026-09-13,3570,29
-Ragi,ragi,2026-09-20,3550,29
-Ragi,ragi,2026-09-27,3618,25
-Ragi,ragi,2026-10-04,3500,28
-Ragi,ragi,2026-10-11,3558,25
-Ragi,ragi,2026-10-18,3569,22
-Ragi,ragi,2026-10-25,3650,11
-Ragi,ragi,2026-11-01,3500,24
-Ragi,ragi,2026-11-08,3662,15
-Ragi,ragi,2026-11-15,3661,14
-Ragi,ragi,2026-11-22,3600,27
-Raw banana,raw-banana,2026-08-23,3250,268
-Raw banana,raw-banana,2026-08-30,3150,261
-Raw banana,raw-banana,2026-09-06,3250,274
-Raw banana,raw-banana,2026-09-13,3250,284
-Raw banana,raw-banana,2026-09-20,3250,281
-Raw banana,raw-banana,2026-09-27,3300,281
-Raw banana,raw-banana,2026-10-04,3250,272
-Raw banana,raw-banana,2026-10-11,3300,279
-Raw banana,raw-banana,2026-10-18,3250,275
-Raw banana,raw-banana,2026-10-25,3250,249
+Pomegranate,pomegranate,2026-11-29,13595,131
+Potato,potato,2026-08-23,1100,647
+Potato,potato,2026-08-30,1129,644
+Potato,potato,2026-09-06,1100,632
+Potato,potato,2026-09-13,1100,676
+Potato,potato,2026-09-20,1100,685
+Potato,potato,2026-09-27,1100,675
+Potato,potato,2026-10-04,1100,673
+Potato,potato,2026-10-11,1100,668
+Potato,potato,2026-10-18,1100,673
+Potato,potato,2026-10-25,1400,539
+Potato,potato,2026-11-01,1500,574
+Potato,potato,2026-11-08,1500,524
+Potato,potato,2026-11-15,1400,485
+Potato,potato,2026-11-22,1300,676
+Potato,potato,2026-11-29,1500,534
+Pumpkin,pumpkin,2026-08-23,1900,365
+Pumpkin,pumpkin,2026-08-30,1900,360
+Pumpkin,pumpkin,2026-09-06,1850,357
+Pumpkin,pumpkin,2026-09-13,1800,383
+Pumpkin,pumpkin,2026-09-20,1800,376
+Pumpkin,pumpkin,2026-09-27,1800,373
+Pumpkin,pumpkin,2026-10-04,1800,367
+Pumpkin,pumpkin,2026-10-11,1800,369
+Pumpkin,pumpkin,2026-10-18,1800,372
+Pumpkin,pumpkin,2026-10-25,1900,320
+Pumpkin,pumpkin,2026-11-01,1800,369
+Pumpkin,pumpkin,2026-11-08,1800,327
+Pumpkin,pumpkin,2026-11-15,1800,333
+Pumpkin,pumpkin,2026-11-22,1800,364
+Pumpkin,pumpkin,2026-11-29,1800,379
+Radish,radish,2026-08-23,2750,245
+Radish,radish,2026-08-30,2750,243
+Radish,radish,2026-09-06,2600,261
+Radish,radish,2026-09-13,2600,279
+Radish,radish,2026-09-20,2600,270
+Radish,radish,2026-09-27,2600,285
+Radish,radish,2026-10-04,2750,289
+Radish,radish,2026-10-11,2800,293
+Radish,radish,2026-10-18,3200,294
+Radish,radish,2026-10-25,3250,298
+Radish,radish,2026-11-01,3250,322
+Radish,radish,2026-11-08,3500,312
+Radish,radish,2026-11-15,3300,300
+Radish,radish,2026-11-22,3200,321
+Radish,radish,2026-11-29,2750,333
+Ragi,ragi,2026-08-23,3405,19
+Ragi,ragi,2026-08-30,3400,23
+Ragi,ragi,2026-09-06,3500,24
+Ragi,ragi,2026-09-13,3506,23
+Ragi,ragi,2026-09-20,3550,23
+Ragi,ragi,2026-09-27,3556,21
+Ragi,ragi,2026-10-04,3484,24
+Ragi,ragi,2026-10-11,3558,22
+Ragi,ragi,2026-10-18,3564,17
+Ragi,ragi,2026-10-25,3623,12
+Ragi,ragi,2026-11-01,3516,25
+Ragi,ragi,2026-11-08,3650,16
+Ragi,ragi,2026-11-15,3580,15
+Ragi,ragi,2026-11-22,3500,29
+Ragi,ragi,2026-11-29,3540,22
+Raw banana,raw-banana,2026-08-23,3250,257
+Raw banana,raw-banana,2026-08-30,3150,252
+Raw banana,raw-banana,2026-09-06,3250,263
+Raw banana,raw-banana,2026-09-13,3250,275
+Raw banana,raw-banana,2026-09-20,3250,270
+Raw banana,raw-banana,2026-09-27,3300,270
+Raw banana,raw-banana,2026-10-04,3250,263
+Raw banana,raw-banana,2026-10-11,3250,269
+Raw banana,raw-banana,2026-10-18,3250,267
+Raw banana,raw-banana,2026-10-25,3250,250
 Raw banana,raw-banana,2026-11-01,3250,264
 Raw banana,raw-banana,2026-11-08,3250,260
 Raw banana,raw-banana,2026-11-15,3300,249
-Raw banana,raw-banana,2026-11-22,3250,271
-Red Gram (Tur),red-gram,2026-08-23,7500,126
-Red Gram (Tur),red-gram,2026-08-30,7600,113
-Red Gram (Tur),red-gram,2026-09-06,7700,101
-Red Gram (Tur),red-gram,2026-09-13,7646,89
-Red Gram (Tur),red-gram,2026-09-20,7800,84
-Red Gram (Tur),red-gram,2026-09-27,8272,89
-Red Gram (Tur),red-gram,2026-10-04,8300,84
-Red Gram (Tur),red-gram,2026-10-11,8928,86
-Red Gram (Tur),red-gram,2026-10-18,9000,84
-Red Gram (Tur),red-gram,2026-10-25,8820,64
-Red Gram (Tur),red-gram,2026-11-01,8745,68
-Red Gram (Tur),red-gram,2026-11-08,8500,62
-Red Gram (Tur),red-gram,2026-11-15,9000,58
-Red Gram (Tur),red-gram,2026-11-22,8651,71
-Rice,rice,2026-08-23,3500,145
-Rice,rice,2026-08-30,3500,142
-Rice,rice,2026-09-06,3500,153
-Rice,rice,2026-09-13,3600,130
-Rice,rice,2026-09-20,3400,146
-Rice,rice,2026-09-27,3500,153
-Rice,rice,2026-10-04,3500,153
-Rice,rice,2026-10-11,3620,137
-Rice,rice,2026-10-18,3600,134
-Rice,rice,2026-10-25,3800,81
-Rice,rice,2026-11-01,4000,98
-Rice,rice,2026-11-08,3800,54
-Rice,rice,2026-11-15,3800,46
-Rice,rice,2026-11-22,3500,106
+Raw banana,raw-banana,2026-11-22,3250,265
+Raw banana,raw-banana,2026-11-29,3250,266
+Red Gram (Tur),red-gram,2026-08-23,7469,106
+Red Gram (Tur),red-gram,2026-08-30,7648,111
+Red Gram (Tur),red-gram,2026-09-06,7900,105
+Red Gram (Tur),red-gram,2026-09-13,8000,108
+Red Gram (Tur),red-gram,2026-09-20,8000,99
+Red Gram (Tur),red-gram,2026-09-27,8509,109
+Red Gram (Tur),red-gram,2026-10-04,8554,104
+Red Gram (Tur),red-gram,2026-10-11,9265,102
+Red Gram (Tur),red-gram,2026-10-18,9550,103
+Red Gram (Tur),red-gram,2026-10-25,9171,84
+Red Gram (Tur),red-gram,2026-11-01,9200,94
+Red Gram (Tur),red-gram,2026-11-08,8965,80
+Red Gram (Tur),red-gram,2026-11-15,9480,77
+Red Gram (Tur),red-gram,2026-11-22,9265,90
+Red Gram (Tur),red-gram,2026-11-29,8800,100
+Rice,rice,2026-08-23,3500,144
+Rice,rice,2026-08-30,3500,141
+Rice,rice,2026-09-06,3600,155
+Rice,rice,2026-09-13,3600,132
+Rice,rice,2026-09-20,3406,146
+Rice,rice,2026-09-27,3500,154
+Rice,rice,2026-10-04,3500,157
+Rice,rice,2026-10-11,3630,137
+Rice,rice,2026-10-18,3600,132
+Rice,rice,2026-10-25,3750,87
+Rice,rice,2026-11-01,4000,104
+Rice,rice,2026-11-08,3800,55
+Rice,rice,2026-11-15,3800,47
+Rice,rice,2026-11-22,3450,104
+Rice,rice,2026-11-29,4050,54
 Rice (Fine/Superfine/Grade A),rice-fine-superfine-grade-a,2026-11-01,4000,16
 Rice (Fine/Superfine/Grade A),rice-fine-superfine-grade-a,2026-11-08,4050,24
 Rice (Fine/Superfine/Grade A),rice-fine-superfine-grade-a,2026-11-15,4050,19
 Rice (Fine/Superfine/Grade A),rice-fine-superfine-grade-a,2026-11-22,4100,25
-Ridge gourd,ridge-gourd,2026-08-23,4250,279
-Ridge gourd,ridge-gourd,2026-08-30,4000,283
-Ridge gourd,ridge-gourd,2026-09-06,4000,283
-Ridge gourd,ridge-gourd,2026-09-13,4000,295
-Ridge gourd,ridge-gourd,2026-09-20,4000,293
-Ridge gourd,ridge-gourd,2026-09-27,4000,299
-Ridge gourd,ridge-gourd,2026-10-04,4000,294
-Ridge gourd,ridge-gourd,2026-10-11,4000,285
-Ridge gourd,ridge-gourd,2026-10-18,4250,282
+Rice (Fine/Superfine/Grade A),rice-fine-superfine-grade-a,2026-11-29,3975,19
+Ridge gourd,ridge-gourd,2026-08-23,4250,265
+Ridge gourd,ridge-gourd,2026-08-30,4000,269
+Ridge gourd,ridge-gourd,2026-09-06,4000,263
+Ridge gourd,ridge-gourd,2026-09-13,4000,277
+Ridge gourd,ridge-gourd,2026-09-20,4000,276
+Ridge gourd,ridge-gourd,2026-09-27,4000,283
+Ridge gourd,ridge-gourd,2026-10-04,4000,278
+Ridge gourd,ridge-gourd,2026-10-11,4000,271
+Ridge gourd,ridge-gourd,2026-10-18,4250,281
 Ridge gourd,ridge-gourd,2026-10-25,4250,244
-Ridge gourd,ridge-gourd,2026-11-01,4500,261
-Ridge gourd,ridge-gourd,2026-11-08,4625,234
-Ridge gourd,ridge-gourd,2026-11-15,4250,220
-Ridge gourd,ridge-gourd,2026-11-22,5000,229
-Rose (loose),rose,2026-08-23,17500,29
-Rose (loose),rose,2026-08-30,15500,30
-Rose (loose),rose,2026-09-06,14000,33
-Rose (loose),rose,2026-09-13,14750,34
-Rose (loose),rose,2026-09-20,17000,31
-Rose (loose),rose,2026-09-27,13000,29
-Rose (loose),rose,2026-10-04,11500,33
-Rose (loose),rose,2026-10-11,13750,33
+Ridge gourd,ridge-gourd,2026-11-01,4500,263
+Ridge gourd,ridge-gourd,2026-11-08,4600,236
+Ridge gourd,ridge-gourd,2026-11-15,4250,223
+Ridge gourd,ridge-gourd,2026-11-22,5000,224
+Ridge gourd,ridge-gourd,2026-11-29,4600,232
+Rose (loose),rose,2026-08-23,16000,27
+Rose (loose),rose,2026-08-30,15500,28
+Rose (loose),rose,2026-09-06,14000,31
+Rose (loose),rose,2026-09-13,14750,32
+Rose (loose),rose,2026-09-20,17000,29
+Rose (loose),rose,2026-09-27,13000,27
+Rose (loose),rose,2026-10-04,11500,31
+Rose (loose),rose,2026-10-11,13000,31
 Rose (loose),rose,2026-10-18,15000,33
 Rose (loose),rose,2026-10-25,15000,30
 Rose (loose),rose,2026-11-01,13000,30
 Rose (loose),rose,2026-11-08,12000,31
 Rose (loose),rose,2026-11-15,13000,31
-Rose (loose),rose,2026-11-22,15000,32
-Round gourd (Tinda),round-gourd,2026-08-23,1500,13
-Round gourd (Tinda),round-gourd,2026-08-30,1500,11
-Round gourd (Tinda),round-gourd,2026-09-06,1100,10
-Round gourd (Tinda),round-gourd,2026-09-13,1200,11
-Round gourd (Tinda),round-gourd,2026-09-20,1250,9
-Round gourd (Tinda),round-gourd,2026-09-27,1000,9
-Round gourd (Tinda),round-gourd,2026-10-04,1500,10
+Rose (loose),rose,2026-11-22,15000,30
+Rose (loose),rose,2026-11-29,14500,29
+Round gourd (Tinda),round-gourd,2026-08-23,1500,10
+Round gourd (Tinda),round-gourd,2026-08-30,1800,9
+Round gourd (Tinda),round-gourd,2026-09-06,1250,8
+Round gourd (Tinda),round-gourd,2026-09-13,1250,8
+Round gourd (Tinda),round-gourd,2026-09-20,1250,7
+Round gourd (Tinda),round-gourd,2026-09-27,1100,9
+Round gourd (Tinda),round-gourd,2026-10-04,1500,9
 Round gourd (Tinda),round-gourd,2026-10-11,1750,10
-Round gourd (Tinda),round-gourd,2026-10-18,1500,11
-Round gourd (Tinda),round-gourd,2026-10-25,1500,6
-Round gourd (Tinda),round-gourd,2026-11-01,1900,6
-Round gourd (Tinda),round-gourd,2026-11-08,1750,7
-Round gourd (Tinda),round-gourd,2026-11-15,1900,6
-Round gourd (Tinda),round-gourd,2026-11-22,1500,7
+Round gourd (Tinda),round-gourd,2026-10-18,1500,12
+Round gourd (Tinda),round-gourd,2026-10-25,2000,7
+Round gourd (Tinda),round-gourd,2026-11-01,2000,6
+Round gourd (Tinda),round-gourd,2026-11-08,1800,7
+Round gourd (Tinda),round-gourd,2026-11-15,1800,7
+Round gourd (Tinda),round-gourd,2026-11-22,1700,7
+Round gourd (Tinda),round-gourd,2026-11-29,1500,7
 Safflower,safflower,2026-08-23,5148,9
 Safflower,safflower,2026-08-30,5112,9
-Safflower,safflower,2026-09-06,5161,9
-Safflower,safflower,2026-09-13,5002,9
-Safflower,safflower,2026-09-20,5002,9
-Safflower,safflower,2026-09-27,5000,8
-Safflower,safflower,2026-10-04,5086,11
-Safflower,safflower,2026-10-11,5182,13
-Safflower,safflower,2026-10-18,5500,12
+Safflower,safflower,2026-09-06,5199,8
+Safflower,safflower,2026-09-13,5009,8
+Safflower,safflower,2026-09-20,5000,9
+Safflower,safflower,2026-09-27,5000,9
+Safflower,safflower,2026-10-04,5084,11
+Safflower,safflower,2026-10-11,5158,11
+Safflower,safflower,2026-10-18,5500,9
 Safflower,safflower,2026-10-25,5988,11
 Safflower,safflower,2026-11-01,6101,13
 Safflower,safflower,2026-11-08,6055,8
 Safflower,safflower,2026-11-15,6217,6
-Safflower,safflower,2026-11-22,6444,9
-Sapota (Chikoo),chikoos,2026-08-23,4500,55
-Sapota (Chikoo),chikoos,2026-08-30,4250,52
-Sapota (Chikoo),chikoos,2026-09-06,4250,48
-Sapota (Chikoo),chikoos,2026-09-13,4500,53
-Sapota (Chikoo),chikoos,2026-09-20,4500,50
-Sapota (Chikoo),chikoos,2026-09-27,4500,52
-Sapota (Chikoo),chikoos,2026-10-04,4500,53
-Sapota (Chikoo),chikoos,2026-10-11,4750,60
+Safflower,safflower,2026-11-22,6439,9
+Safflower,safflower,2026-11-29,6561,11
+Sapota (Chikoo),chikoos,2026-08-23,4500,54
+Sapota (Chikoo),chikoos,2026-08-30,4250,51
+Sapota (Chikoo),chikoos,2026-09-06,4250,47
+Sapota (Chikoo),chikoos,2026-09-13,4500,52
+Sapota (Chikoo),chikoos,2026-09-20,4500,48
+Sapota (Chikoo),chikoos,2026-09-27,4500,49
+Sapota (Chikoo),chikoos,2026-10-04,4625,51
+Sapota (Chikoo),chikoos,2026-10-11,4750,57
 Sapota (Chikoo),chikoos,2026-10-18,5000,55
 Sapota (Chikoo),chikoos,2026-10-25,5000,51
 Sapota (Chikoo),chikoos,2026-11-01,4800,69
 Sapota (Chikoo),chikoos,2026-11-08,4750,68
-Sapota (Chikoo),chikoos,2026-11-15,4750,73
-Sapota (Chikoo),chikoos,2026-11-22,4500,97
-Sesame (Til),sesame,2026-08-23,11000,52
-Sesame (Til),sesame,2026-08-30,10775,54
+Sapota (Chikoo),chikoos,2026-11-15,4700,73
+Sapota (Chikoo),chikoos,2026-11-22,4500,96
+Sapota (Chikoo),chikoos,2026-11-29,4500,105
+Sesame (Til),sesame,2026-08-23,11000,50
+Sesame (Til),sesame,2026-08-30,10750,49
 Sesame (Til),sesame,2026-09-06,10800,32
-Sesame (Til),sesame,2026-09-13,11000,48
-Sesame (Til),sesame,2026-09-20,11220,47
-Sesame (Til),sesame,2026-09-27,11150,51
-Sesame (Til),sesame,2026-10-04,11255,60
-Sesame (Til),sesame,2026-10-11,12000,66
-Sesame (Til),sesame,2026-10-18,14000,91
-Sesame (Til),sesame,2026-10-25,14450,69
-Sesame (Til),sesame,2026-11-01,14252,88
-Sesame (Til),sesame,2026-11-08,14300,77
-Sesame (Til),sesame,2026-11-15,14441,43
-Sesame (Til),sesame,2026-11-22,14950,90
-Snake gourd,snake-gourd,2026-08-23,3750,248
-Snake gourd,snake-gourd,2026-08-30,3750,219
-Snake gourd,snake-gourd,2026-09-06,3600,246
-Snake gourd,snake-gourd,2026-09-13,3400,254
-Snake gourd,snake-gourd,2026-09-20,3400,257
-Snake gourd,snake-gourd,2026-09-27,3600,257
-Snake gourd,snake-gourd,2026-10-04,3750,246
-Snake gourd,snake-gourd,2026-10-11,3800,254
-Snake gourd,snake-gourd,2026-10-18,3900,245
+Sesame (Til),sesame,2026-09-13,11000,47
+Sesame (Til),sesame,2026-09-20,11238,47
+Sesame (Til),sesame,2026-09-27,11168,47
+Sesame (Til),sesame,2026-10-04,11250,60
+Sesame (Til),sesame,2026-10-11,12000,65
+Sesame (Til),sesame,2026-10-18,13995,89
+Sesame (Til),sesame,2026-10-25,14400,71
+Sesame (Til),sesame,2026-11-01,14210,90
+Sesame (Til),sesame,2026-11-08,14262,81
+Sesame (Til),sesame,2026-11-15,14410,44
+Sesame (Til),sesame,2026-11-22,14964,91
+Sesame (Til),sesame,2026-11-29,14700,78
+Snake gourd,snake-gourd,2026-08-23,3750,238
+Snake gourd,snake-gourd,2026-08-30,3750,208
+Snake gourd,snake-gourd,2026-09-06,3600,235
+Snake gourd,snake-gourd,2026-09-13,3400,243
+Snake gourd,snake-gourd,2026-09-20,3400,245
+Snake gourd,snake-gourd,2026-09-27,3600,246
+Snake gourd,snake-gourd,2026-10-04,3750,235
+Snake gourd,snake-gourd,2026-10-11,3800,244
+Snake gourd,snake-gourd,2026-10-18,3900,241
 Snake gourd,snake-gourd,2026-10-25,3700,223
 Snake gourd,snake-gourd,2026-11-01,3650,226
 Snake gourd,snake-gourd,2026-11-08,3750,221
 Snake gourd,snake-gourd,2026-11-15,3400,222
-Snake gourd,snake-gourd,2026-11-22,3750,248
-Soyabean,soyabean,2026-08-23,6260,230
-Soyabean,soyabean,2026-08-30,5800,198
-Soyabean,soyabean,2026-09-06,5760,186
-Soyabean,soyabean,2026-09-13,5732,200
-Soyabean,soyabean,2026-09-20,5700,196
-Soyabean,soyabean,2026-09-27,5482,211
-Soyabean,soyabean,2026-10-04,5550,261
-Soyabean,soyabean,2026-10-11,6100,346
-Soyabean,soyabean,2026-10-18,6658,367
-Soyabean,soyabean,2026-10-25,6855,304
-Soyabean,soyabean,2026-11-01,6825,386
-Soyabean,soyabean,2026-11-08,6800,334
-Soyabean,soyabean,2026-11-15,7000,274
-Soyabean,soyabean,2026-11-22,7400,332
-Spinach,spinach,2026-08-23,1800,65
-Spinach,spinach,2026-08-30,1800,59
+Snake gourd,snake-gourd,2026-11-22,3750,240
+Snake gourd,snake-gourd,2026-11-29,3650,250
+Soyabean,soyabean,2026-08-23,6270,229
+Soyabean,soyabean,2026-08-30,5805,196
+Soyabean,soyabean,2026-09-06,5772,186
+Soyabean,soyabean,2026-09-13,5732,197
+Soyabean,soyabean,2026-09-20,5700,193
+Soyabean,soyabean,2026-09-27,5480,204
+Soyabean,soyabean,2026-10-04,5551,258
+Soyabean,soyabean,2026-10-11,6100,342
+Soyabean,soyabean,2026-10-18,6650,376
+Soyabean,soyabean,2026-10-25,6850,315
+Soyabean,soyabean,2026-11-01,6819,404
+Soyabean,soyabean,2026-11-08,6800,348
+Soyabean,soyabean,2026-11-15,7000,286
+Soyabean,soyabean,2026-11-22,7400,345
+Soyabean,soyabean,2026-11-29,7500,365
+Spinach,spinach,2026-08-23,1800,67
+Spinach,spinach,2026-08-30,1800,57
 Spinach,spinach,2026-09-06,1800,62
-Spinach,spinach,2026-09-13,1800,61
-Spinach,spinach,2026-09-20,2000,71
+Spinach,spinach,2026-09-13,1800,64
+Spinach,spinach,2026-09-20,2000,72
 Spinach,spinach,2026-09-27,2200,68
-Spinach,spinach,2026-10-04,2030,64
-Spinach,spinach,2026-10-11,2000,67
-Spinach,spinach,2026-10-18,2000,79
-Spinach,spinach,2026-10-25,1750,64
-Spinach,spinach,2026-11-01,1500,82
-Spinach,spinach,2026-11-08,1362,69
-Spinach,spinach,2026-11-15,1350,65
-Spinach,spinach,2026-11-22,1250,91
-Sponge gourd,sponge-gourd,2026-08-23,1800,48
-Sponge gourd,sponge-gourd,2026-08-30,1750,44
-Sponge gourd,sponge-gourd,2026-09-06,1600,51
-Sponge gourd,sponge-gourd,2026-09-13,1750,47
-Sponge gourd,sponge-gourd,2026-09-20,1800,47
-Sponge gourd,sponge-gourd,2026-09-27,1800,45
-Sponge gourd,sponge-gourd,2026-10-04,2000,42
-Sponge gourd,sponge-gourd,2026-10-11,2100,41
-Sponge gourd,sponge-gourd,2026-10-18,2200,39
+Spinach,spinach,2026-10-04,2000,69
+Spinach,spinach,2026-10-11,2000,70
+Spinach,spinach,2026-10-18,1800,82
+Spinach,spinach,2026-10-25,1600,67
+Spinach,spinach,2026-11-01,1500,89
+Spinach,spinach,2026-11-08,1300,71
+Spinach,spinach,2026-11-15,1300,70
+Spinach,spinach,2026-11-22,1250,94
+Spinach,spinach,2026-11-29,1300,106
+Sponge gourd,sponge-gourd,2026-08-23,1800,44
+Sponge gourd,sponge-gourd,2026-08-30,1800,39
+Sponge gourd,sponge-gourd,2026-09-06,1750,48
+Sponge gourd,sponge-gourd,2026-09-13,1750,44
+Sponge gourd,sponge-gourd,2026-09-20,1800,44
+Sponge gourd,sponge-gourd,2026-09-27,1800,42
+Sponge gourd,sponge-gourd,2026-10-04,2000,44
+Sponge gourd,sponge-gourd,2026-10-11,2100,40
+Sponge gourd,sponge-gourd,2026-10-18,2200,41
 Sponge gourd,sponge-gourd,2026-10-25,2500,28
-Sponge gourd,sponge-gourd,2026-11-01,2200,40
-Sponge gourd,sponge-gourd,2026-11-08,2190,23
-Sponge gourd,sponge-gourd,2026-11-15,2250,17
-Sponge gourd,sponge-gourd,2026-11-22,2200,24
-Spring onion,spring-onion,2026-08-23,6750,187
-Spring onion,spring-onion,2026-08-30,7100,182
-Spring onion,spring-onion,2026-09-06,7400,191
-Spring onion,spring-onion,2026-09-13,7500,190
-Spring onion,spring-onion,2026-09-20,8000,191
-Spring onion,spring-onion,2026-09-27,8500,189
-Spring onion,spring-onion,2026-10-04,8250,190
-Spring onion,spring-onion,2026-10-11,8000,193
-Spring onion,spring-onion,2026-10-18,8150,196
+Sponge gourd,sponge-gourd,2026-11-01,2200,43
+Sponge gourd,sponge-gourd,2026-11-08,2100,25
+Sponge gourd,sponge-gourd,2026-11-15,2300,17
+Sponge gourd,sponge-gourd,2026-11-22,2225,23
+Sponge gourd,sponge-gourd,2026-11-29,2200,21
+Spring onion,spring-onion,2026-08-23,6750,176
+Spring onion,spring-onion,2026-08-30,7100,170
+Spring onion,spring-onion,2026-09-06,7400,181
+Spring onion,spring-onion,2026-09-13,7500,179
+Spring onion,spring-onion,2026-09-20,8000,180
+Spring onion,spring-onion,2026-09-27,8500,178
+Spring onion,spring-onion,2026-10-04,8250,179
+Spring onion,spring-onion,2026-10-11,8000,181
+Spring onion,spring-onion,2026-10-18,8200,185
 Spring onion,spring-onion,2026-10-25,8500,184
 Spring onion,spring-onion,2026-11-01,9500,184
 Spring onion,spring-onion,2026-11-08,10000,182
-Spring onion,spring-onion,2026-11-15,10500,178
-Spring onion,spring-onion,2026-11-22,12500,183
-Squash (Chappal kaddu),squash,2026-08-23,1750,18
-Squash (Chappal kaddu),squash,2026-08-30,1700,17
+Spring onion,spring-onion,2026-11-15,10500,177
+Spring onion,spring-onion,2026-11-22,12500,180
+Spring onion,spring-onion,2026-11-29,13350,181
+Squash (Chappal kaddu),squash,2026-08-23,1650,18
+Squash (Chappal kaddu),squash,2026-08-30,1700,16
 Squash (Chappal kaddu),squash,2026-09-06,1550,17
 Squash (Chappal kaddu),squash,2026-09-13,1500,17
 Squash (Chappal kaddu),squash,2026-09-20,1400,19
-Squash (Chappal kaddu),squash,2026-09-27,1300,16
+Squash (Chappal kaddu),squash,2026-09-27,1250,16
 Squash (Chappal kaddu),squash,2026-10-04,1300,16
 Squash (Chappal kaddu),squash,2026-10-11,1300,17
 Squash (Chappal kaddu),squash,2026-10-18,1375,17
 Squash (Chappal kaddu),squash,2026-10-25,1400,16
 Squash (Chappal kaddu),squash,2026-11-01,1500,20
-Squash (Chappal kaddu),squash,2026-11-08,1400,17
-Squash (Chappal kaddu),squash,2026-11-15,1300,16
-Squash (Chappal kaddu),squash,2026-11-22,1500,18
-Sunflower seed,sunflower,2026-08-23,8025,13
+Squash (Chappal kaddu),squash,2026-11-08,1400,18
+Squash (Chappal kaddu),squash,2026-11-15,1350,17
+Squash (Chappal kaddu),squash,2026-11-22,1500,16
+Squash (Chappal kaddu),squash,2026-11-29,1300,19
+Sunflower seed,sunflower,2026-08-23,8000,12
 Sunflower seed,sunflower,2026-08-30,7890,14
-Sunflower seed,sunflower,2026-09-06,7797,13
-Sunflower seed,sunflower,2026-09-13,7486,19
-Sunflower seed,sunflower,2026-09-20,7408,20
-Sunflower seed,sunflower,2026-09-27,7202,19
-Sunflower seed,sunflower,2026-10-04,7177,17
-Sunflower seed,sunflower,2026-10-11,7295,17
-Sunflower seed,sunflower,2026-10-18,7725,11
+Sunflower seed,sunflower,2026-09-06,7790,14
+Sunflower seed,sunflower,2026-09-13,7493,19
+Sunflower seed,sunflower,2026-09-20,7403,20
+Sunflower seed,sunflower,2026-09-27,7201,19
+Sunflower seed,sunflower,2026-10-04,7151,17
+Sunflower seed,sunflower,2026-10-11,7275,15
+Sunflower seed,sunflower,2026-10-18,7692,11
 Sunflower seed,sunflower,2026-10-25,8000,13
 Sunflower seed,sunflower,2026-11-01,7694,17
-Sunflower seed,sunflower,2026-11-08,7704,11
+Sunflower seed,sunflower,2026-11-08,7700,11
 Sunflower seed,sunflower,2026-11-15,7298,12
-Sunflower seed,sunflower,2026-11-22,7411,16
-Sweet corn,sweet-corn,2026-10-18,3750,49
+Sunflower seed,sunflower,2026-11-22,7411,15
+Sunflower seed,sunflower,2026-11-29,7408,11
+Sweet corn,sweet-corn,2026-10-18,3750,48
 Sweet corn,sweet-corn,2026-10-25,3500,48
 Sweet corn,sweet-corn,2026-11-01,3750,49
 Sweet corn,sweet-corn,2026-11-08,3500,47
 Sweet corn,sweet-corn,2026-11-15,3500,46
 Sweet corn,sweet-corn,2026-11-22,3500,50
-Sweet potato,sweet-potato,2026-08-23,4500,85
-Sweet potato,sweet-potato,2026-08-30,4500,82
-Sweet potato,sweet-potato,2026-09-06,4750,92
-Sweet potato,sweet-potato,2026-09-13,4750,95
-Sweet potato,sweet-potato,2026-09-20,5000,91
-Sweet potato,sweet-potato,2026-09-27,5000,95
-Sweet potato,sweet-potato,2026-10-04,4900,105
-Sweet potato,sweet-potato,2026-10-11,4750,113
-Sweet potato,sweet-potato,2026-10-18,4750,119
+Sweet corn,sweet-corn,2026-11-29,3500,51
+Sweet potato,sweet-potato,2026-08-23,4500,79
+Sweet potato,sweet-potato,2026-08-30,4500,75
+Sweet potato,sweet-potato,2026-09-06,4750,86
+Sweet potato,sweet-potato,2026-09-13,4750,89
+Sweet potato,sweet-potato,2026-09-20,5000,85
+Sweet potato,sweet-potato,2026-09-27,5000,89
+Sweet potato,sweet-potato,2026-10-04,5000,97
+Sweet potato,sweet-potato,2026-10-11,4750,106
+Sweet potato,sweet-potato,2026-10-18,4750,115
 Sweet potato,sweet-potato,2026-10-25,4750,108
 Sweet potato,sweet-potato,2026-11-01,4750,108
 Sweet potato,sweet-potato,2026-11-08,4750,111
-Sweet potato,sweet-potato,2026-11-15,4600,115
-Sweet potato,sweet-potato,2026-11-22,4500,134
-Sweet pumpkin,sweet-pumpkin,2026-08-23,2000,35
-Sweet pumpkin,sweet-pumpkin,2026-08-30,1900,34
-Sweet pumpkin,sweet-pumpkin,2026-09-06,1800,38
-Sweet pumpkin,sweet-pumpkin,2026-09-13,1800,37
-Sweet pumpkin,sweet-pumpkin,2026-09-20,1800,33
-Sweet pumpkin,sweet-pumpkin,2026-09-27,1800,34
-Sweet pumpkin,sweet-pumpkin,2026-10-04,1800,32
-Sweet pumpkin,sweet-pumpkin,2026-10-11,1900,36
-Sweet pumpkin,sweet-pumpkin,2026-10-18,1950,36
-Sweet pumpkin,sweet-pumpkin,2026-10-25,1700,20
-Sweet pumpkin,sweet-pumpkin,2026-11-01,1700,34
-Sweet pumpkin,sweet-pumpkin,2026-11-08,1800,31
-Sweet pumpkin,sweet-pumpkin,2026-11-15,1800,25
-Sweet pumpkin,sweet-pumpkin,2026-11-22,1800,35
-Tamarind,tamarind,2026-08-23,13000,30
-Tamarind,tamarind,2026-08-30,12800,30
-Tamarind,tamarind,2026-09-06,13500,31
-Tamarind,tamarind,2026-09-13,13500,32
-Tamarind,tamarind,2026-09-20,13500,31
-Tamarind,tamarind,2026-09-27,13500,34
-Tamarind,tamarind,2026-10-04,13500,33
-Tamarind,tamarind,2026-10-11,14000,32
-Tamarind,tamarind,2026-10-18,14000,33
+Sweet potato,sweet-potato,2026-11-15,4650,115
+Sweet potato,sweet-potato,2026-11-22,4500,129
+Sweet potato,sweet-potato,2026-11-29,4500,126
+Sweet pumpkin,sweet-pumpkin,2026-08-23,2000,38
+Sweet pumpkin,sweet-pumpkin,2026-08-30,1900,35
+Sweet pumpkin,sweet-pumpkin,2026-09-06,1800,40
+Sweet pumpkin,sweet-pumpkin,2026-09-13,1800,40
+Sweet pumpkin,sweet-pumpkin,2026-09-20,1850,36
+Sweet pumpkin,sweet-pumpkin,2026-09-27,1800,36
+Sweet pumpkin,sweet-pumpkin,2026-10-04,1800,34
+Sweet pumpkin,sweet-pumpkin,2026-10-11,1900,38
+Sweet pumpkin,sweet-pumpkin,2026-10-18,1950,38
+Sweet pumpkin,sweet-pumpkin,2026-10-25,1650,21
+Sweet pumpkin,sweet-pumpkin,2026-11-01,1700,37
+Sweet pumpkin,sweet-pumpkin,2026-11-08,1800,35
+Sweet pumpkin,sweet-pumpkin,2026-11-15,1800,28
+Sweet pumpkin,sweet-pumpkin,2026-11-22,1800,36
+Sweet pumpkin,sweet-pumpkin,2026-11-29,1800,36
+Tamarind,tamarind,2026-08-23,13000,28
+Tamarind,tamarind,2026-08-30,13000,28
+Tamarind,tamarind,2026-09-06,13500,29
+Tamarind,tamarind,2026-09-13,13500,29
+Tamarind,tamarind,2026-09-20,13775,30
+Tamarind,tamarind,2026-09-27,13500,32
+Tamarind,tamarind,2026-10-04,13500,32
+Tamarind,tamarind,2026-10-11,14000,31
+Tamarind,tamarind,2026-10-18,14000,29
 Tamarind,tamarind,2026-10-25,14000,33
 Tamarind,tamarind,2026-11-01,14000,29
 Tamarind,tamarind,2026-11-08,14000,32
 Tamarind,tamarind,2026-11-15,14500,27
 Tamarind,tamarind,2026-11-22,14000,28
-Tapioca,tapioca,2026-08-23,3300,113
-Tapioca,tapioca,2026-08-30,3250,104
-Tapioca,tapioca,2026-09-06,3300,118
-Tapioca,tapioca,2026-09-13,3350,124
-Tapioca,tapioca,2026-09-20,3350,133
-Tapioca,tapioca,2026-09-27,3400,134
-Tapioca,tapioca,2026-10-04,3400,122
-Tapioca,tapioca,2026-10-11,3400,128
-Tapioca,tapioca,2026-10-18,3250,134
+Tamarind,tamarind,2026-11-29,14000,29
+Tapioca,tapioca,2026-08-23,3250,108
+Tapioca,tapioca,2026-08-30,3250,99
+Tapioca,tapioca,2026-09-06,3300,113
+Tapioca,tapioca,2026-09-13,3325,117
+Tapioca,tapioca,2026-09-20,3300,123
+Tapioca,tapioca,2026-09-27,3350,126
+Tapioca,tapioca,2026-10-04,3400,114
+Tapioca,tapioca,2026-10-11,3400,119
+Tapioca,tapioca,2026-10-18,3250,126
 Tapioca,tapioca,2026-10-25,3350,110
-Tapioca,tapioca,2026-11-01,3400,123
+Tapioca,tapioca,2026-11-01,3400,122
 Tapioca,tapioca,2026-11-08,3500,114
 Tapioca,tapioca,2026-11-15,3500,114
-Tapioca,tapioca,2026-11-22,3500,126
+Tapioca,tapioca,2026-11-22,3500,122
+Tapioca,tapioca,2026-11-29,3500,123
 Taramira (rocket seed),taramira,2026-08-23,5990,5
 Taramira (rocket seed),taramira,2026-08-30,5925,3
 Taramira (rocket seed),taramira,2026-09-06,5900,6
 Taramira (rocket seed),taramira,2026-09-13,5900,3
 Taramira (rocket seed),taramira,2026-09-20,5900,4
 Taramira (rocket seed),taramira,2026-09-27,6000,4
-Taramira (rocket seed),taramira,2026-10-04,6296,3
+Taramira (rocket seed),taramira,2026-10-04,6291,3
 Taramira (rocket seed),taramira,2026-10-11,6736,2
-Taramira (rocket seed),taramira,2026-10-18,7081,4
+Taramira (rocket seed),taramira,2026-10-18,7040,4
 Taramira (rocket seed),taramira,2026-10-25,7000,3
 Taramira (rocket seed),taramira,2026-11-01,6936,3
 Taramira (rocket seed),taramira,2026-11-08,6500,3
 Taramira (rocket seed),taramira,2026-11-15,7176,2
 Taramira (rocket seed),taramira,2026-11-22,7196,5
-Tender coconut,tender-coconut,2026-08-23,3500,87
-Tender coconut,tender-coconut,2026-08-30,3500,87
-Tender coconut,tender-coconut,2026-09-06,3500,92
-Tender coconut,tender-coconut,2026-09-13,3750,94
-Tender coconut,tender-coconut,2026-09-20,3750,95
-Tender coconut,tender-coconut,2026-09-27,3500,96
-Tender coconut,tender-coconut,2026-10-04,3750,94
-Tender coconut,tender-coconut,2026-10-11,3750,94
-Tender coconut,tender-coconut,2026-10-18,3500,98
+Taramira (rocket seed),taramira,2026-11-29,7251,4
+Tender coconut,tender-coconut,2026-08-23,3500,79
+Tender coconut,tender-coconut,2026-08-30,3500,80
+Tender coconut,tender-coconut,2026-09-06,3500,85
+Tender coconut,tender-coconut,2026-09-13,3725,88
+Tender coconut,tender-coconut,2026-09-20,3750,87
+Tender coconut,tender-coconut,2026-09-27,3500,89
+Tender coconut,tender-coconut,2026-10-04,3750,89
+Tender coconut,tender-coconut,2026-10-11,3750,89
+Tender coconut,tender-coconut,2026-10-18,3500,92
 Tender coconut,tender-coconut,2026-10-25,3500,84
-Tender coconut,tender-coconut,2026-11-01,3500,87
-Tender coconut,tender-coconut,2026-11-08,3500,85
+Tender coconut,tender-coconut,2026-11-01,3500,88
+Tender coconut,tender-coconut,2026-11-08,3500,87
 Tender coconut,tender-coconut,2026-11-15,3500,86
-Tender coconut,tender-coconut,2026-11-22,3500,93
+Tender coconut,tender-coconut,2026-11-22,3500,94
+Tender coconut,tender-coconut,2026-11-29,3500,90
 Tinda,tinda,2026-08-23,3000,30
-Tinda,tinda,2026-08-30,2775,27
-Tinda,tinda,2026-09-06,2838,23
-Tinda,tinda,2026-09-13,2600,21
-Tinda,tinda,2026-09-20,3000,18
-Tinda,tinda,2026-09-27,2875,20
+Tinda,tinda,2026-08-30,2750,26
+Tinda,tinda,2026-09-06,2912,23
+Tinda,tinda,2026-09-13,2600,20
+Tinda,tinda,2026-09-20,3000,17
+Tinda,tinda,2026-09-27,3000,18
 Tinda,tinda,2026-10-04,3750,22
-Tinda,tinda,2026-10-11,3750,22
-Tinda,tinda,2026-10-18,3500,27
+Tinda,tinda,2026-10-11,3750,23
+Tinda,tinda,2026-10-18,3500,23
 Tinda,tinda,2026-10-25,3500,22
-Tinda,tinda,2026-11-01,3250,27
-Tinda,tinda,2026-11-08,3200,19
-Tinda,tinda,2026-11-15,3250,14
-Tinda,tinda,2026-11-22,2525,22
+Tinda,tinda,2026-11-01,3265,28
+Tinda,tinda,2026-11-08,3250,20
+Tinda,tinda,2026-11-15,3200,13
+Tinda,tinda,2026-11-22,2550,19
+Tinda,tinda,2026-11-29,2750,22
 Tobacco,tobacco,2026-08-23,2653,9
-Tobacco,tobacco,2026-08-30,3079,9
-Tobacco,tobacco,2026-09-06,3054,11
-Tobacco,tobacco,2026-09-13,3300,9
-Tobacco,tobacco,2026-09-20,3635,10
-Tobacco,tobacco,2026-09-27,2213,9
-Tobacco,tobacco,2026-10-04,3397,10
+Tobacco,tobacco,2026-08-30,3100,9
+Tobacco,tobacco,2026-09-06,3114,12
+Tobacco,tobacco,2026-09-13,3220,8
+Tobacco,tobacco,2026-09-20,3635,9
+Tobacco,tobacco,2026-09-27,2221,9
+Tobacco,tobacco,2026-10-04,3397,9
 Tobacco,tobacco,2026-10-11,2812,8
-Tobacco,tobacco,2026-10-18,2961,9
+Tobacco,tobacco,2026-10-18,2961,10
 Tobacco,tobacco,2026-10-25,3797,7
+Tobacco,tobacco,2026-11-01,4000,1
 Tobacco,tobacco,2026-11-08,4350,5
 Tobacco,tobacco,2026-11-15,1341,3
-Tobacco,tobacco,2026-11-22,1828,13
-Tomato,tomato,2026-08-23,2150,644
-Tomato,tomato,2026-08-30,2000,627
-Tomato,tomato,2026-09-06,2400,625
-Tomato,tomato,2026-09-13,2500,647
-Tomato,tomato,2026-09-20,2460,636
-Tomato,tomato,2026-09-27,2500,669
-Tomato,tomato,2026-10-04,2800,648
-Tomato,tomato,2026-10-11,2900,646
-Tomato,tomato,2026-10-18,2600,657
-Tomato,tomato,2026-10-25,2800,480
-Tomato,tomato,2026-11-01,2900,588
-Tomato,tomato,2026-11-08,2750,535
-Tomato,tomato,2026-11-15,2500,508
-Tomato,tomato,2026-11-22,2700,654
-Tondekai (ivy gourd),tondekai,2026-08-23,4500,99
-Tondekai (ivy gourd),tondekai,2026-08-30,4000,105
-Tondekai (ivy gourd),tondekai,2026-09-06,3750,107
-Tondekai (ivy gourd),tondekai,2026-09-13,3800,111
-Tondekai (ivy gourd),tondekai,2026-09-20,4000,116
-Tondekai (ivy gourd),tondekai,2026-09-27,4400,116
-Tondekai (ivy gourd),tondekai,2026-10-04,4750,115
-Tondekai (ivy gourd),tondekai,2026-10-11,4325,112
+Tobacco,tobacco,2026-11-22,1828,10
+Tobacco,tobacco,2026-11-29,3084,7
+Tomato,tomato,2026-08-23,2150,639
+Tomato,tomato,2026-08-30,2000,631
+Tomato,tomato,2026-09-06,2400,628
+Tomato,tomato,2026-09-13,2500,653
+Tomato,tomato,2026-09-20,2495,647
+Tomato,tomato,2026-09-27,2500,673
+Tomato,tomato,2026-10-04,2800,664
+Tomato,tomato,2026-10-11,2850,660
+Tomato,tomato,2026-10-18,2600,670
+Tomato,tomato,2026-10-25,2800,496
+Tomato,tomato,2026-11-01,2845,606
+Tomato,tomato,2026-11-08,2750,555
+Tomato,tomato,2026-11-15,2500,533
+Tomato,tomato,2026-11-22,2700,659
+Tomato,tomato,2026-11-29,2950,663
+Tondekai (ivy gourd),tondekai,2026-08-23,4500,91
+Tondekai (ivy gourd),tondekai,2026-08-30,4000,97
+Tondekai (ivy gourd),tondekai,2026-09-06,3750,99
+Tondekai (ivy gourd),tondekai,2026-09-13,3800,102
+Tondekai (ivy gourd),tondekai,2026-09-20,4000,107
+Tondekai (ivy gourd),tondekai,2026-09-27,4400,107
+Tondekai (ivy gourd),tondekai,2026-10-04,4750,106
+Tondekai (ivy gourd),tondekai,2026-10-11,4300,103
 Tondekai (ivy gourd),tondekai,2026-10-18,4250,98
 Tondekai (ivy gourd),tondekai,2026-10-25,3800,98
 Tondekai (ivy gourd),tondekai,2026-11-01,3750,102
 Tondekai (ivy gourd),tondekai,2026-11-08,4250,104
 Tondekai (ivy gourd),tondekai,2026-11-15,3950,101
-Tondekai (ivy gourd),tondekai,2026-11-22,4250,110
+Tondekai (ivy gourd),tondekai,2026-11-22,4250,107
+Tondekai (ivy gourd),tondekai,2026-11-29,4300,108
 Tuberose,tube-rose,2026-08-23,16000,11
 Tuberose,tube-rose,2026-08-30,15000,10
 Tuberose,tube-rose,2026-09-06,14500,11
@@ -2090,35 +2275,38 @@ Tuberose,tube-rose,2026-10-25,9500,10
 Tuberose,tube-rose,2026-11-01,8000,10
 Tuberose,tube-rose,2026-11-08,9000,11
 Tuberose,tube-rose,2026-11-15,9500,12
-Tuberose,tube-rose,2026-11-22,10000,11
+Tuberose,tube-rose,2026-11-22,10000,10
+Tuberose,tube-rose,2026-11-29,12750,10
 Tur dal (Arhar dal),red-gram-split-arhar-dal-tur-dal,2026-08-23,11800,15
-Tur dal (Arhar dal),red-gram-split-arhar-dal-tur-dal,2026-08-30,11650,17
+Tur dal (Arhar dal),red-gram-split-arhar-dal-tur-dal,2026-08-30,11700,17
 Tur dal (Arhar dal),red-gram-split-arhar-dal-tur-dal,2026-09-06,11000,15
 Tur dal (Arhar dal),red-gram-split-arhar-dal-tur-dal,2026-09-13,11800,18
 Tur dal (Arhar dal),red-gram-split-arhar-dal-tur-dal,2026-09-20,11800,18
 Tur dal (Arhar dal),red-gram-split-arhar-dal-tur-dal,2026-09-27,11800,16
 Tur dal (Arhar dal),red-gram-split-arhar-dal-tur-dal,2026-10-04,11800,18
 Tur dal (Arhar dal),red-gram-split-arhar-dal-tur-dal,2026-10-11,12200,16
-Tur dal (Arhar dal),red-gram-split-arhar-dal-tur-dal,2026-10-18,12150,15
+Tur dal (Arhar dal),red-gram-split-arhar-dal-tur-dal,2026-10-18,12325,15
 Tur dal (Arhar dal),red-gram-split-arhar-dal-tur-dal,2026-10-25,11800,6
 Tur dal (Arhar dal),red-gram-split-arhar-dal-tur-dal,2026-11-01,12500,18
 Tur dal (Arhar dal),red-gram-split-arhar-dal-tur-dal,2026-11-08,13041,11
 Tur dal (Arhar dal),red-gram-split-arhar-dal-tur-dal,2026-11-15,12500,13
 Tur dal (Arhar dal),red-gram-split-arhar-dal-tur-dal,2026-11-22,12900,12
-Turmeric,turmeric,2026-08-23,15660,18
-Turmeric,turmeric,2026-08-30,15000,23
-Turmeric,turmeric,2026-09-06,15234,25
-Turmeric,turmeric,2026-09-13,15000,25
-Turmeric,turmeric,2026-09-20,15294,19
-Turmeric,turmeric,2026-09-27,15275,24
-Turmeric,turmeric,2026-10-04,15550,26
-Turmeric,turmeric,2026-10-11,16632,25
-Turmeric,turmeric,2026-10-18,18051,21
-Turmeric,turmeric,2026-10-25,20125,11
-Turmeric,turmeric,2026-11-01,20589,17
+Tur dal (Arhar dal),red-gram-split-arhar-dal-tur-dal,2026-11-29,13750,13
+Turmeric,turmeric,2026-08-23,15685,14
+Turmeric,turmeric,2026-08-30,15000,17
+Turmeric,turmeric,2026-09-06,15259,21
+Turmeric,turmeric,2026-09-13,15000,20
+Turmeric,turmeric,2026-09-20,15300,16
+Turmeric,turmeric,2026-09-27,15352,19
+Turmeric,turmeric,2026-10-04,15600,23
+Turmeric,turmeric,2026-10-11,16775,20
+Turmeric,turmeric,2026-10-18,18126,19
+Turmeric,turmeric,2026-10-25,20250,11
+Turmeric,turmeric,2026-11-01,20589,18
 Turmeric,turmeric,2026-11-08,20500,11
-Turmeric,turmeric,2026-11-15,21950,8
-Turmeric,turmeric,2026-11-22,21089,17
+Turmeric,turmeric,2026-11-15,22000,8
+Turmeric,turmeric,2026-11-22,21089,15
+Turmeric,turmeric,2026-11-29,19456,15
 Turmeric (raw),turmeric-raw,2026-08-23,6000,4
 Turmeric (raw),turmeric-raw,2026-08-30,7750,4
 Turmeric (raw),turmeric-raw,2026-09-06,8000,4
@@ -2129,91 +2317,113 @@ Turmeric (raw),turmeric-raw,2026-10-04,4750,6
 Turmeric (raw),turmeric-raw,2026-10-11,4350,4
 Turmeric (raw),turmeric-raw,2026-10-18,4250,4
 Turmeric (raw),turmeric-raw,2026-10-25,3500,5
-Turmeric (raw),turmeric-raw,2026-11-01,4000,6
+Turmeric (raw),turmeric-raw,2026-11-01,4000,7
 Turmeric (raw),turmeric-raw,2026-11-08,4025,5
 Turmeric (raw),turmeric-raw,2026-11-15,4000,5
 Turmeric (raw),turmeric-raw,2026-11-22,4000,7
+Turmeric (raw),turmeric-raw,2026-11-29,3800,6
 Turnip,turnip,2026-08-23,3800,9
 Turnip,turnip,2026-08-30,4000,10
 Turnip,turnip,2026-09-06,4500,11
 Turnip,turnip,2026-09-13,4500,13
-Turnip,turnip,2026-09-20,4000,11
+Turnip,turnip,2026-09-20,4000,12
 Turnip,turnip,2026-09-27,4000,13
 Turnip,turnip,2026-10-04,4000,12
 Turnip,turnip,2026-10-11,4500,14
-Turnip,turnip,2026-10-18,4750,17
-Turnip,turnip,2026-10-25,4100,20
-Turnip,turnip,2026-11-01,3800,26
-Turnip,turnip,2026-11-08,3750,24
-Turnip,turnip,2026-11-15,3750,27
-Turnip,turnip,2026-11-22,2750,43
-Urad dal,urad-dal,2026-08-23,9271,26
-Urad dal,urad-dal,2026-08-30,10808,27
-Urad dal,urad-dal,2026-09-06,10500,25
+Turnip,turnip,2026-10-18,4725,18
+Turnip,turnip,2026-10-25,4000,21
+Turnip,turnip,2026-11-01,3800,27
+Turnip,turnip,2026-11-08,3750,25
+Turnip,turnip,2026-11-15,3450,28
+Turnip,turnip,2026-11-22,2750,41
+Turnip,turnip,2026-11-29,2750,39
+Urad dal,urad-dal,2026-08-23,9286,26
+Urad dal,urad-dal,2026-08-30,10758,27
+Urad dal,urad-dal,2026-09-06,10450,25
 Urad dal,urad-dal,2026-09-13,10500,24
-Urad dal,urad-dal,2026-09-20,10492,26
+Urad dal,urad-dal,2026-09-20,10400,26
 Urad dal,urad-dal,2026-09-27,9000,30
-Urad dal,urad-dal,2026-10-04,9000,34
-Urad dal,urad-dal,2026-10-11,8850,30
-Urad dal,urad-dal,2026-10-18,9388,34
+Urad dal,urad-dal,2026-10-04,9000,33
+Urad dal,urad-dal,2026-10-11,8886,29
+Urad dal,urad-dal,2026-10-18,9262,34
 Urad dal,urad-dal,2026-10-25,9400,21
 Urad dal,urad-dal,2026-11-01,11457,18
 Urad dal,urad-dal,2026-11-08,9969,17
 Urad dal,urad-dal,2026-11-15,9600,11
 Urad dal,urad-dal,2026-11-22,9600,38
-Watermelon,watermelon,2026-08-23,1750,57
-Watermelon,watermelon,2026-08-30,1750,51
-Watermelon,watermelon,2026-09-06,1750,54
-Watermelon,watermelon,2026-09-13,1750,61
-Watermelon,watermelon,2026-09-20,1800,68
+Urad dal,urad-dal,2026-11-29,10039,30
+Watermelon,watermelon,2026-08-23,1800,58
+Watermelon,watermelon,2026-08-30,1750,52
+Watermelon,watermelon,2026-09-06,1750,55
+Watermelon,watermelon,2026-09-13,1750,60
+Watermelon,watermelon,2026-09-20,1800,67
 Watermelon,watermelon,2026-09-27,1900,62
-Watermelon,watermelon,2026-10-04,1900,62
-Watermelon,watermelon,2026-10-11,2100,61
-Watermelon,watermelon,2026-10-18,2000,58
-Watermelon,watermelon,2026-10-25,2100,49
-Watermelon,watermelon,2026-11-01,2200,55
-Watermelon,watermelon,2026-11-08,2250,49
-Watermelon,watermelon,2026-11-15,2250,46
-Watermelon,watermelon,2026-11-22,2000,57
-Wheat,wheat,2026-08-23,2550,593
-Wheat,wheat,2026-08-30,2550,582
-Wheat,wheat,2026-09-06,2600,568
-Wheat,wheat,2026-09-13,2603,548
-Wheat,wheat,2026-09-20,2600,571
-Wheat,wheat,2026-09-27,2600,554
-Wheat,wheat,2026-10-04,2600,571
-Wheat,wheat,2026-10-11,2600,531
-Wheat,wheat,2026-10-18,2635,539
-Wheat,wheat,2026-10-25,2705,383
-Wheat,wheat,2026-11-01,2850,391
-Wheat,wheat,2026-11-08,2800,354
-Wheat,wheat,2026-11-15,2731,282
-Wheat,wheat,2026-11-22,2800,471
-Yam,yam,2026-08-23,7200,94
-Yam,yam,2026-08-30,7000,91
-Yam,yam,2026-09-06,6500,96
-Yam,yam,2026-09-13,6400,97
-Yam,yam,2026-09-20,6400,104
-Yam,yam,2026-09-27,6500,106
-Yam,yam,2026-10-04,6250,103
-Yam,yam,2026-10-11,6000,106
+Watermelon,watermelon,2026-10-04,1900,57
+Watermelon,watermelon,2026-10-11,2200,59
+Watermelon,watermelon,2026-10-18,2000,56
+Watermelon,watermelon,2026-10-25,2200,50
+Watermelon,watermelon,2026-11-01,2200,58
+Watermelon,watermelon,2026-11-08,2250,50
+Watermelon,watermelon,2026-11-15,2250,48
+Watermelon,watermelon,2026-11-22,2100,58
+Watermelon,watermelon,2026-11-29,2048,58
+Wheat,wheat,2026-08-23,2550,591
+Wheat,wheat,2026-08-30,2550,572
+Wheat,wheat,2026-09-06,2600,572
+Wheat,wheat,2026-09-13,2607,552
+Wheat,wheat,2026-09-20,2600,579
+Wheat,wheat,2026-09-27,2600,556
+Wheat,wheat,2026-10-04,2600,587
+Wheat,wheat,2026-10-11,2604,533
+Wheat,wheat,2026-10-18,2640,542
+Wheat,wheat,2026-10-25,2705,391
+Wheat,wheat,2026-11-01,2850,411
+Wheat,wheat,2026-11-08,2800,365
+Wheat,wheat,2026-11-15,2731,289
+Wheat,wheat,2026-11-22,2800,489
+Wheat,wheat,2026-11-29,2800,504
+Yam,yam,2026-08-23,7500,88
+Yam,yam,2026-08-30,7250,84
+Yam,yam,2026-09-06,6500,89
+Yam,yam,2026-09-13,6500,90
+Yam,yam,2026-09-20,6500,97
+Yam,yam,2026-09-27,6500,99
+Yam,yam,2026-10-04,6250,96
+Yam,yam,2026-10-11,6000,101
 Yam,yam,2026-10-18,5900,109
-Yam,yam,2026-10-25,5800,104
-Yam,yam,2026-11-01,6000,101
+Yam,yam,2026-10-25,5850,104
+Yam,yam,2026-11-01,6000,102
 Yam,yam,2026-11-08,6000,102
-Yam,yam,2026-11-15,5775,100
-Yam,yam,2026-11-22,6000,106
+Yam,yam,2026-11-15,5750,100
+Yam,yam,2026-11-22,6200,101
+Yam,yam,2026-11-29,5750,108
 buttery,buttery,2026-08-23,3310,21
-buttery,buttery,2026-08-30,3353,21
-buttery,buttery,2026-09-06,3546,20
-buttery,buttery,2026-09-13,3720,21
+buttery,buttery,2026-08-30,3377,20
+buttery,buttery,2026-09-06,3550,19
+buttery,buttery,2026-09-13,3750,20
 buttery,buttery,2026-09-20,3772,21
-buttery,buttery,2026-09-27,3730,23
-buttery,buttery,2026-10-04,3877,20
-buttery,buttery,2026-10-11,3961,27
-buttery,buttery,2026-10-18,4050,28
-buttery,buttery,2026-10-25,3930,22
+buttery,buttery,2026-09-27,3775,21
+buttery,buttery,2026-10-04,3900,20
+buttery,buttery,2026-10-11,3961,25
+buttery,buttery,2026-10-18,4055,25
+buttery,buttery,2026-10-25,3928,22
 buttery,buttery,2026-11-01,3870,27
 buttery,buttery,2026-11-08,3800,27
-buttery,buttery,2026-11-15,3895,23
-buttery,buttery,2026-11-22,3800,26
+buttery,buttery,2026-11-15,3890,23
+buttery,buttery,2026-11-22,3802,26
+buttery,buttery,2026-11-29,3795,24
+gulli,gulli,2026-08-23,5300,6
+gulli,gulli,2026-08-30,5545,6
+gulli,gulli,2026-09-06,5657,5
+gulli,gulli,2026-09-13,5634,4
+gulli,gulli,2026-09-20,5696,5
+gulli,gulli,2026-09-27,5660,5
+gulli,gulli,2026-10-04,5451,4
+gulli,gulli,2026-10-11,5500,3
+gulli,gulli,2026-10-18,5506,3
+gulli,gulli,2026-10-25,5400,2
+gulli,gulli,2026-11-01,5354,3
+gulli,gulli,2026-11-08,5210,3
+gulli,gulli,2026-11-15,5191,1
+gulli,gulli,2026-11-22,5143,3
+gulli,gulli,2026-11-29,5000,2
