@@ -1,5 +1,7 @@
 # India mandi, egg and cardamom prices (CSV)
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=india-egg-prices)
+
 Free price history for India from official sources, cleaned and summarised by
 [Today Market Rates](https://todaymarketrates.com/) (todaymarketrates.com), a website that publishes the day's egg,
 mandi crop, vegetable and cardamom prices in English and Telugu.
